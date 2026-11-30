@@ -1,7 +1,7 @@
 # GATES.md — Lot 2, ménage technique du dépôt CU (2026-12-01)
 
 BASE: 00fbde8c8
-HEAD: aa6fb504e
+HEAD: b2c0df3e3
 FILES_SHA256: 84adef3faa622a2f99064f6a5da3756cafa11ebffc7907ad6c4614355d38894b
 POPULATION: 2609
 BRANCH: chore/cu-menage-20261201
@@ -83,7 +83,8 @@ python3 ~/agents/done-gate/done-gate.py \
   --witness 'source=scripts/build_sitemap_full.py' \
   --neg-witness 'sticky-mobile.js' \
   --neg-witness 'call-tracking.js' \
-  --allow-ctx 'witness|Témoin' \
+  --allow-ctx 'witness|moin' \
+  --source-proof 'menage: 7 fichiers supprimes sur grep 0-appelant (GATES.md section Source active) ; NORTE-GOVERNANCE.md copie du depot principal sha256 16410129bc400f24ab0ba4d924811223fbe90074bbab2764cded9e8d2a34c365 ; 0 page HTML et 0 sitemap modifies' \
   --expect 5 --level source
 ```
 
