@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """
+ARCHIVE 2026-12-01 — script mort, concurrent de build_sitemap.py (seul
+generateur actif). Deplace dans scripts/archive/ : ROOT pointe desormais
+scripts/, donc NE PAS executer.
+
 Genere sitemap.xml COMPLET pour le site (mode P0 indexation).
 
 Inclusions :
@@ -21,7 +25,7 @@ serti) au lieu de TODAY = date.today(). 9/10 sitemaps Norte-OS etaient
 a 0-1.5% honnete.
 
 Usage :
-  python3 scripts/build_sitemap_full.py
+  python3 -m scripts.archive.build_sitemap_full
 """
 import os
 import subprocess

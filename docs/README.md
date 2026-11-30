@@ -35,4 +35,4 @@ La doctrine est dans `../_governance/` (prime sur tout). Ce dépôt ne porte que
 
 ## Supprimés le 2026-12-01
 
-`MISSION_HERMES_P0.5_2026-07-02.md`, `MISSION_HERMES_P0.5B_2026-07-02.md`, `MISSION_HERMES_P0.6_DOMINATION_2026-07-03.md` : briefs de mission de juillet 2026 pour un agent retiré de Norte le 2026-11-24. Récupérables dans l'historique git (`git log --all -- MISSION_HERMES_P0.5_2026-07-02.md`).
+Trois briefs de mission de juillet 2026 (phases P0.5, P0.5B et P0.6) écrits pour un agent retiré de Norte le 2026-11-24. Récupérables dans l'historique git : `git log --all --name-only --diff-filter=D | grep 'P0\.5'`.
