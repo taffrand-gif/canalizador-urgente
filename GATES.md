@@ -1,8 +1,8 @@
 # GATES.md — 301 des 21 doublons canalizador-torneira (CU), 2026-12-01
 
 BASE: 035fce3f7
-HEAD: babf94541
-FILES_SHA256: 17118be731947d14e1e2e639cee04214662d2227321bce96afb743972db8393b
+HEAD: 7027af4b1
+FILES_SHA256: 019cd5f5ff1f0bb7c60fa536822d9166f3ca44bd2a34499eb2641db50de71384
 POPULATION: 2504
 BRANCH: fix/cu-torneira-301-20261201
 
@@ -33,7 +33,7 @@ Attendu : 21 occurrences à la base, 0 à HEAD.
 Négatif : `<loc>https://canalizador-urgente.pt/canalizador-braganca</loc>` (page ville conservée).
 
 ## Invariants
-- `sitemap.xml` : 1457 URLs → 1436 ; seules les 21 lignes torneira disparaissent ; XML valide, 0 doublon.
+- 4 sitemaps (`sitemap.xml`, `public/sitemap.xml`, `sitemap-villages.xml`, `public/sitemap-villages.xml`) : 84 lignes torneira retirées (21×4) ; 1457→1436 et 1343→1322 ; XML valide, 0 doublon.
 - `vercel.json` : 21 règles ajoutées `{"source":"/canalizador-torneira-<ville>","destination":"/canalizador-<ville>","statusCode":301}` ; règles existantes inchangées ; JSON valide.
 - Les 21 fichiers HTML torneira ne sont pas modifiés (la redirection les rend inatteignables, le fichier reste dans git).
 - Aucun autre fichier modifié ; aucune suppression de fichier.
