@@ -1,9 +1,9 @@
 # GATES.md — 301 des 21 doublons canalizador-torneira (CU), 2026-12-01
 
 BASE: 035fce3f7
-HEAD: TBD
-FILES_SHA256: TBD
-POPULATION: TBD
+HEAD: babf94541
+FILES_SHA256: 17118be731947d14e1e2e639cee04214662d2227321bce96afb743972db8393b
+POPULATION: 2504
 BRANCH: fix/cu-torneira-301-20261201
 
 ## Objectif mesurable (1 ligne)
