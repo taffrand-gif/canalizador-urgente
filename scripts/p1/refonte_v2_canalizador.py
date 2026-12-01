@@ -225,7 +225,7 @@ FAQ_TEMPLATES = [
  <p><strong>Quanto custa a deslocação a {name}?</strong><br>{preco_phrase}</p>
  <p style="margin-top:1rem"><strong>Quanto tempo demora a chegar?</strong><br>{chegar}</p>
  <p style="margin-top:1rem"><strong>Atendem de noite, fins de semana e feriados?</strong><br>Sim, 24h por dia, 7 dias por semana. Majoração {majo} anunciada antes.</p>
- <p style="margin-top:1rem"><strong>Emitem fatura?</strong><br>Sim, fatura detalhada com NIF e garantia escrita.</p>
+ <p style="margin-top:1rem"><strong>Emitem fatura?</strong><br>Sim, fatura detalhada com NIF. A garantia do fabricante aplica-se aos equipamentos e peças.</p>
  <p style="margin-top:1rem"><strong>Quantas aldeias servem no concelho de {name}?</strong><br>{aldeias}</p>''',
     # V1 — focus confiança
     '''<h2>Dúvidas frequentes — Canalizador em {name}</h2>
@@ -356,13 +356,13 @@ def render_precos_block(c, slug):
 
 SOBRE_TEMPLATES = [
     '''<h2>Sobre a Norte Reparos</h2>
- <p>A Norte Reparos é uma equipa de canalizadores com base em Macedo de Cavaleiros, ao serviço do concelho de {name} e da região transmontana. Diagnóstico por telefone em poucos minutos — ligue {tel}, garantimos atenção mediante confirmação por telefone 24 horas por dia, 7 dias por semana, incluindo fins de semana e feriados. Fatura com NIF e garantia sobre os trabalhos realizados.</p>''',
+ <p>A Norte Reparos é uma equipa de canalizadores com base em Macedo de Cavaleiros, ao serviço do concelho de {name} e da região transmontana. Diagnóstico por telefone em poucos minutos — ligue {tel}, garantimos atenção mediante confirmação por telefone 24 horas por dia, 7 dias por semana, incluindo fins de semana e feriados. Fatura com NIF. A garantia do fabricante aplica-se aos equipamentos e peças.</p>''',
     '''<h2>Quem somos</h2>
- <p>Norte Reparos opera a partir de Macedo de Cavaleiros, cobrindo {name} e a região circundante. Contacto directo por telefone — {tel} — com marcação após confirmação. Fatura com NIF discriminada, garantia escrita sobre mão-de-obra e peças, seguro de responsabilidade civil.</p>''',
+ <p>Norte Reparos opera a partir de Macedo de Cavaleiros, cobrindo {name} e a região circundante. Contacto directo por telefone — {tel} — com marcação após confirmação. Fatura com NIF discriminada, garantia do fabricante nos equipamentos e peças, seguro de responsabilidade civil.</p>''',
     '''<h2>A nossa equipa</h2>
- <p>Base operacional em Macedo de Cavaleiros, a Norte Reparos é uma PME profissional de canalização ao serviço de {name}. Resposta 24h por dia, 7 dias por semana, mediante confirmação por telefone ao {tel}. Documentos: fatura com NIF, garantia escrita, seguro RC.</p>''',
+ <p>Base operacional em Macedo de Cavaleiros, a Norte Reparos é uma PME profissional de canalização ao serviço de {name}. Resposta 24h por dia, 7 dias por semana, mediante confirmação por telefone ao {tel}. Documentos: fatura com NIF, seguro RC.</p>''',
     '''<h2>Quem atende {name}</h2>
- <p>A Norte Reparos, equipa de canalizadores profissional com base em Macedo de Cavaleiros, cobre {name} e toda a região transmontana. Chamada directa ao {tel}, garantia de resposta mediante confirmação por telefone 24/7 (incluindo feriados). Fatura NIF, garantia escrita, seguro responsabilidade civil.</p>''',
+ <p>A Norte Reparos, equipa de canalizadores profissional com base em Macedo de Cavaleiros, cobre {name} e toda a região transmontana. Chamada directa ao {tel}, garantia de resposta mediante confirmação por telefone 24/7 (incluindo feriados). Fatura NIF, seguro responsabilidade civil.</p>''',
 ]
 
 
