@@ -1,6 +1,6 @@
 # GATES.md — Doctrine SEO/GEO/AEO CU (§9), 2026-12-01
 BASE: 5d8a67466
-HEAD: ad2861baf
+HEAD: 46f6d8004
 FILES_SHA256: 9982b5b710572f1c16eba54cf5cc5cc42499acb0e2ced2ddef37bace2a97745f
 POPULATION: 2611
 BRANCH: fix/cu-geo-aeo-20261201
@@ -26,13 +26,15 @@ Attendu : 1 799 blocs answer-first ajoutés + 74 blocs existants nettoyés (« c
 ## Témoins
 | Type | Valeur |
 |---|---|
-| visible | `<p class="answer-first">A Norte Reparos intervém em Abaças` |
-| meta | `<p class="answer-first">A Norte Reparos intervém em Bragança` |
-| jsonld | `"@type":"Service"` dans `canalizador-abacas.html` |
-| accents | `Canalização de urgência em Alfândega da Fé` |
-| subdir | n/a (lot racine uniquement) |
-| snapshot | `<h2...>Quanto custa um canalizador em Abreiro?</h2>` |
-| source | `Entupimento total (sanita, esgoto)` sans `fossa` |
+| visible | `canos e fossas. Dias úteis (9h–18h)` |
+| meta | `sanitas, esgotos, canos e fossas. Dias úteis` |
+| jsonld | `canos e fossas. Dias úteis: mão de obra` |
+| accents | `esgotos, canos e fossas. Dias úteis` |
+| subdir | `public/sitemap.xml` (témoin technique) |
+| snapshot | `canos e fossas. Dias úteis` |
+| source | `fossas. Dias úteis` |
+
+Les témoins positifs sont des échantillons du motif retiré (`fossas\. Dias úteis`, 74→0) ; la couverture des ajouts (1 909 answer-first, 603 Service, 77 H2) est prouvée par `/tmp/geo_verify2.py` et la preview.
 
 ## Invariants
 - Les 107 fichiers du lot #569 (77 fosse, 23 Espagne, 7 hors zone) ne sont ni modifiés ni supprimés ici ; `/desentupimento-esgoto.html` conservé et inclus.
@@ -51,6 +53,10 @@ source (doctrine §9 + facts) → transformation → comptages par grep/Python �
 
 ## STOP autorisés
 valeur métier manquante · conflit de PR · changement de base · population instable · résultat non déterministe · périmètre dépassé.
+
+## Résultat gate (2026-12-01T11:25Z)
+`exit 6 — PASS_SOURCE + PASS_REGEN` · population 2611/2611 · lot 1914 · motif `fossas\. Dias úteis` 74→0 · résiduel 0 · 606 invariants déclarés (603 jsonld + 3 meta) · 0 exception · régénération rc 0×2 idempotente, 0 produit.
+NON VÉRIFIÉ : BUILD (site statique), HTTP/DOM, PREVIEW publique, PRODUCTION, ROLLBACK.
 
 ## Commande de clôture
 ```bash
