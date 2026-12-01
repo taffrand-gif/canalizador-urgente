@@ -1,8 +1,8 @@
 # GATES.md — Doctrine SEO/GEO/AEO CU (§9), 2026-12-01
 BASE: 5d8a67466
-HEAD: TBD
-FILES_SHA256: TBD
-POPULATION: TBD
+HEAD: e660e1ff1
+FILES_SHA256: 14e74e09802018a556b2c0c1f366cf1975cdcc7cc05f3d97d352a17ebb27d89d
+POPULATION: 2611
 BRANCH: fix/cu-geo-aeo-20261201
 
 ## Objectif mesurable (1 ligne)
@@ -21,7 +21,7 @@ Porter à 100 % des pages locales canalizador-* conservées (hors 107 pages supp
 3. H2 questions : 77 pages « Custos discriminados » → « Quanto custa um canalizador em <ville> ? ».
 4. `fossa` : llms.txt ligne « Entupimento total (sanita, esgoto, fossa) » et ai.txt ligne équivalente → sans « fossa ».
 
-Attendu : 1 799 answer-first, 603 Service, 77 H2, 0 occurrence « fossa » dans llms.txt/ai.txt.
+Attendu : 1 799 blocs answer-first ajoutés + 74 blocs existants nettoyés (« canos e fossas » → « canos », 61→59 mots) = 1 909 pages couvertes ; 603 Service ajoutés ; 77 H2 convertis ; 0 occurrence « fossa » dans llms.txt/ai.txt et dans les blocs answer-first.
 
 ## Témoins
 | Type | Valeur |
@@ -41,6 +41,7 @@ Attendu : 1 799 answer-first, 603 Service, 77 H2, 0 occurrence « fossa » dans 
 - `llms.txt` : seule la mention « fossa » retirée de la liste des urgences ; `llms-full.txt` inchangé.
 - Service JSON-LD : provider `Plumber` identique (nom, téléphone, URL) à l'entité existante ; pas de nouveau prix inventé.
 - Aucun fichier hors `canalizador-*.html`, `llms.txt`, `ai.txt`, `GATES.md`.
+- Résidu hors lot documenté : 81 pages canalizador conservent des mentions « fossa » dans des cartes de service, FAQ ou descriptions JSON-LD (65 cartes, 28 FAQ, 45 descriptions) — retrait = changement de service, GO distinct ; non touché ici.
 
 ## Régénération rejouée
 `--regen-cmd 'python3 scripts/build_sitemap_full.py && python3 scripts/sitemap_purge.py'` en mode `replay`, worktree propre à HEAD : attendu rc 0, idempotent, 0 fichier produit (aucune URL changée).
