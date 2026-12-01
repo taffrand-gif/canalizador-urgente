@@ -2032,7 +2032,7 @@
     },
     {
       "source": "/canalizador-a-gudia",
-      "destination": "/canalizador-urgente-a-gudina",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -2052,7 +2052,7 @@
     },
     {
       "source": "/canalizador-cerezal-de-peahorcada",
-      "destination": "/canalizador-cerezal-de-penahorcada",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -2082,7 +2082,7 @@
     },
     {
       "source": "/canalizador-pedralba-de-la-pradera",
-      "destination": "/canalizador-pedralba-de-la-praderia",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -2092,7 +2092,7 @@
     },
     {
       "source": "/canalizador-samir-de-los-caos",
-      "destination": "/canalizador-samir-de-los-canos",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -2112,27 +2112,27 @@
     },
     {
       "source": "/canalizador-urgente-m%C3%B3s-de-celas",
-      "destination": "/canalizador-urgente-mós-de-celas",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/canalizador-urgente-m%C3%B3s",
-      "destination": "/canalizador-urgente-mós",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/canalizador-urgente-t%C3%B3",
-      "destination": "/canalizador-urgente-tó",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/canalizador-",
-      "destination": "/canalizador-",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/canalizador-gallegos-del-ro",
-      "destination": "/canalizador-gallegos-del-ro",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -2442,7 +2442,7 @@
     },
     {
       "source": "/canalizador-urgente-vilardev%C3%B3s",
-      "destination": "/canalizador-urgente-vilardevos",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -2477,7 +2477,7 @@
     },
     {
       "source": "/canalizador-urgente-a-gudi%C3%B1a",
-      "destination": "/canalizador-urgente-a-gudina",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -2577,7 +2577,7 @@
     },
     {
       "source": "/canalizador-urgente-vilari%C3%B1o-de-conso",
-      "destination": "/canalizador-urgente-vilarino-de-conso",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -2837,7 +2837,7 @@
     },
     {
       "source": "/canalizador-urgente-p%C3%ADas",
-      "destination": "/canalizador-urgente-pias",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -2927,7 +2927,7 @@
     },
     {
       "source": "/canalizador-urgente-o-ri%C3%B3s",
-      "destination": "/canalizador-urgente-o-rios",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -3147,32 +3147,32 @@
     },
     {
       "source": "/canalizador-urgente-m%C3%AAda",
-      "destination": "/canalizador-urgente-mêda",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/canalizador-24-horas-m%C3%AAda",
-      "destination": "/canalizador-24-horas-mêda",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/desentupir-sanita-m%C3%AAda",
-      "destination": "/desentupir-sanita-mêda",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/fuga-de-agua-m%C3%AAda",
-      "destination": "/fuga-de-agua-mêda",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/cano-rebentado-m%C3%AAda",
-      "destination": "/cano-rebentado-mêda",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/canalizador-ao-domingo-m%C3%AAda",
-      "destination": "/canalizador-ao-domingo-mêda",
+      "destination": "/",
       "statusCode": 410
     }
   ],
