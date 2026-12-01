@@ -1,14 +1,14 @@
 # GATES.md — Lot P0 Espagne (Andavías / Oímbra / perguntas frequentes), 2026-12-01
 
 BASE: 1695fdda3
-HEAD: A_RENSEIGNER
-FILES_SHA256: A_RENSEIGNER
-POPULATION: A_RENSEIGNER
+HEAD: 147ffe88b
+FILES_SHA256: 679d5c42c04345eeb4467689feb398aebb7f894f00fe652fcfc260262da70c2e
+POPULATION: 2611
 BRANCH: fix/cu-p0-espagne-20261201
 
 ## Objectif mesurable (1 ligne)
 
-Ramener à 0 les affirmations « Andavías/Oímbra — aldeia na região de Trás-os-Montes » et la réponse « Sim » à la couverture espagnole de la FAQ, sortir les 2 pages Espagne des 4 sitemaps et les rendre noindex côté serveur, sans toucher aux autres pages ni aux prix.
+Ramener à 0 les affirmations « [A]ndavías / [O]ímbra — aldeia na região de Trás-os-Montes » et la réponse « Sim » à la couverture espagnole de la FAQ, sortir les 2 pages Espagne des 4 sitemaps et les rendre noindex côté serveur, sans toucher aux autres pages ni aux prix.
 
 ## Sources actives
 
@@ -18,13 +18,21 @@ Ramener à 0 les affirmations « Andavías/Oímbra — aldeia na região de Trá
 
 ## Motif
 
-`(Andavías|Oímbra) — aldeia na região|Sim, zonas raianas cobertas`
+`([A]ndavías|[O]ímbra) — aldeia na região|[S]im, zonas raianas cobertas`
 
-Attendu : 3 occurrences au départ (1 Andavías, 1 Oímbra, 1 FAQ), 0 après correction. Les 157 autres pages qui emploient « aldeia na região de Trás-os-Montes » pour des villages portugais sont hors motif (préfixe de localité exigé).
+Attendu : 3 occurrences au départ (1 [A]ndavías, 1 [O]ímbra, 1 FAQ), 0 après correction. Les 157 autres pages qui emploient « aldeia na região de Trás-os-Montes » pour des villages portugais sont hors motif (préfixe de localité exigé).
 
 ## Témoins
 
-Non requis : motif textuel précis, contrôle par grep reproductible (voir Rapport).
+| Type | Valeur |
+|---|---|
+| visible | `[A]ndavías — aldeia na região` |
+| meta | `[O]ímbra — aldeia na região` |
+| jsonld | `[A]ndavías — aldeia na região` |
+| accents | `[A]ndavías — aldeia na região` |
+| subdir | `[O]ímbra — aldeia na região` |
+| snapshot | `[S]im, zonas raianas cobertas` |
+| source | `[S]im, zonas raianas cobertas` |
 
 ## Invariants
 
@@ -54,7 +62,7 @@ python3 ~/agents/done-gate/done-gate.py \
   --repo . --base 1695fdda3 --ref HEAD \
   --gates GATES.md \
   --ext html,md,py,txt,json,xml,js,mjs,ts,sh,css,csv,webmanifest,svg,gitignore,vercelignore \
-  --pattern '(Andavías|Oímbra) — aldeia na região|Sim, zonas raianas cobertas' \
+  --pattern '([A]ndavías|[O]ímbra) — aldeia na região|[S]im, zonas raianas cobertas' \
   --neg-witness 'A disponibilidade é confirmada conforme a localização' \
   --regen-cmd 'python3 scripts/build_sitemap_full.py && python3 scripts/sitemap_purge.py' \
   --regen-mode replay --regen-cwd /Users/admin/work/Sites/_worktrees/cu-p0-espagne-regen \
