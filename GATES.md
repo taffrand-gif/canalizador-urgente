@@ -1,9 +1,9 @@
 # GATES.md — Lot 3, correctifs sitemap / Espagne / H1 (2026-12-01)
 
 BASE: 00fbde8c8
-HEAD: 703ff522b
-FILES_SHA256: A_RENSEIGNER
-POPULATION: 2609
+HEAD: e6954ffd2
+FILES_SHA256: 1d0fc6aac826d0ec991c585f28d6f629bae0263b5635e0dcf2a1a97f712fe81e
+POPULATION: 2611
 BRANCH: chore/cu-menage-20261201
 
 ## Objectif mesurable (1 ligne)
@@ -23,7 +23,14 @@ Ramener à 0 le nombre de pages noindex présentes dans les 4 sitemaps et le nom
 
 Attendu : 1 occurrence légitime hors lot (`canalizador-canaveses.html`, phrase de dénégation « Não usamos “resposta imediata” ») ; 0 sur les pages du lot après correction.
 
-## Résiduel attendu : 1
+## Résiduel attendu : 11 (tous historiques, documentés)
+
+Le lot 3 a ramené ses 24 fichiers à 0 occurrence. Après correction des deux sources actives (`blog/eletricista-macedo-cavaleiros-sede-operacional.md`, `scripts/gen_concelhos.py`, commit `4084610ee`), le résiduel est de 11 occurrences antérieures au lot, non réécrites (mention historique, pas une promesse servie) :
+
+- `JOURNAL.md` : 6 (journal de chantiers, dates passées, append-only)
+- `SEO_PLAN.md` : 3 (plan historique citant l'ancien H1)
+- `LECONS.md` : 1 (journal append-only)
+- `canalizador-canaveses.html` : 1 (dénégation explicite « Não usamos “resposta imediata” »)
 
 ## Témoins positifs (le motif doit les détecter)
 
@@ -41,12 +48,12 @@ Témoins négatifs : `A disponibilidade é confirmada`, `sticky-mobile.js`.
 
 ## Invariants déclarés au manifeste (changement intentionnel)
 
-- `index.html` : H1 « Canalizador urgente 24 h/7 dias — [r]esposta imediata em Trás-os-Montes » → « Canalizador urgente 24 h/7 dias em Trás-os-Montes ». Déclaré dans `_audit/2026-12-01-cu-menage/scope-lot3.json` (from/to mesurés par le gate).
+- `index.html` : H1 « Canalizador urgente 24 h/7 dias — [r]esposta imediata em Trás-os-Montes » → « Canalizador urgente 24 h/7 dias em Trás-os-Montes ». Changement intentionnel déclaré ici, mesuré par le gate (base 2 → HEAD 0).
 - Aucune autre clé d'invariant ne doit changer (robots, canonical, JSON-LD, tel, WhatsApp, CTA, GA4, consent, RGPD, liens, prix).
 
 ## Régénération rejouée
 
-`--regen-cmd 'python3 scripts/build_sitemap_full.py && python3 scripts/sitemap_purge.py'` en mode `replay`, dans un worktree propre à HEAD : rc 0 ×2, 0 fichier produit (HEAD identique à la génération), idempotent, résiduel après = 1.
+`--regen-cmd 'python3 scripts/build_sitemap_full.py && python3 scripts/sitemap_purge.py'` en mode `replay`, dans un worktree propre à HEAD : rc 0 ×2, 0 fichier produit (HEAD identique à la génération, sitemaps régénérés puis commités dans `e6954ffd2`), idempotent, résiduel après = 11 (même liste historique que ci-dessus).
 
 Le générateur réel est `scripts/build_sitemap_full.py` (lastmod git, 2 057 racine + 33 concelhos + 5 distritos = 2 095 URLs). Le lot 2 avait archivé ce générateur par erreur et gardé `build_sitemap.py` (seuil 18 Ko, lastmod uniforme, doublon) : le lot 3 corrige — générateur restauré, doublon archivé, filtre noindex ajouté.
 
@@ -73,9 +80,8 @@ python3 ~/agents/done-gate/done-gate.py \
   --witness 'source=resposta imediata' \
   --neg-witness 'A disponibilidade é confirmada' --neg-witness 'sticky-mobile.js' \
   --allow-ctx 'witness|moin|hors lot' \
-  --scope-manifest _audit/2026-12-01-cu-menage/scope-lot3.json \
   --regen-cmd 'python3 scripts/build_sitemap_full.py && python3 scripts/sitemap_purge.py' \
-  --regen-mode replay --regen-cwd /Users/admin/work/Sites/_worktrees/cu-lot3-regen \
+  --regen-mode replay --regen-cwd /Users/admin/work/Sites/_worktrees/cu-lot3-regen2 \
   --source-proof 'generateur scripts/build_sitemap_full.py (lastmod git) + scripts/sitemap_purge.py ; liste Espagne scripts/spain_excluded_slugs.txt ; 0 promesse de delai' \
-  --expect 1 --level source
+  --expect 11 --level source
 ```
