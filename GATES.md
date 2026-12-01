@@ -33,3 +33,9 @@ POPULATION: 2458
 BASE: 035fce3f71ac7d9fc7cf5332c9690d37a2af375a
 
 FINI = [commande] [population] [commit] [audit 44 concelhos + fichier CONCELHOS-ZONE-2026-12-01] [SOURCE] [production NON VÉRIFIÉE] [exceptions 0]
+
+## Résultat gate (2026-12-01 15:24 UTC)
+
+`/tmp/run_gate_zones3.sh` → exit 6. POPULATION 2458 ; SOURCE résiduel 0 ; LOT 67 fichiers (60 scannés, 7 supprimés), occurrences 41 → 0 ; RÉGÉNÉRATION replay OK ; INVARIANTS 50 pages comparées, 83 changements ciblés admis par `scope-manifest.json`, non couverts : aucun.
+
+FINI = [/tmp/run_gate_zones3.sh] exit 6 | [population] 2458/2458 (lot 67) | [commit] cc9153de44c2 | [source] audit 44 concelhos (Overpass+Nominatim+OSRM) + CONCELHOS-ZONE-2026-12-01 | [niveau] PASS_SOURCE + PASS_REGEN | [production] NON VÉRIFIÉE (PR draft) | [exceptions] 0
