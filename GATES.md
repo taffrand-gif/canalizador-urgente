@@ -1,65 +1,58 @@
-# GATES.md — Lot 2, ménage technique du dépôt CU (2026-12-01)
+# GATES.md — Lot 3, correctifs sitemap / Espagne / H1 (2026-12-01)
 
 BASE: 00fbde8c8
-HEAD: b2c0df3e3
-FILES_SHA256: 84adef3faa622a2f99064f6a5da3756cafa11ebffc7907ad6c4614355d38894b
+HEAD: 703ff522b
+FILES_SHA256: A_RENSEIGNER
 POPULATION: 2609
 BRANCH: chore/cu-menage-20261201
 
 ## Objectif mesurable (1 ligne)
 
-Supprimer 7 fichiers morts et versionnés (3 briefs d'agents retirés, 4 scripts sans appelant), archiver 2 générateurs de sitemap concurrents dans `scripts/archive/`, adopter `NORTE-GOVERNANCE.md` (2026-12-01) — sans modifier une seule page HTML servie ni un sitemap.
+Ramener à 0 le nombre de pages noindex présentes dans les 4 sitemaps et le nombre de promesses « [r]esposta imediata » sur les pages du lot ; sortir les 30 pages Espagne des sitemaps et les rendre noindex côté serveur ; sans casser canonical, robots des pages non Espagne, JSON-LD, tel, WhatsApp, CTA, GA4, Consent Mode, RGPD, liens ni prix.
 
-## Source active (preuve chemin:ligne)
+## Sources actives
 
-- Doctrine : `_governance/00-AUTHORITY.md` § « Agents retirés » (Hermes/OpenClaw/MiniMax retirés le 2026-11-24) et § « Décisions réservées ».
-- `NORTE-GOVERNANCE.md` : copie exacte du dépôt principal (77 lignes, 5 008 octets, sha256 `16410129bc400f24ab0ba4d924811223fbe90074bbab2764cded9e8d2a34c365`), seul écart documenté ligne 73 (AGENTS.md de `main` porte déjà 09:00–18:00).
-- Preuve d'absence d'appelant : `grep -rln '<nom>' --exclude-dir=.git --exclude-dir=_archive .` = 0 référence hors auto-référence, `__pycache__` et journaux historiques (JOURNAL.md, _audit/LECONS.md).
-- `sw.js` : `grep -rn 'sw\.js' --include='*.html' .` = 0 (aucun enregistrement de service worker).
-
-## Limite connue : pourquoi pas `--served`
-
-En mode `--served`, `.vercelignore` exclut `*.md`, `*.py` et `/scripts` : les 12 fichiers du lot seraient « exclus du scan » → `STOP_PERIMETRE_DEPASSE` (passe 1, run `20261130-234608-11039cd7`, exit 4). Le lot porte précisément sur des fichiers non servis : `--served` ne peut pas exprimer ce type de ménage. Mode retenu : legacy, `--ext` = toutes les extensions texte présentes dans le dépôt ; `_audit/`, `tools/`, `_archive*` restent exclus par la regex `EXCLUDE` codée en dur du gate (173 fichiers), ce qui écarte de la population les journaux de mission.
+- `NORTE-GOVERNANCE.md` §1 (zone 130 km, Espagne sans promesse + noindex + hors sitemap, formulation géo neutre unique) et §4 (aucun délai garanti).
+- `_governance/20-BUSINESS-FACTS.json` : pas de délai d'arrivée garanti, prix 70+30 / 100+50, RC 50 000 €.
+- Liste Espagne : `_audit/2026-12-01-cu-menage/spain_final.json` (30 pages, 23 indexables) ; slugs figés dans `scripts/spain_excluded_slugs.txt`.
+- Lot 1 : `_audit/2026-12-01-cu-menage/RAPPORT-LOT1.md` (585 URLs noindex dans les sitemaps, 2 URLs 404).
 
 ## Motif
 
-Motif exact, écrit entre crochets pour ne pas se détecter lui-même (idiome grep) :
+`[r]esposta imediata` (écrit entre crochets pour ne pas se détecter lui-même).
 
-`[M]ISSION_HERMES|[c]ommit_batches|[i]nject_stickybar|[g]en_sitemap[.]py|[b]uild_sitemap_(full|root)[.]py`
+Attendu : 1 occurrence légitime hors lot (`canalizador-canaveses.html`, phrase de dénégation « Não usamos “resposta imediata” ») ; 0 sur les pages du lot après correction.
 
-Il couvre les 3 briefs d'agents de juillet 2026 (phases P0.5, P0.5B, P0.6) et les 4 scripts supprimés, ainsi que les 2 générateurs déplacés.
-
-## Résiduel attendu : 5 (historique, hors lot)
-
-- `GATES.coverage-source-20261126.md` : 3 occurrences — rapport de porte du 26/11, non réécrit (un rapport de gate passé ne se falsifie pas).
-- `JOURNAL.md` : 2 occurrences — journal append-only, mentions historiques du 2 juillet 2026.
-- Fichiers du lot : 0 attendu (6 mesurées à la base → 0 après réécriture de ce fichier ; les valeurs de témoins ci-dessous sont en contexte autorisé `--allow-ctx`).
+## Résiduel attendu : 1
 
 ## Témoins positifs (le motif doit les détecter)
 
 | Témoin | Valeur |
 |---|---|
-| Témoin visible | `MISSION_HERMES_P0.5_2026-07-02.md` |
-| Témoin meta | `MISSION_HERMES_P0.5B_2026-07-02.md` |
-| Témoin jsonld | `MISSION_HERMES_P0.6_DOMINATION_2026-07-03.md` |
-| Témoin accents | `commit_batches.py` |
-| Témoin subdir | `inject_stickybar.py` |
-| Témoin snapshot | `scripts/gen_sitemap.py` |
-| Témoin source | `scripts/build_sitemap_full.py` |
+| Témoin visible | `resposta imediata` |
+| Témoin meta | `Resposta imediata` |
+| Témoin jsonld | `resposta imediata` |
+| Témoin accents | `resposta imediata` |
+| Témoin subdir | `resposta imediata` |
+| Témoin snapshot | `resposta imediata` |
+| Témoin source | `resposta imediata` |
 
-Témoins négatifs légitimes (le motif ne doit jamais les détecter) : `sticky-mobile.js`, `call-tracking.js`.
+Témoins négatifs : `A disponibilidade é confirmada`, `sticky-mobile.js`.
 
-## Invariants protégés
+## Invariants déclarés au manifeste (changement intentionnel)
 
-Aucune page HTML servie modifiée ; aucun sitemap modifié ; `vercel.json`, `vercel-ignore.sh`, `sticky-mobile.js` (1 415 HTML), `call-tracking.js` (2 433 HTML) inchangés octet pour octet ; canonical, robots, JSON-LD, tel, WhatsApp, CTA, GA4, Consent Mode, RGPD, liens, prix, séparation des métiers inchangés.
+- `index.html` : H1 « Canalizador urgente 24 h/7 dias — [r]esposta imediata em Trás-os-Montes » → « Canalizador urgente 24 h/7 dias em Trás-os-Montes ». Déclaré dans `_audit/2026-12-01-cu-menage/scope-lot3.json` (from/to mesurés par le gate).
+- Aucune autre clé d'invariant ne doit changer (robots, canonical, JSON-LD, tel, WhatsApp, CTA, GA4, consent, RGPD, liens, prix).
 
-## Régénération
+## Régénération rejouée
 
-Sans objet : aucun fichier généré dans ce lot (aucun sitemap, aucune page).
+`--regen-cmd 'python3 scripts/build_sitemap_full.py && python3 scripts/sitemap_purge.py'` en mode `replay`, dans un worktree propre à HEAD : rc 0 ×2, 0 fichier produit (HEAD identique à la génération), idempotent, résiduel après = 1.
+
+Le générateur réel est `scripts/build_sitemap_full.py` (lastmod git, 2 057 racine + 33 concelhos + 5 distritos = 2 095 URLs). Le lot 2 avait archivé ce générateur par erreur et gardé `build_sitemap.py` (seuil 18 Ko, lastmod uniforme, doublon) : le lot 3 corrige — générateur restauré, doublon archivé, filtre noindex ajouté.
 
 ## Chaîne de preuve visée
 
-source → `git diff --stat` → `git ls-files` → HTTP production (inchangée, non déployée) → DOM non requis (aucune page servie touchée) → production non autorisée (pas de merge).
+source → régénération rejouée (2×) → `git diff --stat` → HTTP production (inchangée, non déployée) → DOM non requis (texte/meta seulement) → production non autorisée (pas de merge).
 
 ## STOP autorisés
 
@@ -73,19 +66,16 @@ python3 ~/agents/done-gate/done-gate.py \
   --repo . --base 00fbde8c8 --ref HEAD \
   --gates GATES.md \
   --ext html,md,py,txt,json,xml,js,mjs,ts,sh,css,csv,webmanifest,svg,gitignore,vercelignore \
-  --pattern '[M]ISSION_HERMES|[c]ommit_batches|[i]nject_stickybar|[g]en_sitemap[.]py|[b]uild_sitemap_(full|root)[.]py' \
-  --witness 'visible=MISSION_HERMES_P0.5_2026-07-02.md' \
-  --witness 'meta=MISSION_HERMES_P0.5B_2026-07-02.md' \
-  --witness 'jsonld=MISSION_HERMES_P0.6_DOMINATION_2026-07-03.md' \
-  --witness 'accents=commit_batches.py' \
-  --witness 'subdir=inject_stickybar.py' \
-  --witness 'snapshot=scripts/gen_sitemap.py' \
-  --witness 'source=scripts/build_sitemap_full.py' \
-  --neg-witness 'sticky-mobile.js' \
-  --neg-witness 'call-tracking.js' \
-  --allow-ctx 'witness|moin' \
-  --source-proof 'menage: 7 fichiers supprimes sur grep 0-appelant (GATES.md section Source active) ; NORTE-GOVERNANCE.md copie du depot principal sha256 16410129bc400f24ab0ba4d924811223fbe90074bbab2764cded9e8d2a34c365 ; 0 page HTML et 0 sitemap modifies' \
-  --expect 5 --level source
+  --pattern '[r]esposta imediata' \
+  --witness 'visible=resposta imediata' --witness 'meta=Resposta imediata' \
+  --witness 'jsonld=resposta imediata' --witness 'accents=resposta imediata' \
+  --witness 'subdir=resposta imediata' --witness 'snapshot=resposta imediata' \
+  --witness 'source=resposta imediata' \
+  --neg-witness 'A disponibilidade é confirmada' --neg-witness 'sticky-mobile.js' \
+  --allow-ctx 'witness|moin|hors lot' \
+  --scope-manifest _audit/2026-12-01-cu-menage/scope-lot3.json \
+  --regen-cmd 'python3 scripts/build_sitemap_full.py && python3 scripts/sitemap_purge.py' \
+  --regen-mode replay --regen-cwd /Users/admin/work/Sites/_worktrees/cu-lot3-regen \
+  --source-proof 'generateur scripts/build_sitemap_full.py (lastmod git) + scripts/sitemap_purge.py ; liste Espagne scripts/spain_excluded_slugs.txt ; 0 promesse de delai' \
+  --expect 1 --level source
 ```
-
-Le run porte sur le commit de code `aa6fb504e` (12 fichiers). Ce fichier est commité juste après l'exécution : une réexécution doit utiliser `--ref aa6fb504e`, pas le HEAD de la branche.
