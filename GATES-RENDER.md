@@ -50,3 +50,15 @@
 | G16 | PASS | `git diff --check` exit 0 |
 
 Mesures rendu : desktop CTA bottom 348,0 → `#preco` top 426,4 (gap 78,3 px) ; mobile bandeau 94,1 px, CTA bottom 456,9 non recouvert au chargement (padding body 94 px).
+
+## Gate
+Commande : `python3 ~/agents/done-gate/done-gate.py --repo . --base 1597fa91a --ref 0a43f7c21 --gates GATES-RENDER.md --scope-manifest scope-manifest-render.json --ext html,json,xml,js,py,txt,md --pattern 'formal(?!idade)' --allow-ctx 'GATES|normalize_ptpt|REPLACEMENTS|garde-fou|--pattern|documentação formal' --expect 10 --lot-files-expect 495 --lot-before-expect 804 --witness 'visible=Orçamento por formal' --witness 'meta=cálculo formal prévio' --witness 'jsonld=cálculo formal prévio' --witness 'accents=Orçamento formal antes' --witness 'subdir=Orçamento por formal' --witness 'snapshot=formal' --witness 'source=por formal' --neg-witness 'neg=formalidade' --source-proof 'audit PT-PT 2026-12-01 : occurrences formal hors formalidade supprimees des pages servies ; normalize_ptpt --check 0 residu ; Playwright gap 78.3 px et bandeau 94.1 px ; GATES-RENDER.md G1-G16' --regen-cmd 'true' --regen-mode replay --regen-cwd /Users/admin/work/Sites/_worktrees/cu-render-regen --level source`.
+
+Résultat : **PASS_SOURCE, exit 6**. Résiduel 10 attendu et documenté, uniquement dans `GATES-RENDER.md` (5) et `scripts/normalize_ptpt.py` (5, chaînes de remplacement) ; 0 dans les pages servies. Régénération replay OK (rc 0×2, idempotente). Invariants : 266 changements ciblés admis, aucun non couvert. NON VÉRIFIÉ : BUILD, HTTP, DOM, PREVIEW PUBLIQUE, PRODUCTION, ROLLBACK.
+
+FINI = [python3 ~/agents/done-gate/done-gate.py --repo . --base 1597fa91a --ref 0a43f7c21 --gates GATES-RENDER.md --scope-manifest scope-manifest-render.json --ext html,json,xml,js,py,txt,md --pattern 'formal(?!idade)' --expect 10 --lot-files-expect 495 --lot-before-expect 804 --level source] exit 6 | [population] 2547/2547 (lot 495) | [commit] 0a43f7c2103e | [source] audit PT-PT 2026-12-01 + normalize_ptpt --check + Playwright | [niveau] PASS_SOURCE + PASS_REGEN | [production] NON VÉRIFIÉE | [exceptions] 0
+
+BASE: 1597fa91a99e5e9496f5c86ee1b37da8f496663b
+HEAD: 0a43f7c2103e86c756ff1cd4e00fc46aca630f97
+FILES_SHA256: 0b0b7094e87351d7a0f0ce3d38909f92e78219499427926cad19276c9688e467
+POPULATION: 2547
