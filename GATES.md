@@ -1,7 +1,7 @@
 # GATES.md — Doctrine SEO/GEO/AEO CU (§9), 2026-12-01
 BASE: 5d8a67466
-HEAD: e660e1ff1
-FILES_SHA256: 14e74e09802018a556b2c0c1f366cf1975cdcc7cc05f3d97d352a17ebb27d89d
+HEAD: ad2861baf
+FILES_SHA256: 9982b5b710572f1c16eba54cf5cc5cc42499acb0e2ced2ddef37bace2a97745f
 POPULATION: 2611
 BRANCH: fix/cu-geo-aeo-20261201
 
@@ -36,7 +36,7 @@ Attendu : 1 799 blocs answer-first ajoutés + 74 blocs existants nettoyés (« c
 
 ## Invariants
 - Les 107 fichiers du lot #569 (77 fosse, 23 Espagne, 7 hors zone) ne sont ni modifiés ni supprimés ici ; `/desentupimento-esgoto.html` conservé et inclus.
-- Aucun changement d'URL, de sitemap, de `vercel.json`, de `robots.txt` ; sitemaps identiques à `origin/main`.
+- Aucun changement d'URL ; `sitemap.xml` et `public/sitemap.xml` régénérés (lastmod des 1 909 pages), mêmes 1 487 URLs ; `vercel.json` et `robots.txt` inchangés.
 - Aucune modification de prix/horaires : `origin/main` est déjà conforme 09h–18h / 18h–9h.
 - `llms.txt` : seule la mention « fossa » retirée de la liste des urgences ; `llms-full.txt` inchangé.
 - Service JSON-LD : provider `Plumber` identique (nom, téléphone, URL) à l'entité existante ; pas de nouveau prix inventé.
