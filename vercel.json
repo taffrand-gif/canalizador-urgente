@@ -1735,6 +1735,13 @@
     }
   ],
   "redirects": [
+    {"source": "/canalizador-distrito-de-guarda", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-frende", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-queiriz", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-valadares", "destination": "/", "statusCode": 410},
+    {"source": "/distritos/guarda", "destination": "/", "statusCode": 410},
+    {"source": "/villages/mesao-frio-frende", "destination": "/", "statusCode": 410},
+    {"source": "/villages/mesao-frio-valadares", "destination": "/", "statusCode": 410},
 
     {"source": "/canalizador-cerezal-de-penahorcada", "destination": "/", "statusCode": 410},
     {"source": "/canalizador-fariza-de-sayago", "destination": "/", "statusCode": 410},

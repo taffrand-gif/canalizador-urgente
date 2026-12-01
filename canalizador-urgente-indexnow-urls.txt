@@ -498,7 +498,6 @@ https://canalizador-urgente.pt/canalizador-desentupimento-vilarandelo
 https://canalizador-urgente.pt/canalizador-desentupimento-vimioso
 https://canalizador-urgente.pt/canalizador-desentupimento-vinhais
 https://canalizador-urgente.pt/canalizador-distrito-de-braganca
-https://canalizador-urgente.pt/canalizador-distrito-de-guarda
 https://canalizador-urgente.pt/canalizador-distrito-de-vila-real
 https://canalizador-urgente.pt/canalizador-donai
 https://canalizador-urgente.pt/canalizador-donoes
@@ -650,7 +649,6 @@ https://canalizador-urgente.pt/canalizador-freixo-de-baixo
 https://canalizador-urgente.pt/canalizador-freixo-de-cima
 https://canalizador-urgente.pt/canalizador-freixo-de-espada-a-cinta
 https://canalizador-urgente.pt/canalizador-freixo-de-numao
-https://canalizador-urgente.pt/canalizador-frende
 https://canalizador-urgente.pt/canalizador-fresulfe
 https://canalizador-urgente.pt/canalizador-fridao
 https://canalizador-urgente.pt/canalizador-frieira
@@ -1063,7 +1061,6 @@ https://canalizador-urgente.pt/canalizador-prova
 https://canalizador-urgente.pt/canalizador-provesende
 https://canalizador-urgente.pt/canalizador-pruoba
 https://canalizador-urgente.pt/canalizador-queimadela
-https://canalizador-urgente.pt/canalizador-queiriz
 https://canalizador-urgente.pt/canalizador-quinta-da-roca
 https://canalizador-urgente.pt/canalizador-quinta-de-montezinho
 https://canalizador-urgente.pt/canalizador-quinta-de-pero-martins
@@ -1583,7 +1580,6 @@ https://canalizador-urgente.pt/canalizador-urgente-vinhais
 https://canalizador-urgente.pt/canalizador-urros
 https://canalizador-urgente.pt/canalizador-uva
 https://canalizador-urgente.pt/canalizador-vacalar
-https://canalizador-urgente.pt/canalizador-valadares
 https://canalizador-urgente.pt/canalizador-valbom-da-trindade
 https://canalizador-urgente.pt/canalizador-valbom-de-figos
 https://canalizador-urgente.pt/canalizador-valdigem
@@ -1768,7 +1764,6 @@ https://canalizador-urgente.pt/concelhos/vinhais
 https://canalizador-urgente.pt/contactos
 https://canalizador-urgente.pt/distritos/braganca
 https://canalizador-urgente.pt/distritos/douro
-https://canalizador-urgente.pt/distritos/guarda
 https://canalizador-urgente.pt/distritos/tras-os-montes
 https://canalizador-urgente.pt/distritos/vila-real
 https://canalizador-urgente.pt/equipa
