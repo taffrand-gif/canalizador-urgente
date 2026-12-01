@@ -21,6 +21,7 @@ BASE = "https://canalizador-urgente.pt"
 TEL = "+351 928 484 451"
 TEL_RAW = "928484451"
 HUB = "Macedo de Cavaleiros"
+INVALID_LOCALITY_MARKERS = ("Casa do Povo", "Sede da Junta", "Junta de Freguesia")
 
 def page(c, locs):
     name = c["name"]; slug = c["slug"]; district = c["district"]; zone = c["zone"]
@@ -36,7 +37,11 @@ def page(c, locs):
                      f"Deslocamo-nos a todo o concelho de {name}.")
 
     if locs:
-        items = "".join(f"<li>{l['name']}</li>" for l in locs)
+        items = "".join(
+            f"<li>{l['name']}</li>"
+            for l in locs
+            if not any(m in l['name'] for m in INVALID_LOCALITY_MARKERS)
+        )
         locs_block = f"""
  <h2>Localidades servidas na zona de {name}</h2>
  <p>Deslocamo-nos a {name} e às localidades em redor. Algumas das localidades que servimos nesta zona:</p>
@@ -164,13 +169,13 @@ window.trackWhatsAppClick = function(source) {{ gtag('event', 'click_whatsapp', 
  </div>
 
  <h2>Sobre a Norte Reparos</h2>
- <p>A Norte Reparos é uma equipa de canalizadores com base em {HUB}, ao serviço do concelho de {name} e de toda a região transmontana. Atendimento 24 horas por dia, 7 dias por semana, incluindo fins de semana e feriados. Fatura com NIF e garantia sobre os trabalhos realizados.</p>
+ <p>A Norte Reparos é uma equipa de canalizadores com base em {HUB}, ao serviço do concelho de {name} e de toda a região transmontana. Atendimento 24 horas por dia, 7 dias por semana, incluindo fins de semana e feriados. Fatura com NIF e garantia do fabricante nos equipamentos e peças.</p>
 
  <h2>Perguntas frequentes — Canalizador em {name}</h2>
  <p><strong>Quanto tempo demoram a chegar a {name}?</strong><br>{faq_time(c)}</p>
  <p style="margin-top:1rem"><strong>Quanto custa a deslocação?</strong><br>{desloc_day} € em dias úteis (9h–18h) e {desloc_night} € à noite, fins de semana e feriados.</p>
  <p style="margin-top:1rem"><strong>Atendem de noite, fins de semana e feriados?</strong><br>Sim, 24h por dia, 7 dias por semana. Aplica-se a tarifa correspondente ao horário.</p>
- <p style="margin-top:1rem"><strong>Emitem fatura?</strong><br>Sim, fatura detalhada com NIF e garantia sobre os trabalhos.</p>
+ <p style="margin-top:1rem"><strong>Emitem fatura?</strong><br>Sim, fatura detalhada com NIF. Nos equipamentos e peças aplica-se a garantia do fabricante.</p>
 
  <div class="cta">
  <h2 style="color:#fff">Precisa de canalizador em {name}?</h2>

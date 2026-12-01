@@ -1735,282 +1735,1381 @@
     }
   ],
   "redirects": [
-    {"source": "/canalizador-borba-de-godim", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-gouveia-sao-simao", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-baldos", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-vila-garcia", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-monteiras", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-colo-de-pito", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-mezio", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-distrito-de-guarda", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-frende", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-queiriz", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-valadares", "destination": "/", "statusCode": 410},
-    {"source": "/distritos/guarda", "destination": "/", "statusCode": 410},
-    {"source": "/villages/mesao-frio-frende", "destination": "/", "statusCode": 410},
-    {"source": "/villages/mesao-frio-valadares", "destination": "/", "statusCode": 410},
-
-    {"source": "/canalizador-cerezal-de-penahorcada", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fariza-de-sayago", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-monterrei", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-o-rios", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-pedralba-de-la-praderia", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-samir-de-los-canos", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-truchas-trueitas", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-urgente-a-gudina", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-urgente-a-gudiña", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-urgente-o-rios", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-urgente-o-riós", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-urgente-pias", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-urgente-pías", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-urgente-vern", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-urgente-vilardevos", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-urgente-vilardevós", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-urgente-vilarino-de-conso", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-urgente-vilariño-de-conso", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-vern", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-vilardevos", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-vilvestre", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-andavas", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-ombra", "destination": "/", "statusCode": 410},
-
-    {"source": "/blog/fossa-enchendo-urgente", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-alfandega-da-fe", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-alijo", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-almendra", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-amarante", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-braganca", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-armamar", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-boticas", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-britiande", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-cambres", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-carrazeda-de-ansiaes", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-carrazedo-de-montenegro", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-cumieira", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-argozelo", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-chaves", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-cerva", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-cedovim", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-ervedosa-do-douro", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-favaios", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-figueira-de-castelo-rodrigo", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-lixa", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-freixo-de-espada-a-cinta", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-freixo-de-numao", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-lalim", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-izeda", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-lazarim", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-marco-de-canaveses", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-lordelo", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-macedo-de-cavaleiros", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-lamego", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-mesao-frio", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-marialva", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-miranda-do-douro", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-mondim-da-beira", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-mirandela", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-mogadouro", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-mondim-de-basto", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-montalegre", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-moucos", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-murca", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-pedras-salgadas", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-peso-da-regua", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-penedono", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-resende", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-pinhao", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-ribeira-de-pena", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-sabrosa", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-salzedas", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-sanfins-do-douro", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-santa-marta-de-penaguiao", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-santa-marinha-do-zezere", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-santo-estevao", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-sao-cosmado", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-sao-joao-de-tarouca", "destination": "/canalizador-sao-joao-de-tarouca", "statusCode": 301},
-    {"source": "/canalizador-fossa-septica-sao-joao-da-pesqueira", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-sao-martinho-de-anta", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-sao-martinho-de-mouros", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-sendim", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-sernancelhe", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-tarouca", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-tabuaco", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-torre-de-dona-chama", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-vern", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-trevoes", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-torre-de-moncorvo", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-valdigem", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-valpacos", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-vidago", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-vila-flor", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-vila-franca-das-naves", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-vila-pouca-de-aguiar", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-vila-real", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-vilar-de-macada", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-vimioso", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-vinhais", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-vilarandelo", "destination": "/", "statusCode": 410},
-    {"source": "/canalizador-fossa-septica-vila-nova-de-foz-coa", "destination": "/", "statusCode": 410},
-    {"source": "/sitemap-priority.xml", "destination": "/sitemap.xml", "statusCode": 301},
-    {"source": "/public", "destination": "/", "statusCode": 301},
-    {"source": "/public.html", "destination": "/", "statusCode": 301},
-    {"source": "/public/avaliacoes-clientes", "destination": "/testemunhos", "statusCode": 301},
-    {"source": "/public/avaliacoes-clientes.html", "destination": "/testemunhos", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-aguiar-da-beira", "destination": "/canalizador-aguiar-da-beira", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-aguiar-da-beira.html", "destination": "/canalizador-aguiar-da-beira", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-alfandega-da-fe", "destination": "/canalizador-urgente-alfandega-da-fe", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-alfandega-da-fe.html", "destination": "/canalizador-urgente-alfandega-da-fe", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-alijo", "destination": "/canalizador-urgente-alijo", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-alijo.html", "destination": "/canalizador-urgente-alijo", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-almendra", "destination": "/canalizador-urgente-almendra", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-almendra.html", "destination": "/canalizador-urgente-almendra", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-argozelo", "destination": "/canalizador-urgente-argozelo", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-argozelo.html", "destination": "/canalizador-urgente-argozelo", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-armamar", "destination": "/canalizador-urgente-armamar", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-armamar.html", "destination": "/canalizador-urgente-armamar", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-bornes", "destination": "/canalizador-urgente-bornes", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-bornes.html", "destination": "/canalizador-urgente-bornes", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-boticas", "destination": "/canalizador-urgente-boticas", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-boticas.html", "destination": "/canalizador-urgente-boticas", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-braganca", "destination": "/canalizador-urgente-braganca", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-braganca.html", "destination": "/canalizador-urgente-braganca", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-britiande", "destination": "/canalizador-urgente-britiande", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-britiande.html", "destination": "/canalizador-urgente-britiande", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-cambres", "destination": "/canalizador-urgente-cambres", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-cambres.html", "destination": "/canalizador-urgente-cambres", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-carrazeda-de-ansiaes", "destination": "/canalizador-urgente-carrazeda-de-ansiaes", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-carrazeda-de-ansiaes.html", "destination": "/canalizador-urgente-carrazeda-de-ansiaes", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-carrazedo-de-montenegro", "destination": "/canalizador-urgente-carrazedo-de-montenegro", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-carrazedo-de-montenegro.html", "destination": "/canalizador-urgente-carrazedo-de-montenegro", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-cedovim", "destination": "/canalizador-urgente-cedovim", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-cedovim.html", "destination": "/canalizador-urgente-cedovim", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-chacim", "destination": "/canalizador-urgente-chacim", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-chacim.html", "destination": "/canalizador-urgente-chacim", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-chaves", "destination": "/canalizador-urgente-chaves", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-chaves.html", "destination": "/canalizador-urgente-chaves", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-corticos", "destination": "/canalizador-urgente-corticos", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-corticos.html", "destination": "/canalizador-urgente-corticos", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-cumieira", "destination": "/canalizador-urgente-cumieira", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-cumieira.html", "destination": "/canalizador-urgente-cumieira", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-ervedosa-do-douro", "destination": "/canalizador-urgente-ervedosa-do-douro", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-ervedosa-do-douro.html", "destination": "/canalizador-urgente-ervedosa-do-douro", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-favaios", "destination": "/canalizador-urgente-favaios", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-favaios.html", "destination": "/canalizador-urgente-favaios", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-figueira-de-castelo-rodrigo", "destination": "/canalizador-urgente-figueira-de-castelo-rodrigo", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-figueira-de-castelo-rodrigo.html", "destination": "/canalizador-urgente-figueira-de-castelo-rodrigo", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-freixo-de-espada-a-cinta", "destination": "/canalizador-urgente-freixo-de-espada-a-cinta", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-freixo-de-espada-a-cinta.html", "destination": "/canalizador-urgente-freixo-de-espada-a-cinta", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-freixo-de-numao", "destination": "/canalizador-urgente-freixo-de-numao", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-freixo-de-numao.html", "destination": "/canalizador-urgente-freixo-de-numao", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-izeda", "destination": "/canalizador-urgente-izeda", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-izeda.html", "destination": "/canalizador-urgente-izeda", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-lagoa", "destination": "/canalizador-urgente-lagoa", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-lagoa.html", "destination": "/canalizador-urgente-lagoa", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-lalim", "destination": "/canalizador-urgente-lalim", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-lalim.html", "destination": "/canalizador-urgente-lalim", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-lamego", "destination": "/canalizador-urgente-lamego", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-lamego.html", "destination": "/canalizador-urgente-lamego", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-lazarim", "destination": "/canalizador-urgente-lazarim", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-lazarim.html", "destination": "/canalizador-urgente-lazarim", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-lordelo", "destination": "/canalizador-urgente-lordelo", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-lordelo.html", "destination": "/canalizador-urgente-lordelo", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-macedo-de-cavaleiros", "destination": "/canalizador-urgente-macedo-de-cavaleiros", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-macedo-de-cavaleiros.html", "destination": "/canalizador-urgente-macedo-de-cavaleiros", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-marialva", "destination": "/canalizador-urgente-marialva", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-marialva.html", "destination": "/canalizador-urgente-marialva", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-mesao-frio", "destination": "/canalizador-urgente-mesao-frio", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-mesao-frio.html", "destination": "/canalizador-urgente-mesao-frio", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-miranda-do-douro", "destination": "/canalizador-urgente-miranda-do-douro", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-miranda-do-douro.html", "destination": "/canalizador-urgente-miranda-do-douro", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-mirandela", "destination": "/canalizador-urgente-mirandela", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-mirandela.html", "destination": "/canalizador-urgente-mirandela", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-mogadouro", "destination": "/canalizador-urgente-mogadouro", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-mogadouro.html", "destination": "/canalizador-urgente-mogadouro", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-mondim-da-beira", "destination": "/canalizador-urgente-mondim-da-beira", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-mondim-da-beira.html", "destination": "/canalizador-urgente-mondim-da-beira", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-montalegre", "destination": "/canalizador-urgente-montalegre", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-montalegre.html", "destination": "/canalizador-urgente-montalegre", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-morais", "destination": "/canalizador-urgente-morais", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-morais.html", "destination": "/canalizador-urgente-morais", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-moucos", "destination": "/canalizador-urgente-moucos", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-moucos.html", "destination": "/canalizador-urgente-moucos", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-murca", "destination": "/canalizador-urgente-murca", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-murca.html", "destination": "/canalizador-urgente-murca", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-olmos", "destination": "/canalizador-olmos", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-olmos.html", "destination": "/canalizador-olmos", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-pedras-salgadas", "destination": "/canalizador-urgente-pedras-salgadas", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-pedras-salgadas.html", "destination": "/canalizador-urgente-pedras-salgadas", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-penedono", "destination": "/canalizador-urgente-penedono", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-penedono.html", "destination": "/canalizador-urgente-penedono", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-peso-da-regua", "destination": "/canalizador-urgente-peso-da-regua", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-peso-da-regua.html", "destination": "/canalizador-urgente-peso-da-regua", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-pinhao", "destination": "/canalizador-urgente-pinhao", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-pinhao.html", "destination": "/canalizador-urgente-pinhao", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-podence", "destination": "/canalizador-urgente-podence", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-podence.html", "destination": "/canalizador-urgente-podence", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-ribeira-de-pena", "destination": "/canalizador-urgente-ribeira-de-pena", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-ribeira-de-pena.html", "destination": "/canalizador-urgente-ribeira-de-pena", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-sabrosa", "destination": "/canalizador-urgente-sabrosa", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-sabrosa.html", "destination": "/canalizador-urgente-sabrosa", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-salzedas", "destination": "/canalizador-urgente-salzedas", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-salzedas.html", "destination": "/canalizador-urgente-salzedas", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-sanfins-do-douro", "destination": "/canalizador-urgente-sanfins-do-douro", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-sanfins-do-douro.html", "destination": "/canalizador-urgente-sanfins-do-douro", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-santa-marta-de-penaguiao", "destination": "/canalizador-urgente-santa-marta-de-penaguiao", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-santa-marta-de-penaguiao.html", "destination": "/canalizador-urgente-santa-marta-de-penaguiao", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-santo-estevao", "destination": "/canalizador-urgente-santo-estevao", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-santo-estevao.html", "destination": "/canalizador-urgente-santo-estevao", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-sao-cosmado", "destination": "/canalizador-urgente-sao-cosmado", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-sao-cosmado.html", "destination": "/canalizador-urgente-sao-cosmado", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-sao-joao-da-pesqueira", "destination": "/canalizador-urgente-sao-joao-da-pesqueira", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-sao-joao-da-pesqueira.html", "destination": "/canalizador-urgente-sao-joao-da-pesqueira", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-sao-joao-de-tarouca", "destination": "/canalizador-urgente-sao-joao-de-tarouca", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-sao-joao-de-tarouca.html", "destination": "/canalizador-urgente-sao-joao-de-tarouca", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-sao-martinho-de-anta", "destination": "/canalizador-urgente-sao-martinho-de-anta", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-sao-martinho-de-anta.html", "destination": "/canalizador-urgente-sao-martinho-de-anta", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-sendim", "destination": "/canalizador-urgente-sendim", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-sendim.html", "destination": "/canalizador-urgente-sendim", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-sernancelhe", "destination": "/canalizador-urgente-sernancelhe", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-sernancelhe.html", "destination": "/canalizador-urgente-sernancelhe", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-tabuaco", "destination": "/canalizador-urgente-tabuaco", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-tabuaco.html", "destination": "/canalizador-urgente-tabuaco", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-tarouca", "destination": "/canalizador-urgente-tarouca", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-tarouca.html", "destination": "/canalizador-urgente-tarouca", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-torre-de-dona-chama", "destination": "/canalizador-urgente-torre-de-dona-chama", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-torre-de-dona-chama.html", "destination": "/canalizador-urgente-torre-de-dona-chama", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-torre-de-moncorvo", "destination": "/canalizador-urgente-torre-de-moncorvo", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-torre-de-moncorvo.html", "destination": "/canalizador-urgente-torre-de-moncorvo", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-trevoes", "destination": "/canalizador-urgente-trevoes", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-trevoes.html", "destination": "/canalizador-urgente-trevoes", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-valdigem", "destination": "/canalizador-urgente-valdigem", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-valdigem.html", "destination": "/canalizador-urgente-valdigem", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-vale-de-prados", "destination": "/canalizador-urgente-vale-de-prados", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-vale-de-prados.html", "destination": "/canalizador-urgente-vale-de-prados", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-valpacos", "destination": "/canalizador-urgente-valpacos", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-valpacos.html", "destination": "/canalizador-urgente-valpacos", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-vidago", "destination": "/canalizador-urgente-vidago", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-vidago.html", "destination": "/canalizador-urgente-vidago", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-vila-flor", "destination": "/canalizador-urgente-vila-flor", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-vila-flor.html", "destination": "/canalizador-urgente-vila-flor", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-vila-franca-das-naves", "destination": "/canalizador-urgente-vila-franca-das-naves", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-vila-franca-das-naves.html", "destination": "/canalizador-urgente-vila-franca-das-naves", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-vila-nova-de-foz-coa", "destination": "/canalizador-urgente-vila-nova-de-foz-coa", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-vila-nova-de-foz-coa.html", "destination": "/canalizador-urgente-vila-nova-de-foz-coa", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-vila-pouca-de-aguiar", "destination": "/canalizador-urgente-vila-pouca-de-aguiar", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-vila-pouca-de-aguiar.html", "destination": "/canalizador-urgente-vila-pouca-de-aguiar", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-vila-real", "destination": "/canalizador-urgente-vila-real", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-vila-real.html", "destination": "/canalizador-urgente-vila-real", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-vilar-de-macada", "destination": "/canalizador-urgente-vilar-de-macada", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-vilar-de-macada.html", "destination": "/canalizador-urgente-vilar-de-macada", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-vilarandelo", "destination": "/canalizador-urgente-vilarandelo", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-vilarandelo.html", "destination": "/canalizador-urgente-vilarandelo", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-vimioso", "destination": "/canalizador-urgente-vimioso", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-vimioso.html", "destination": "/canalizador-urgente-vimioso", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-vinhais", "destination": "/canalizador-urgente-vinhais", "statusCode": 301},
-    {"source": "/public/canalizador-urgente-vinhais.html", "destination": "/canalizador-urgente-vinhais", "statusCode": 301},
-    {"source": "/public/index", "destination": "/", "statusCode": 301},
-    {"source": "/public/index.html", "destination": "/", "statusCode": 301},
-    { "source": "/(.*)\\.md", "destination": "/", "statusCode": 410 },
+    {
+      "source": "/canalizador-casa-do-povo-e-sede-da-junta-de-freguesia",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-borba-de-godim",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-gouveia-sao-simao",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-baldos",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-vila-garcia",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-monteiras",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-colo-de-pito",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-mezio",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-distrito-de-guarda",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-frende",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-queiriz",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-valadares",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/distritos/guarda",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/villages/mesao-frio-frende",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/villages/mesao-frio-valadares",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-cerezal-de-penahorcada",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fariza-de-sayago",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-monterrei",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-o-rios",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-pedralba-de-la-praderia",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-samir-de-los-canos",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-truchas-trueitas",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-urgente-a-gudina",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-urgente-a-gudiña",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-urgente-o-rios",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-urgente-o-riós",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-urgente-pias",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-urgente-pías",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-urgente-vern",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-urgente-vilardevos",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-urgente-vilardevós",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-urgente-vilarino-de-conso",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-urgente-vilariño-de-conso",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-vern",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-vilardevos",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-vilvestre",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-andavas",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-ombra",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/blog/fossa-enchendo-urgente",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-alfandega-da-fe",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-alijo",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-almendra",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-amarante",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-braganca",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-armamar",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-boticas",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-britiande",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-cambres",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-carrazeda-de-ansiaes",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-carrazedo-de-montenegro",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-cumieira",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-argozelo",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-chaves",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-cerva",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-cedovim",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-ervedosa-do-douro",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-favaios",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-figueira-de-castelo-rodrigo",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-lixa",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-freixo-de-espada-a-cinta",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-freixo-de-numao",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-lalim",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-izeda",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-lazarim",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-marco-de-canaveses",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-lordelo",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-macedo-de-cavaleiros",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-lamego",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-mesao-frio",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-marialva",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-miranda-do-douro",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-mondim-da-beira",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-mirandela",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-mogadouro",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-mondim-de-basto",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-montalegre",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-moucos",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-murca",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-pedras-salgadas",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-peso-da-regua",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-penedono",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-resende",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-pinhao",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-ribeira-de-pena",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-sabrosa",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-salzedas",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-sanfins-do-douro",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-santa-marta-de-penaguiao",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-santa-marinha-do-zezere",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-santo-estevao",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-sao-cosmado",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-sao-joao-de-tarouca",
+      "destination": "/canalizador-sao-joao-de-tarouca",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-fossa-septica-sao-joao-da-pesqueira",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-sao-martinho-de-anta",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-sao-martinho-de-mouros",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-sendim",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-sernancelhe",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-tarouca",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-tabuaco",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-torre-de-dona-chama",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-vern",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-trevoes",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-torre-de-moncorvo",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-valdigem",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-valpacos",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-vidago",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-vila-flor",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-vila-franca-das-naves",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-vila-pouca-de-aguiar",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-vila-real",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-vilar-de-macada",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-vimioso",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-vinhais",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-vilarandelo",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/canalizador-fossa-septica-vila-nova-de-foz-coa",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/sitemap-priority.xml",
+      "destination": "/sitemap.xml",
+      "statusCode": 301
+    },
+    {
+      "source": "/public",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/public.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/avaliacoes-clientes",
+      "destination": "/testemunhos",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/avaliacoes-clientes.html",
+      "destination": "/testemunhos",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-aguiar-da-beira",
+      "destination": "/canalizador-aguiar-da-beira",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-aguiar-da-beira.html",
+      "destination": "/canalizador-aguiar-da-beira",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-alfandega-da-fe",
+      "destination": "/canalizador-urgente-alfandega-da-fe",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-alfandega-da-fe.html",
+      "destination": "/canalizador-urgente-alfandega-da-fe",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-alijo",
+      "destination": "/canalizador-urgente-alijo",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-alijo.html",
+      "destination": "/canalizador-urgente-alijo",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-almendra",
+      "destination": "/canalizador-urgente-almendra",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-almendra.html",
+      "destination": "/canalizador-urgente-almendra",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-argozelo",
+      "destination": "/canalizador-urgente-argozelo",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-argozelo.html",
+      "destination": "/canalizador-urgente-argozelo",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-armamar",
+      "destination": "/canalizador-urgente-armamar",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-armamar.html",
+      "destination": "/canalizador-urgente-armamar",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-bornes",
+      "destination": "/canalizador-urgente-bornes",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-bornes.html",
+      "destination": "/canalizador-urgente-bornes",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-boticas",
+      "destination": "/canalizador-urgente-boticas",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-boticas.html",
+      "destination": "/canalizador-urgente-boticas",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-braganca",
+      "destination": "/canalizador-urgente-braganca",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-braganca.html",
+      "destination": "/canalizador-urgente-braganca",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-britiande",
+      "destination": "/canalizador-urgente-britiande",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-britiande.html",
+      "destination": "/canalizador-urgente-britiande",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-cambres",
+      "destination": "/canalizador-urgente-cambres",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-cambres.html",
+      "destination": "/canalizador-urgente-cambres",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-carrazeda-de-ansiaes",
+      "destination": "/canalizador-urgente-carrazeda-de-ansiaes",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-carrazeda-de-ansiaes.html",
+      "destination": "/canalizador-urgente-carrazeda-de-ansiaes",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-carrazedo-de-montenegro",
+      "destination": "/canalizador-urgente-carrazedo-de-montenegro",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-carrazedo-de-montenegro.html",
+      "destination": "/canalizador-urgente-carrazedo-de-montenegro",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-cedovim",
+      "destination": "/canalizador-urgente-cedovim",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-cedovim.html",
+      "destination": "/canalizador-urgente-cedovim",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-chacim",
+      "destination": "/canalizador-urgente-chacim",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-chacim.html",
+      "destination": "/canalizador-urgente-chacim",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-chaves",
+      "destination": "/canalizador-urgente-chaves",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-chaves.html",
+      "destination": "/canalizador-urgente-chaves",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-corticos",
+      "destination": "/canalizador-urgente-corticos",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-corticos.html",
+      "destination": "/canalizador-urgente-corticos",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-cumieira",
+      "destination": "/canalizador-urgente-cumieira",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-cumieira.html",
+      "destination": "/canalizador-urgente-cumieira",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-ervedosa-do-douro",
+      "destination": "/canalizador-urgente-ervedosa-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-ervedosa-do-douro.html",
+      "destination": "/canalizador-urgente-ervedosa-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-favaios",
+      "destination": "/canalizador-urgente-favaios",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-favaios.html",
+      "destination": "/canalizador-urgente-favaios",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-figueira-de-castelo-rodrigo",
+      "destination": "/canalizador-urgente-figueira-de-castelo-rodrigo",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-figueira-de-castelo-rodrigo.html",
+      "destination": "/canalizador-urgente-figueira-de-castelo-rodrigo",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-freixo-de-espada-a-cinta",
+      "destination": "/canalizador-urgente-freixo-de-espada-a-cinta",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-freixo-de-espada-a-cinta.html",
+      "destination": "/canalizador-urgente-freixo-de-espada-a-cinta",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-freixo-de-numao",
+      "destination": "/canalizador-urgente-freixo-de-numao",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-freixo-de-numao.html",
+      "destination": "/canalizador-urgente-freixo-de-numao",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-izeda",
+      "destination": "/canalizador-urgente-izeda",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-izeda.html",
+      "destination": "/canalizador-urgente-izeda",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-lagoa",
+      "destination": "/canalizador-urgente-lagoa",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-lagoa.html",
+      "destination": "/canalizador-urgente-lagoa",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-lalim",
+      "destination": "/canalizador-urgente-lalim",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-lalim.html",
+      "destination": "/canalizador-urgente-lalim",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-lamego",
+      "destination": "/canalizador-urgente-lamego",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-lamego.html",
+      "destination": "/canalizador-urgente-lamego",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-lazarim",
+      "destination": "/canalizador-urgente-lazarim",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-lazarim.html",
+      "destination": "/canalizador-urgente-lazarim",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-lordelo",
+      "destination": "/canalizador-urgente-lordelo",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-lordelo.html",
+      "destination": "/canalizador-urgente-lordelo",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-macedo-de-cavaleiros",
+      "destination": "/canalizador-urgente-macedo-de-cavaleiros",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-macedo-de-cavaleiros.html",
+      "destination": "/canalizador-urgente-macedo-de-cavaleiros",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-marialva",
+      "destination": "/canalizador-urgente-marialva",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-marialva.html",
+      "destination": "/canalizador-urgente-marialva",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-mesao-frio",
+      "destination": "/canalizador-urgente-mesao-frio",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-mesao-frio.html",
+      "destination": "/canalizador-urgente-mesao-frio",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-miranda-do-douro",
+      "destination": "/canalizador-urgente-miranda-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-miranda-do-douro.html",
+      "destination": "/canalizador-urgente-miranda-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-mirandela",
+      "destination": "/canalizador-urgente-mirandela",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-mirandela.html",
+      "destination": "/canalizador-urgente-mirandela",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-mogadouro",
+      "destination": "/canalizador-urgente-mogadouro",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-mogadouro.html",
+      "destination": "/canalizador-urgente-mogadouro",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-mondim-da-beira",
+      "destination": "/canalizador-urgente-mondim-da-beira",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-mondim-da-beira.html",
+      "destination": "/canalizador-urgente-mondim-da-beira",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-montalegre",
+      "destination": "/canalizador-urgente-montalegre",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-montalegre.html",
+      "destination": "/canalizador-urgente-montalegre",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-morais",
+      "destination": "/canalizador-urgente-morais",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-morais.html",
+      "destination": "/canalizador-urgente-morais",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-moucos",
+      "destination": "/canalizador-urgente-moucos",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-moucos.html",
+      "destination": "/canalizador-urgente-moucos",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-murca",
+      "destination": "/canalizador-urgente-murca",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-murca.html",
+      "destination": "/canalizador-urgente-murca",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-olmos",
+      "destination": "/canalizador-olmos",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-olmos.html",
+      "destination": "/canalizador-olmos",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-pedras-salgadas",
+      "destination": "/canalizador-urgente-pedras-salgadas",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-pedras-salgadas.html",
+      "destination": "/canalizador-urgente-pedras-salgadas",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-penedono",
+      "destination": "/canalizador-urgente-penedono",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-penedono.html",
+      "destination": "/canalizador-urgente-penedono",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-peso-da-regua",
+      "destination": "/canalizador-urgente-peso-da-regua",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-peso-da-regua.html",
+      "destination": "/canalizador-urgente-peso-da-regua",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-pinhao",
+      "destination": "/canalizador-urgente-pinhao",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-pinhao.html",
+      "destination": "/canalizador-urgente-pinhao",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-podence",
+      "destination": "/canalizador-urgente-podence",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-podence.html",
+      "destination": "/canalizador-urgente-podence",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-ribeira-de-pena",
+      "destination": "/canalizador-urgente-ribeira-de-pena",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-ribeira-de-pena.html",
+      "destination": "/canalizador-urgente-ribeira-de-pena",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-sabrosa",
+      "destination": "/canalizador-urgente-sabrosa",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-sabrosa.html",
+      "destination": "/canalizador-urgente-sabrosa",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-salzedas",
+      "destination": "/canalizador-urgente-salzedas",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-salzedas.html",
+      "destination": "/canalizador-urgente-salzedas",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-sanfins-do-douro",
+      "destination": "/canalizador-urgente-sanfins-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-sanfins-do-douro.html",
+      "destination": "/canalizador-urgente-sanfins-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-santa-marta-de-penaguiao",
+      "destination": "/canalizador-urgente-santa-marta-de-penaguiao",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-santa-marta-de-penaguiao.html",
+      "destination": "/canalizador-urgente-santa-marta-de-penaguiao",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-santo-estevao",
+      "destination": "/canalizador-urgente-santo-estevao",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-santo-estevao.html",
+      "destination": "/canalizador-urgente-santo-estevao",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-sao-cosmado",
+      "destination": "/canalizador-urgente-sao-cosmado",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-sao-cosmado.html",
+      "destination": "/canalizador-urgente-sao-cosmado",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-sao-joao-da-pesqueira",
+      "destination": "/canalizador-urgente-sao-joao-da-pesqueira",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-sao-joao-da-pesqueira.html",
+      "destination": "/canalizador-urgente-sao-joao-da-pesqueira",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-sao-joao-de-tarouca",
+      "destination": "/canalizador-urgente-sao-joao-de-tarouca",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-sao-joao-de-tarouca.html",
+      "destination": "/canalizador-urgente-sao-joao-de-tarouca",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-sao-martinho-de-anta",
+      "destination": "/canalizador-urgente-sao-martinho-de-anta",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-sao-martinho-de-anta.html",
+      "destination": "/canalizador-urgente-sao-martinho-de-anta",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-sendim",
+      "destination": "/canalizador-urgente-sendim",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-sendim.html",
+      "destination": "/canalizador-urgente-sendim",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-sernancelhe",
+      "destination": "/canalizador-urgente-sernancelhe",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-sernancelhe.html",
+      "destination": "/canalizador-urgente-sernancelhe",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-tabuaco",
+      "destination": "/canalizador-urgente-tabuaco",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-tabuaco.html",
+      "destination": "/canalizador-urgente-tabuaco",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-tarouca",
+      "destination": "/canalizador-urgente-tarouca",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-tarouca.html",
+      "destination": "/canalizador-urgente-tarouca",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-torre-de-dona-chama",
+      "destination": "/canalizador-urgente-torre-de-dona-chama",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-torre-de-dona-chama.html",
+      "destination": "/canalizador-urgente-torre-de-dona-chama",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-torre-de-moncorvo",
+      "destination": "/canalizador-urgente-torre-de-moncorvo",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-torre-de-moncorvo.html",
+      "destination": "/canalizador-urgente-torre-de-moncorvo",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-trevoes",
+      "destination": "/canalizador-urgente-trevoes",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-trevoes.html",
+      "destination": "/canalizador-urgente-trevoes",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-valdigem",
+      "destination": "/canalizador-urgente-valdigem",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-valdigem.html",
+      "destination": "/canalizador-urgente-valdigem",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-vale-de-prados",
+      "destination": "/canalizador-urgente-vale-de-prados",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-vale-de-prados.html",
+      "destination": "/canalizador-urgente-vale-de-prados",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-valpacos",
+      "destination": "/canalizador-urgente-valpacos",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-valpacos.html",
+      "destination": "/canalizador-urgente-valpacos",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-vidago",
+      "destination": "/canalizador-urgente-vidago",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-vidago.html",
+      "destination": "/canalizador-urgente-vidago",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-vila-flor",
+      "destination": "/canalizador-urgente-vila-flor",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-vila-flor.html",
+      "destination": "/canalizador-urgente-vila-flor",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-vila-franca-das-naves",
+      "destination": "/canalizador-urgente-vila-franca-das-naves",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-vila-franca-das-naves.html",
+      "destination": "/canalizador-urgente-vila-franca-das-naves",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-vila-nova-de-foz-coa",
+      "destination": "/canalizador-urgente-vila-nova-de-foz-coa",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-vila-nova-de-foz-coa.html",
+      "destination": "/canalizador-urgente-vila-nova-de-foz-coa",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-vila-pouca-de-aguiar",
+      "destination": "/canalizador-urgente-vila-pouca-de-aguiar",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-vila-pouca-de-aguiar.html",
+      "destination": "/canalizador-urgente-vila-pouca-de-aguiar",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-vila-real",
+      "destination": "/canalizador-urgente-vila-real",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-vila-real.html",
+      "destination": "/canalizador-urgente-vila-real",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-vilar-de-macada",
+      "destination": "/canalizador-urgente-vilar-de-macada",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-vilar-de-macada.html",
+      "destination": "/canalizador-urgente-vilar-de-macada",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-vilarandelo",
+      "destination": "/canalizador-urgente-vilarandelo",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-vilarandelo.html",
+      "destination": "/canalizador-urgente-vilarandelo",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-vimioso",
+      "destination": "/canalizador-urgente-vimioso",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-vimioso.html",
+      "destination": "/canalizador-urgente-vimioso",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-vinhais",
+      "destination": "/canalizador-urgente-vinhais",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/canalizador-urgente-vinhais.html",
+      "destination": "/canalizador-urgente-vinhais",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/index",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/public/index.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/(.*)\\.md",
+      "destination": "/",
+      "statusCode": 410
+    },
     {
       "source": "/:path*",
       "has": [
