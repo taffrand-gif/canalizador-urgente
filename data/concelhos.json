@@ -6,9 +6,10 @@
   "zone": 1,
   "grille_km": 0,
   "price": {
-   "desloc": 15,
-   "desde": 80,
-   "h2": 145
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 0.0,
@@ -25,9 +26,10 @@
   "zone": 2,
   "grille_km": 27,
   "price": {
-   "desloc": 25,
-   "desde": 90,
-   "h2": 155
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 27.4,
@@ -43,9 +45,10 @@
   "zone": 3,
   "grille_km": 31,
   "price": {
-   "desloc": 35,
-   "desde": 90,
-   "h2": 155
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 32.4,
@@ -61,9 +64,10 @@
   "zone": 3,
   "grille_km": 40,
   "price": {
-   "desloc": 35,
-   "desde": 90,
-   "h2": 155
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 41.4,
@@ -79,9 +83,10 @@
   "zone": 3,
   "grille_km": 42,
   "price": {
-   "desloc": 35,
-   "desde": 100,
-   "h2": 165
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 42.4,
@@ -97,9 +102,10 @@
   "zone": 3,
   "grille_km": 48,
   "price": {
-   "desloc": 35,
-   "desde": 110,
-   "h2": 175
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 48.0,
@@ -115,9 +121,10 @@
   "zone": 3,
   "grille_km": 48,
   "price": {
-   "desloc": 35,
-   "desde": 100,
-   "h2": 165
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 48.5,
@@ -133,9 +140,10 @@
   "zone": 3,
   "grille_km": 49,
   "price": {
-   "desloc": 35,
-   "desde": 100,
-   "h2": 165
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 48.7,
@@ -151,9 +159,10 @@
   "zone": 4,
   "grille_km": 51,
   "price": {
-   "desloc": 45,
-   "desde": 90,
-   "h2": 155
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 51.5,
@@ -169,9 +178,10 @@
   "zone": 4,
   "grille_km": 52,
   "price": {
-   "desloc": 45,
-   "desde": 100,
-   "h2": 165
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 52.2,
@@ -187,9 +197,10 @@
   "zone": 4,
   "grille_km": 54,
   "price": {
-   "desloc": 45,
-   "desde": 110,
-   "h2": 175
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 53.7,
@@ -205,9 +216,10 @@
   "zone": 4,
   "grille_km": 63,
   "price": {
-   "desloc": 45,
-   "desde": 110,
-   "h2": 175
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 63.0,
@@ -223,9 +235,10 @@
   "zone": 4,
   "grille_km": 64,
   "price": {
-   "desloc": 45,
-   "desde": 100,
-   "h2": 165
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 64.0,
@@ -241,9 +254,10 @@
   "zone": 5,
   "grille_km": 74,
   "price": {
-   "desloc": 55,
-   "desde": 120,
-   "h2": 185
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 73.9,
@@ -259,9 +273,10 @@
   "zone": 5,
   "grille_km": 75,
   "price": {
-   "desloc": 55,
-   "desde": 130,
-   "h2": 195
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 74.7,
@@ -277,9 +292,10 @@
   "zone": 5,
   "grille_km": 80,
   "price": {
-   "desloc": 55,
-   "desde": 110,
-   "h2": 175
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 79.8,
@@ -295,9 +311,10 @@
   "zone": 5,
   "grille_km": 82,
   "price": {
-   "desloc": 55,
-   "desde": 120,
-   "h2": 185
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 81.6,
@@ -313,9 +330,10 @@
   "zone": 5,
   "grille_km": 86,
   "price": {
-   "desloc": 55,
-   "desde": 120,
-   "h2": 185
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 85.7,
@@ -331,9 +349,10 @@
   "zone": 5,
   "grille_km": 89,
   "price": {
-   "desloc": 55,
-   "desde": 130,
-   "h2": 195
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 88.7,
@@ -349,9 +368,10 @@
   "zone": 6,
   "grille_km": 92,
   "price": {
-   "desloc": 65,
-   "desde": 110,
-   "h2": 175
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 92.2,
@@ -367,9 +387,10 @@
   "zone": 6,
   "grille_km": 94,
   "price": {
-   "desloc": 65,
-   "desde": 100,
-   "h2": 165
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 94.0,
@@ -385,9 +406,10 @@
   "zone": 6,
   "grille_km": 98,
   "price": {
-   "desloc": 65,
-   "desde": 130,
-   "h2": 195
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 98.1,
@@ -403,9 +425,10 @@
   "zone": 6,
   "grille_km": 98,
   "price": {
-   "desloc": 65,
-   "desde": 120,
-   "h2": 185
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 98.4,
@@ -421,9 +444,10 @@
   "zone": 6,
   "grille_km": 99,
   "price": {
-   "desloc": 65,
-   "desde": 130,
-   "h2": 195
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 99.4,
@@ -439,9 +463,10 @@
   "zone": 6,
   "grille_km": 103,
   "price": {
-   "desloc": 65,
-   "desde": 120,
-   "h2": 185
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 102.8,
@@ -457,9 +482,10 @@
   "zone": 6,
   "grille_km": 106,
   "price": {
-   "desloc": 65,
-   "desde": 120,
-   "h2": 185
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 105.6,
@@ -475,9 +501,10 @@
   "zone": 6,
   "grille_km": 111,
   "price": {
-   "desloc": 65,
-   "desde": 120,
-   "h2": 185
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 110.7,
@@ -493,9 +520,10 @@
   "zone": 6,
   "grille_km": 112,
   "price": {
-   "desloc": 65,
-   "desde": 120,
-   "h2": 185
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 111.9,
@@ -511,9 +539,10 @@
   "zone": 6,
   "grille_km": 113,
   "price": {
-   "desloc": 65,
-   "desde": 130,
-   "h2": 195
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 112.6,
@@ -529,9 +558,10 @@
   "zone": 6,
   "grille_km": 113,
   "price": {
-   "desloc": 65,
-   "desde": 120,
-   "h2": 185
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 112.7,
@@ -547,9 +577,10 @@
   "zone": 6,
   "grille_km": 114,
   "price": {
-   "desloc": 65,
-   "desde": 130,
-   "h2": 195
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 113.5,
@@ -565,9 +596,10 @@
   "zone": 6,
   "grille_km": 120,
   "price": {
-   "desloc": 65,
-   "desde": 130,
-   "h2": 195
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 119.9,
@@ -583,9 +615,10 @@
   "zone": 6,
   "grille_km": 129,
   "price": {
-   "desloc": 65,
-   "desde": 130,
-   "h2": 195
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": true,
   "route_km": 128.7,
@@ -601,13 +634,223 @@
   "zone": 6,
   "grille_km": null,
   "price": {
-   "desloc": 65,
-   "desde": 130,
-   "h2": 195
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
   },
   "indexable": false,
   "route_km": null,
   "route_min": null,
   "drive_time_status": "a_completar"
+ },
+ {
+  "name": "Mêda",
+  "slug": "meda",
+  "district": "Guarda",
+  "zone": 5,
+  "grille_km": 88,
+  "price": {
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
+  },
+  "indexable": true,
+  "route_km": 88.2,
+  "route_min": 90,
+  "lat": 40.930394,
+  "lon": -7.2517584,
+  "drive_time_status": "real_osrm"
+ },
+ {
+  "name": "Figueira de Castelo Rodrigo",
+  "slug": "figueira-de-castelo-rodrigo",
+  "district": "Guarda",
+  "zone": 6,
+  "grille_km": 99,
+  "price": {
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
+  },
+  "indexable": true,
+  "route_km": 99.2,
+  "route_min": 95,
+  "lat": 40.89751,
+  "lon": -6.96279,
+  "drive_time_status": "real_tomtom"
+ },
+ {
+  "name": "Pinhel",
+  "slug": "pinhel",
+  "district": "Guarda",
+  "zone": 6,
+  "grille_km": 104,
+  "price": {
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
+  },
+  "indexable": true,
+  "route_km": 103.7,
+  "route_min": 112,
+  "lat": 40.7794281,
+  "lon": -7.1031986,
+  "drive_time_status": "real_osrm"
+ },
+ {
+  "name": "Trancoso",
+  "slug": "trancoso",
+  "district": "Guarda",
+  "zone": 6,
+  "grille_km": 105,
+  "price": {
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
+  },
+  "indexable": true,
+  "route_km": 104.9,
+  "route_min": 94,
+  "lat": 40.7784861,
+  "lon": -7.3490995,
+  "drive_time_status": "real_osrm"
+ },
+ {
+  "name": "Tarouca",
+  "slug": "tarouca",
+  "district": "Viseu",
+  "zone": 6,
+  "grille_km": 118,
+  "price": {
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
+  },
+  "indexable": true,
+  "route_km": 117.6,
+  "route_min": 84,
+  "lat": 41.01624,
+  "lon": -7.7752378,
+  "drive_time_status": "real_tomtom"
+ },
+ {
+  "name": "Amarante",
+  "slug": "amarante",
+  "district": "Porto",
+  "zone": 6,
+  "grille_km": 118,
+  "price": {
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
+  },
+  "indexable": true,
+  "route_km": 118.3,
+  "route_min": 82,
+  "lat": 41.2699316,
+  "lon": -8.0804563,
+  "drive_time_status": "real_tomtom"
+ },
+ {
+  "name": "Almeida",
+  "slug": "almeida",
+  "district": "Guarda",
+  "zone": 6,
+  "grille_km": 121,
+  "price": {
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
+  },
+  "indexable": true,
+  "route_km": 121.3,
+  "route_min": 116,
+  "lat": 40.7260772,
+  "lon": -6.9065743,
+  "drive_time_status": "real_tomtom"
+ },
+ {
+  "name": "Celorico da Beira",
+  "slug": "celorico-da-beira",
+  "district": "Guarda",
+  "zone": 6,
+  "grille_km": 122,
+  "price": {
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
+  },
+  "indexable": true,
+  "route_km": 122.4,
+  "route_min": 107,
+  "lat": 40.6358841,
+  "lon": -7.3928446,
+  "drive_time_status": "real_tomtom"
+ },
+ {
+  "name": "Guarda",
+  "slug": "guarda",
+  "district": "Guarda",
+  "zone": 6,
+  "grille_km": 124,
+  "price": {
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
+  },
+  "indexable": true,
+  "route_km": 123.6,
+  "route_min": 112,
+  "lat": 40.7046066,
+  "lon": -7.1951392,
+  "drive_time_status": "real_osrm"
+ },
+ {
+  "name": "Aguiar da Beira",
+  "slug": "aguiar-da-beira",
+  "district": "Guarda",
+  "zone": 6,
+  "grille_km": 125,
+  "price": {
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
+  },
+  "indexable": true,
+  "route_km": 125.0,
+  "route_min": 120,
+  "lat": 40.81718,
+  "lon": -7.54312,
+  "drive_time_status": "real_tomtom"
+ },
+ {
+  "name": "Fornos de Algodres",
+  "slug": "fornos-de-algodres",
+  "district": "Guarda",
+  "zone": 6,
+  "grille_km": 127,
+  "price": {
+   "desloc_day": 30,
+   "hour_day": 70,
+   "desloc_night": 50,
+   "hour_night": 100
+  },
+  "indexable": true,
+  "route_km": 127.0,
+  "route_min": 124,
+  "lat": 40.6579679,
+  "lon": -7.4880887,
+  "drive_time_status": "real_osrm"
  }
 ]
