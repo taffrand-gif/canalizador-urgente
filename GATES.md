@@ -1,6 +1,6 @@
 # GATES.md — Normalisation 410 destination « / » (CU), 2026-12-01
 BASE: 035fce3f7
-HEAD: 556ed0528
+HEAD: 5fea9f67e
 FILES_SHA256: e4475836a0f305bce46caa694ea3a7b9e57d6bf0074f0ab6f7743c45cbd3fa75
 POPULATION: 2504
 BRANCH: fix/cu-410-destination-20261201
@@ -15,20 +15,20 @@ Porter les 130 règles `statusCode 410` de `vercel.json` à destination `/` (20 
 - `vercel.json` : destination obligatoire ; valeur ignorée pour un 410, `/` est la valeur de référence.
 
 ## Motif
-`"destination": "/[^"]+", "statusCode": 410`
+`"destination": "\/[^"]+", "statusCode": 410`
 
 Attendu : 20 occurrences au départ, 0 après. Les 110 règles déjà en `/` ne matchent pas.
 
 ## Témoins
 | Type | Valeur |
 |---|---|
-| visible | `"destination": "/canalizador-urgente-a-gudina", "statusCode": 410` |
-| meta | `"destination": "/canalizador-cerezal-de-penahorcada", "statusCode": 410` |
-| jsonld | `"destination": "/canalizador-gallegos-del-ro", "statusCode": 410` |
-| accents | `"destination": "/canalizador-urgente-mós", "statusCode": 410` |
-| subdir | `"destination": "/canalizador-urgente-vilardevos", "statusCode": 410` |
-| snapshot | `"destination": "/canalizador-", "statusCode": 410` |
-| source | `"destination": "/canalizador-urgente-mêda", "statusCode": 410` |
+| visible | `"destination": "\/canalizador-urgente-a-gudina", "statusCode": 410` |
+| meta | `"destination": "\/canalizador-cerezal-de-penahorcada", "statusCode": 410` |
+| jsonld | `"destination": "\/canalizador-gallegos-del-ro", "statusCode": 410` |
+| accents | `"destination": "\/canalizador-urgente-mós", "statusCode": 410` |
+| subdir | `"destination": "\/canalizador-urgente-vilardevos", "statusCode": 410` |
+| snapshot | `"destination": "\/canalizador-", "statusCode": 410` |
+| source | `"destination": "\/canalizador-urgente-mêda", "statusCode": 410` |
 
 ## Invariants
 - 130 règles 410 : seule la valeur `destination` change (20 non racine → `/`) ; `source` et `statusCode` inchangés.
@@ -52,5 +52,5 @@ python3 ~/agents/done-gate/done-gate.py \
   --repo . --base 035fce3f7 --ref HEAD \
   --gates GATES.md \
   --ext html,md,py,txt,json,xml,js,mjs,ts,sh,css,csv,webmanifest,svg,gitignore,vercelignore \
-  --pattern '"destination": "/[^"]+", "statusCode": 410' --expect 0
+  --pattern '"destination": "\/[^"]+", "statusCode": 410' --expect 0
 ```
