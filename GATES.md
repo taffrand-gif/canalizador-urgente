@@ -1,9 +1,9 @@
 # GATES.md — areaServed home CU détaillé en concelhos, 2026-12-01
 
 BASE: 035fce3f7
-HEAD: TBD
-FILES_SHA256: TBD
-POPULATION: TBD
+HEAD: 8d755b135
+FILES_SHA256: fa00f09d690c5cd1f8bba0add531d272f90b1f90d38c6188054c7c2addaaedd0
+POPULATION: 2504
 BRANCH: fix/cu-areaserved-20261201
 
 ## Objectif mesurable (1 ligne)
