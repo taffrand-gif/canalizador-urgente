@@ -1,13 +1,10 @@
 #!/usr/bin/env python3
 """
-ARCHIVE 2026-12-01 — script mort, concurrent de build_sitemap.py (seul
-generateur actif). Deplace dans scripts/archive/ : ROOT pointe desormais
-scripts/, donc NE PAS executer.
-
 Genere sitemap.xml COMPLET pour le site (mode P0 indexation).
 
 Inclusions :
-- TOUTES les .html racine (sans seuil de taille, sans dedup md5) -> slug = filename sans .html
+- TOUTES les .html racine indexables (sans seuil de taille, sans dedup md5) -> slug = filename sans .html
+- EXCLUS : pages portant <meta name="robots" ... noindex> (filtre ajoute 2026-12-01)
 - /concelhos/ -> slug = filename sans .html
 - /distritos/ -> slug = filename sans .html
 - (Blog: exclu volontairement, court-terme; ne pas generer de bruit pour Google)
@@ -25,9 +22,10 @@ serti) au lieu de TODAY = date.today(). 9/10 sitemaps Norte-OS etaient
 a 0-1.5% honnete.
 
 Usage :
-  python3 -m scripts.archive.build_sitemap_full
+  python3 scripts/build_sitemap_full.py
 """
 import os
+import re
 import subprocess
 import sys
 from datetime import date
@@ -43,9 +41,33 @@ else:
     elif "eletricista-urgente" in ROOT:
         BASE_URL = "https://eletricista-urgente.pt"
     else:
-        raise SystemExit("Cannot infer BASE_URL, pass as argv[1]")
+        # Worktree dont le chemin ne contient pas le nom du site : lire origin.
+        try:
+            remote = subprocess.run(
+                ["git", "-C", ROOT, "remote", "get-url", "origin"],
+                capture_output=True, text=True, timeout=5,
+            ).stdout
+        except Exception:
+            remote = ""
+        if "canalizador-urgente" in remote:
+            BASE_URL = "https://canalizador-urgente.pt"
+        elif "eletricista-urgente" in remote:
+            BASE_URL = "https://eletricista-urgente.pt"
+        else:
+            raise SystemExit("Cannot infer BASE_URL, pass as argv[1]")
 
 TODAY = date.today().isoformat()
+
+NOINDEX_RX = re.compile(r'<meta[^>]+name=["\']robots["\'][^>]*noindex', re.I)
+
+
+def is_noindex(rel_path: str) -> bool:
+    """True si la page porte <meta name="robots" ... noindex> (exclue du sitemap)."""
+    try:
+        with open(os.path.join(ROOT, rel_path), encoding='utf-8', errors='replace') as fp:
+            return bool(NOINDEX_RX.search(fp.read()))
+    except OSError:
+        return False
 
 
 def git_lastmod(rel_path: str) -> str:
@@ -98,14 +120,17 @@ def build_sitemap_xml(urls_with_relpath):
 def main():
     # 1) Racine : TOUTES les .html (sans seuil)
     root_html = list_html_slugs(ROOT)
+    root_html = [s for s in root_html if not is_noindex(s + ".html")]
 
     # 2) /concelhos/
     concelhos_dir = os.path.join(ROOT, "concelhos")
     concelhos_html = list_html_slugs(concelhos_dir)
+    concelhos_html = [s for s in concelhos_html if not is_noindex("concelhos/" + s + ".html")]
 
     # 3) /distritos/
     distritos_dir = os.path.join(ROOT, "distritos")
     distritos_html = list_html_slugs(distritos_dir)
+    distritos_html = [s for s in distritos_html if not is_noindex("distritos/" + s + ".html")]
 
     # Construction ordonnee (avec relPath pour calcul lastmod honnete).
     entries = []
