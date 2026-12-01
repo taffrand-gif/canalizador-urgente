@@ -1,6 +1,6 @@
 # GATES.md — Lot suppression CU (fosse / Espagne / hors zone), 2026-12-01
 BASE: 96998131e
-HEAD: ce5e98f22
+HEAD: dca732e78
 FILES_SHA256: ff47612db050d44d2d33a779cc5ae93e6b841da9fd0f77137bbd87f048ef257c
 POPULATION: 2504
 BRANCH: fix/cu-suppression-20261201
@@ -67,6 +67,8 @@ python3 ~/agents/done-gate/done-gate.py \
   --witness 'snapshot=href="/distritos/guarda"' \
   --witness 'source=<loc>https://canalizador-urgente.pt/canalizador-andavas' \
   --neg-witness 'href="/desentupimento-esgoto"' \
+  --scope-manifest /Users/admin/work/Sites/_audit/2026-12-01-cu-suppression/scope-manifest.json \
+  --allow-ctx 'witness|Témoins|\| (visible|meta|jsonld|accents|subdir|snapshot|source) \|' \
   --regen-cmd 'python3 scripts/build_sitemap_full.py && python3 scripts/sitemap_purge.py' \
   --regen-mode replay --regen-cwd /Users/admin/work/Sites/_worktrees/cu-suppression-regen \
   --source-proof 'GO Filipe 2026-12-01 10:22 suppression fosse/Espagne/hors zone ; audit PERIMETRE-2026-12-01.md ; GSC 90j 1 clic Sao Joao de Tarouca ; 0 backlink verifie' \
