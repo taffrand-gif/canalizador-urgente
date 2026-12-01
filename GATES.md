@@ -1,6 +1,6 @@
 # GATES.md — Doctrine SEO/GEO/AEO CU (§9), 2026-12-01
 BASE: 5d8a67466
-HEAD: 46f6d8004
+HEAD: 2721dab28
 FILES_SHA256: 9982b5b710572f1c16eba54cf5cc5cc42499acb0e2ced2ddef37bace2a97745f
 POPULATION: 2611
 BRANCH: fix/cu-geo-aeo-20261201
@@ -26,13 +26,13 @@ Attendu : 1 799 blocs answer-first ajoutés + 74 blocs existants nettoyés (« c
 ## Témoins
 | Type | Valeur |
 |---|---|
-| visible | `canos e fossas. Dias úteis (9h–18h)` |
-| meta | `sanitas, esgotos, canos e fossas. Dias úteis` |
-| jsonld | `canos e fossas. Dias úteis: mão de obra` |
-| accents | `esgotos, canos e fossas. Dias úteis` |
+| visible | `canos e fossas\. Dias úteis (9h–18h)` |
+| meta | `sanitas, esgotos, canos e fossas\. Dias úteis` |
+| jsonld | `canos e fossas\. Dias úteis: mão de obra` |
+| accents | `esgotos, canos e fossas\. Dias úteis` |
 | subdir | `public/sitemap.xml` (témoin technique) |
-| snapshot | `canos e fossas. Dias úteis` |
-| source | `fossas. Dias úteis` |
+| snapshot | `canos e fossas\. Dias úteis` |
+| source | `fossas\. Dias úteis` |
 
 Les témoins positifs sont des échantillons du motif retiré (`fossas\. Dias úteis`, 74→0) ; la couverture des ajouts (1 909 answer-first, 603 Service, 77 H2) est prouvée par `/tmp/geo_verify2.py` et la preview.
 
