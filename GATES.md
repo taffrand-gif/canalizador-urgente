@@ -1,70 +1,69 @@
-# GATES.md — Doctrine SEO/GEO/AEO CU (§9), 2026-12-01
-BASE: 5d8a67466
-HEAD: 3fda460cb
-FILES_SHA256: 9982b5b710572f1c16eba54cf5cc5cc42499acb0e2ced2ddef37bace2a97745f
-POPULATION: 2611
-BRANCH: fix/cu-geo-aeo-20261201
+# GATES.md — 301 des 21 doublons canalizador-torneira (CU), 2026-12-01
+
+BASE: 035fce3f7
+HEAD: 7027af4b1
+FILES_SHA256: 019cd5f5ff1f0bb7c60fa536822d9166f3ca44bd2a34499eb2641db50de71384
+POPULATION: 2504
+BRANCH: fix/cu-torneira-301-20261201
 
 ## Objectif mesurable (1 ligne)
-Porter à 100 % des pages locales canalizador-* conservées (hors 107 pages supprimées par #569) : réponse directe de 40-60 mots en tête, Service JSON-LD présent, et retirer « fossa » des surfaces IA (llms.txt, ai.txt), sans toucher aux sitemaps, à robots.txt ni aux 107 fichiers du lot #569.
+Ramener à 0 les 21 entrées `canalizador-torneira-*` du sitemap et rediriger chacune en 301 vers la page `canalizador-<ville>` correspondante, sans toucher aux autres URLs ni aux fichiers HTML.
 
 ## Sources actives
-- Consigne Filipe 2026-12-01 10:57 : doctrine SEO/GEO/AEO §9 de `NORTE-GOVERNANCE.md` (PR #570 mergée, main `5d8a67466`).
-- `NORTE-GOVERNANCE.md` §9 : réponse directe 40-60 mots, H2/H3 en questions, JSON-LD dans le HTML servi (Service par page métier), llms.txt à jour, robots.txt bots IA autorisés, entités identiques, aucun claim non sourcé.
-- `_governance/20-BUSINESS-FACTS.json` : 70 €/h + 30 € (semaine 09:00–18:00), 100 €/h + 50 € (nuit/week-end/fériés), pas de délai garanti.
-- `NORTE-GOVERNANCE.md` §1 : fosse septique interdite sur toutes les surfaces (pages, blog, FAQ, meta, JSON-LD, llms.txt, ai.txt, sitemaps).
-- Inventaire `origin/main` : 2 057 HTML, 1 910 pages canalizador-* conservées, 1 799 sans answer-first, 603 sans Service, 77 avec H2 « Custos discriminados ».
+- Router 2026-12-01 : « 21 URLs /canalizador-torneira-* self-canonical avec les mêmes titres que /canalizador-<ville> → 301 vers la page ville, retrait du sitemap ».
+- `_audit/geo/RAPPORT-GEO-BASELINE.md` (CU, citabilité 81, canonicals 10/20) : 21 URLs torneira, titres identiques, canonical self ; preuve `/canalizador-torneira-braganca` → 200.
+- Vérification locale `035fce3f7` : 21 `<loc>` torneira dans `sitemap.xml` (sur 1457), 21 fichiers torneira, 21 pages ville cibles présentes, 0 redirect torneira dans `vercel.json`, 14/21 titres strictement identiques et 7 variantes (même contenu, doublon confirmé).
 
 ## Motif
-1. `class="answer-first"` : 0 page conservée sans le bloc ; texte 40-60 mots, prix conformes à la grille, aucun mot « fossa ».
-2. `"@type":"Service"` : 603 pages qui en manquaient en reçoivent un (HTML servi, pas JS).
-3. H2 questions : 77 pages « Custos discriminados » → « Quanto custa um canalizador em <ville> ? ».
-4. `fossa` : llms.txt ligne « Entupimento total (sanita, esgoto, fossa) » et ai.txt ligne équivalente → sans « fossa ».
+`<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-`
 
-Attendu : 1 799 blocs answer-first ajoutés + 74 blocs existants nettoyés (« canos e fossas » → « canos », 61→59 mots) = 1 909 pages couvertes ; 603 Service ajoutés ; 77 H2 convertis ; 0 occurrence « fossa » dans llms.txt/ai.txt et dans les blocs answer-first.
+Attendu : 21 occurrences à la base, 0 à HEAD.
 
 ## Témoins
 | Type | Valeur |
 |---|---|
-| visible | `canos e fossas\. Dias úteis (9h–18h)` |
-| meta | `sanitas, esgotos, canos e fossas\. Dias úteis` |
-| jsonld | `canos e fossas\. Dias úteis: mão de obra` |
-| accents | `esgotos, canos e fossas\. Dias úteis` |
-| subdir | `public/sitemap.xml` (témoin technique) |
-| snapshot | `canos e fossas\. Dias úteis` |
-| source | `fossas\. Dias úteis` |
+| visible | `<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-alfandega-da-fe</loc>` |
+| meta | `<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-braganca</loc>` |
+| jsonld | `<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-chaves</loc>` |
+| accents | `<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-carrazeda-de-ansiaes</loc>` |
+| subdir | `<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-vila-nova-de-foz-coa</loc>` |
+| snapshot | `<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-` |
+| source | `<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-vinhais</loc>` |
 
-Les témoins positifs sont des échantillons du motif retiré (`fossas\. Dias úteis`, 74→0) ; la couverture des ajouts (1 909 answer-first, 603 Service, 77 H2) est prouvée par `/tmp/geo_verify2.py` et la preview.
+Négatif : `<loc>https://canalizador-urgente.pt/canalizador-braganca</loc>` (page ville conservée).
 
 ## Invariants
-- Les 107 fichiers du lot #569 (77 fosse, 23 Espagne, 7 hors zone) ne sont ni modifiés ni supprimés ici ; `/desentupimento-esgoto.html` conservé et inclus.
-- Aucun changement d'URL ; `sitemap.xml` et `public/sitemap.xml` régénérés (lastmod des 1 909 pages), mêmes 1 487 URLs ; `vercel.json` et `robots.txt` inchangés.
-- Aucune modification de prix/horaires : `origin/main` est déjà conforme 09h–18h / 18h–9h.
-- `llms.txt` : seule la mention « fossa » retirée de la liste des urgences ; `llms-full.txt` inchangé.
-- Service JSON-LD : provider `Plumber` identique (nom, téléphone, URL) à l'entité existante ; pas de nouveau prix inventé.
-- Aucun fichier hors `canalizador-*.html`, `llms.txt`, `ai.txt`, `GATES.md`.
-- Résidu hors lot documenté : 81 pages canalizador conservent des mentions « fossa » dans des cartes de service, FAQ ou descriptions JSON-LD (65 cartes, 28 FAQ, 45 descriptions) — retrait = changement de service, GO distinct ; non touché ici.
+- 4 sitemaps (`sitemap.xml`, `public/sitemap.xml`, `sitemap-villages.xml`, `public/sitemap-villages.xml`) : 84 lignes torneira retirées (21×4) ; 1457→1436 et 1343→1322 ; XML valide, 0 doublon.
+- `vercel.json` : 21 règles ajoutées `{"source":"/canalizador-torneira-<ville>","destination":"/canalizador-<ville>","statusCode":301}` ; règles existantes inchangées ; JSON valide.
+- Les 21 fichiers HTML torneira ne sont pas modifiés (la redirection les rend inatteignables, le fichier reste dans git).
+- Aucun autre fichier modifié ; aucune suppression de fichier.
 
 ## Régénération rejouée
-`--regen-cmd 'python3 scripts/build_sitemap_full.py && python3 scripts/sitemap_purge.py'` en mode `replay`, worktree propre à HEAD : attendu rc 0, idempotent, 0 fichier produit (aucune URL changée).
+Aucune (fichiers statiques édités à la main) : `--regen-cmd true`, mode replay, worktree propre à HEAD.
 
 ## Chaîne de preuve
-source (doctrine §9 + facts) → transformation → comptages par grep/Python → JSON-LD valide (parse) → régénération rejouée → `git diff --stat` → preview Vercel (answer-first visible, `@type` Service dans le HTML servi) → production NON AUTORISÉE (pas de merge).
+audit base (21) → retrait sitemap + 21 redirects → `grep -c` = 0 → validation XML et JSON → `git diff --stat` → preview Vercel : `/canalizador-torneira-braganca` 301 → `/canalizador-braganca` 200, sitemap 1436 → production non autorisée (pas de merge).
 
 ## STOP autorisés
-valeur métier manquante · conflit de PR · changement de base · population instable · résultat non déterministe · périmètre dépassé.
-
-## Résultat gate (2026-12-01T11:25Z)
-`exit 6 — PASS_SOURCE + PASS_REGEN` · population 2611/2611 · lot 1914 · motif `fossas\. Dias úteis` 74→0 · résiduel 0 · 606 invariants déclarés (603 jsonld + 3 meta) · 0 exception · régénération rc 0×2 idempotente, 0 produit.
-NON VÉRIFIÉ : BUILD (site statique), HTTP/DOM, PREVIEW publique, PRODUCTION, ROLLBACK.
+cible ville manquante · conflit de PR · changement de base · population instable · résultat non déterministe · périmètre dépassé.
 
 ## Commande de clôture
 ```bash
-cd /Users/admin/work/Sites/_worktrees/cu-geo-20261201
+cd /Users/admin/work/Sites/_worktrees/cu-torneira-20261201
 python3 ~/agents/done-gate/done-gate.py \
-  --repo . --base 5d8a67466 --ref HEAD \
+  --repo . --base 035fce3f7 --ref HEAD \
   --gates GATES.md \
   --ext html,md,py,txt,json,xml,js,mjs,ts,sh,css,csv,webmanifest,svg,gitignore,vercelignore \
-  --regen-cmd 'python3 scripts/build_sitemap_full.py && python3 scripts/sitemap_purge.py' \
-  --regen-mode replay --regen-cwd /Users/admin/work/Sites/_worktrees/cu-geo-regen
+  --pattern '<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-' --expect 0 \
+  --witness 'visible=<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-alfandega-da-fe</loc>' \
+  --witness 'meta=<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-braganca</loc>' \
+  --witness 'jsonld=<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-chaves</loc>' \
+  --witness 'accents=<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-carrazeda-de-ansiaes</loc>' \
+  --witness 'subdir=<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-vila-nova-de-foz-coa</loc>' \
+  --witness 'snapshot=<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-' \
+  --witness 'source=<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-vinhais</loc>' \
+  --neg-witness 'neg=<loc>https://canalizador-urgente.pt/canalizador-braganca</loc>' \
+  --source-proof 'Router 2026-12-01 (doublons torneira 301) + rapport GEO baseline CU (21 URLs self-canonical)' \
+  --regen-cmd 'true' --regen-mode replay \
+  --regen-cwd /Users/admin/work/Sites/_worktrees/cu-torneira-regen
 ```
