@@ -10,7 +10,7 @@ summary: "A nossa base. Resposta em minutos, não em horas. Para qualquer proble
 
 A nossa base. Resposta em minutos, não em horas. Para qualquer problema elétrico em Macedo e arredores.
 
-## Sede operacional — resposta imediata
+## Sede operacional — disponibilidade confirmada conforme a localização
 
 Macedo de Cavaleiros é onde temos a base. Isto significa que para qualquer emergência elétrica em Macedo — curto-circuito, disjuntor que dispara, tomada em chamas — estamos a conforme zona do local. Não há 'tempo de espera para chegar' porque já estamos cá.
 

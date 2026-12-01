@@ -1,0 +1,33 @@
+# Pages Espagne hors zone (NORTE-GOVERNANCE.md section 1) : noindex + hors sitemap.
+# Source : _audit/2026-12-01-cu-menage/spain_final.json (30 pages, 23 indexables au 2026-11-30).
+# Ne pas supprimer sans GO de Filipe (decision de perimetre en attente).
+canalizador-autoclismo-vern
+canalizador-canalizacao-nova-vern
+canalizador-cerezal-de-penahorcada
+canalizador-desentupimento-vern
+canalizador-esquentador-vern
+canalizador-fariza-de-sayago
+canalizador-ferreruela-de-tabara
+canalizador-fossa-septica-vern
+canalizador-fuga-agua-vern
+canalizador-la-pena
+canalizador-la-vidola
+canalizador-monterrei
+canalizador-o-rios
+canalizador-pedralba-de-la-praderia
+canalizador-perena-de-la-ribera
+canalizador-pressao-agua-vern
+canalizador-samir-de-los-canos
+canalizador-san-pedro-de-la-silba
+canalizador-torneira-vern
+canalizador-truchas-trueitas
+canalizador-urgente-a-gudina
+canalizador-urgente-ferreruela-de-tabara
+canalizador-urgente-o-rios
+canalizador-urgente-pias
+canalizador-urgente-vern
+canalizador-urgente-vilardevos
+canalizador-urgente-vilarino-de-conso
+canalizador-vern
+canalizador-vilardevos
+canalizador-vilarino-de-conso

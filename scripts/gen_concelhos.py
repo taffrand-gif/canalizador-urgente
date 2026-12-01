@@ -30,7 +30,7 @@ def page(c, locs):
     url = f"{BASE}/concelhos/{slug}"
 
     if is_hub:
-        dist_line = "Macedo de Cavaleiros é a nossa base de operações — resposta imediata em todo o concelho."
+        dist_line = "Macedo de Cavaleiros é a nossa base de operações. A disponibilidade é confirmada conforme a localização e a situação operacional."
     else:
         dist_line = (f"A {rkm:.0f} km de {HUB} (tempo médio de viagem ~{rmin} min). "
                      f"Deslocamo-nos a todo o concelho de {name}.")
