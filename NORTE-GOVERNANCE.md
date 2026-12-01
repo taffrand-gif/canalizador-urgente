@@ -97,3 +97,20 @@ Règles :
 ## Migration documentaire
 
 `AGENTS.md` contient encore des règles historiques qui contredisent la politique active sur les tarifs et l'autorité des fichiers. Ne pas les supprimer sans diff et archivage. Jusqu'à migration contrôlée, `_governance/` et ce fichier sont la référence active.
+
+## 9. SEO / GEO / AEO — les trois couches (décision Filipe, 2026-12-01)
+
+- **SEO** : indexation, canoniques, sitemaps, maillage. Socle technique déjà traité.
+- **GEO** (Generative Engine Optimization) : être compris, repris et cité par ChatGPT, Perplexity, Gemini et Google AI Overviews.
+- **AEO** (Answer Engine Optimization) : répondre directement à la question, dans le premier paragraphe, pour les extraits et les réponses IA.
+
+Règles non négociables :
+
+1. **Réponse directe en tête** : chaque page métier commence par 40 à 60 mots qui répondent à la question du titre, avant tout argumentaire.
+2. **H2/H3 en questions réelles** : « Quanto custa? », « Quanto tempo demora? », « Como funciona? », « Que zonas cobre? ». Jamais de titre creux.
+3. **Blocs citables** : listes, tableaux, étapes numérotées. Pas de paragraphe de plus de 150 mots.
+4. **Schema JSON-LD dans le HTML servi** : LocalBusiness/Plumber/Electrician, FAQPage, Service, BreadcrumbList. Jamais uniquement injecté côté client (React/JS) — les crawlers IA ne rendent pas toujours le JavaScript.
+5. **llms.txt et llms-full.txt** tenus à jour à chaque changement de périmètre, de prix ou de zone.
+6. **robots.txt** : GPTBot, PerplexityBot, ClaudeBot, Google-Extended autorisés et vérifiés en prod.
+7. **Entités identiques partout** : nom, ville, téléphone, zone, prix. Une seule version par fait.
+8. **Aucun claim non sourcé** : pas de « 20 ans », pas de « 24h » sans preuve documentée. La source de vérité est `20-BUSINESS-FACTS.json`.
