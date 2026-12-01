@@ -35,3 +35,9 @@ POPULATION: 2414
 BASE: 035fce3f71ac7d9fc7cf5332c9690d37a2af375a
 
 FINI = [commande] [population] [commit] [audit router 14:17 + fichier ZONES-INTERVENTION-2026-12-01] [SOURCE] [production NON VÉRIFIÉE] [exceptions 0]
+
+## Résultat gate (2026-12-01 14:40 UTC)
+
+`/tmp/run_gate_zones2.sh` → exit 6. SOURCE : 2414 fichiers scannés, résiduel 0 ; LOT : 76 fichiers (37 scannés, 39 supprimés, 0 exclus), occurrences 259 → 0. RÉGÉNÉRATION replay au ref deffdd9fa : OK. INVARIANTS : 29 pages HTML comparées base→HEAD, 4 changements ciblés admis par `scope-manifest.json` (title Mirandela, JSON-LD homepage, liens guide, prices 4 pages via `price_changes`), non couverts : aucun. NON VÉRIFIÉ : BUILD, HTTP, DOM, PREVIEW, PRODUCTION, ROLLBACK.
+
+FINI = [/tmp/run_gate_zones2.sh] exit 6 | [population] 2414/2414 (lot 76) | [commit] deffdd9fa97c | [source] audit router 14:17 (Nominatim + OSRM) + ZONES-INTERVENTION-2026-12-01 | [niveau] PASS_SOURCE + PASS_REGEN | [production] NON VÉRIFIÉE (PR draft, pas de merge) | [exceptions] 0

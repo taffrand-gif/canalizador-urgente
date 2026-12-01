@@ -2,42 +2,6 @@
  "lot": "cu-zones-20261201",
  "invariant_changes": [
   {
-   "path": "canalizador-desentupimento-mirandela.html",
-   "key": "prices",
-   "from": [
-    "100",
-    "15",
-    "30",
-    "50",
-    "70"
-   ],
-   "to": [
-    "100",
-    "30",
-    "50",
-    "70"
-   ],
-   "reason": "lot zones 2026-12-01 : retrait localites hors zone, grille 30/50, formulation zone neutre, maillage"
-  },
-  {
-   "path": "canalizador-urgente-açoreira.html",
-   "key": "prices",
-   "from": [
-    "100",
-    "15",
-    "30",
-    "50",
-    "70"
-   ],
-   "to": [
-    "100",
-    "30",
-    "50",
-    "70"
-   ],
-   "reason": "lot zones 2026-12-01 : retrait localites hors zone, grille 30/50, formulation zone neutre, maillage"
-  },
-  {
    "path": "canalizador-urgente-açoreira.html",
    "key": "title",
    "from": "🚨 Canalizador Urgente Açoreira 15€ | Norte Reparos",
@@ -46,49 +10,9 @@
   },
   {
    "path": "canalizador-urgente-castelãos.html",
-   "key": "prices",
-   "from": [
-    "100",
-    "15",
-    "30",
-    "50",
-    "70"
-   ],
-   "to": [
-    "100",
-    "30",
-    "50",
-    "70"
-   ],
-   "reason": "lot zones 2026-12-01 : retrait localites hors zone, grille 30/50, formulation zone neutre, maillage"
-  },
-  {
-   "path": "canalizador-urgente-castelãos.html",
    "key": "title",
    "from": "🚨 Canalizador Urgente Castelãos 15€ | Norte Reparos",
    "to": "🚨 Canalizador Urgente Castelãos | Norte Reparos",
-   "reason": "lot zones 2026-12-01 : retrait localites hors zone, grille 30/50, formulation zone neutre, maillage"
-  },
-  {
-   "path": "guia-canalizador-tras-os-montes.html",
-   "key": "prices",
-   "from": [
-    "100",
-    "15",
-    "25",
-    "30",
-    "35",
-    "45",
-    "50",
-    "55",
-    "70"
-   ],
-   "to": [
-    "100",
-    "30",
-    "50",
-    "70"
-   ],
    "reason": "lot zones 2026-12-01 : retrait localites hors zone, grille 30/50, formulation zone neutre, maillage"
   },
   {
@@ -9630,6 +9554,44 @@
     "/zonas.html"
    ],
    "reason": "lot zones 2026-12-01 : retrait localites hors zone, grille 30/50, formulation zone neutre, maillage"
+  }
+ ],
+ "price_changes": [
+  {
+   "path": "canalizador-desentupimento-mirandela.html",
+   "removed": [
+    "15"
+   ],
+   "added": [],
+   "reason": "grille 15 EUR retiree, doctrine 30/50"
+  },
+  {
+   "path": "canalizador-urgente-açoreira.html",
+   "removed": [
+    "15"
+   ],
+   "added": [],
+   "reason": "titre 15 EUR retire, doctrine 30/50"
+  },
+  {
+   "path": "canalizador-urgente-castelãos.html",
+   "removed": [
+    "15"
+   ],
+   "added": [],
+   "reason": "titre 15 EUR retire, doctrine 30/50"
+  },
+  {
+   "path": "guia-canalizador-tras-os-montes.html",
+   "removed": [
+    "15",
+    "25",
+    "35",
+    "45",
+    "55"
+   ],
+   "added": [],
+   "reason": "cartes 15-55 EUR remplacees par 30/50, doctrine"
   }
  ]
 }
