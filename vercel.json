@@ -1732,35 +1732,33 @@
           "value": "noindex, follow"
         }
       ]
-    },
-    {
-      "source": "/canalizador-andavas",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, follow"
-        },
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=0, must-revalidate"
-        }
-      ]
-    },
-    {
-      "source": "/canalizador-ombra",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, follow"
-        },
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=0, must-revalidate"
-        }
-      ]
     }
   ],
   "redirects": [
+
+    {"source": "/canalizador-cerezal-de-penahorcada", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-fariza-de-sayago", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-monterrei", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-o-rios", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-pedralba-de-la-praderia", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-samir-de-los-canos", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-truchas-trueitas", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-urgente-a-gudina", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-urgente-a-gudiña", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-urgente-o-rios", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-urgente-o-riós", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-urgente-pias", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-urgente-pías", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-urgente-vern", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-urgente-vilardevos", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-urgente-vilardevós", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-urgente-vilarino-de-conso", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-urgente-vilariño-de-conso", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-vern", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-vilardevos", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-vilvestre", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-andavas", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-ombra", "destination": "/", "statusCode": 410},
 
     {"source": "/blog/fossa-enchendo-urgente", "destination": "/", "statusCode": 410},
     {"source": "/canalizador-fossa-septica-alfandega-da-fe", "destination": "/", "statusCode": 410},
@@ -2028,7 +2026,7 @@
     {
       "source": "/canalizador-a-gudia",
       "destination": "/canalizador-urgente-a-gudina",
-      "statusCode": 301
+      "statusCode": 410
     },
     {
       "source": "/canalizador-alfndega-da-fe",
@@ -2048,7 +2046,7 @@
     {
       "source": "/canalizador-cerezal-de-peahorcada",
       "destination": "/canalizador-cerezal-de-penahorcada",
-      "statusCode": 301
+      "statusCode": 410
     },
     {
       "source": "/canalizador-espadaedo",
@@ -2078,7 +2076,7 @@
     {
       "source": "/canalizador-pedralba-de-la-pradera",
       "destination": "/canalizador-pedralba-de-la-praderia",
-      "statusCode": 301
+      "statusCode": 410
     },
     {
       "source": "/canalizador-perea-de-la-ribera",
@@ -2088,7 +2086,7 @@
     {
       "source": "/canalizador-samir-de-los-caos",
       "destination": "/canalizador-samir-de-los-canos",
-      "statusCode": 301
+      "statusCode": 410
     },
     {
       "source": "/canalizador-seixo-de-anasiaes",
@@ -2438,7 +2436,7 @@
     {
       "source": "/canalizador-urgente-vilardev%C3%B3s",
       "destination": "/canalizador-urgente-vilardevos",
-      "statusCode": 301
+      "statusCode": 410
     },
     {
       "source": "/canalizador-urgente-andr%C3%A3es",
@@ -2473,7 +2471,7 @@
     {
       "source": "/canalizador-urgente-a-gudi%C3%B1a",
       "destination": "/canalizador-urgente-a-gudina",
-      "statusCode": 301
+      "statusCode": 410
     },
     {
       "source": "/canalizador-urgente-bou%C3%A7o%C3%A3es",
@@ -2573,7 +2571,7 @@
     {
       "source": "/canalizador-urgente-vilari%C3%B1o-de-conso",
       "destination": "/canalizador-urgente-vilarino-de-conso",
-      "statusCode": 301
+      "statusCode": 410
     },
     {
       "source": "/canalizador-urgente-ferment%C3%A3os",
@@ -2833,7 +2831,7 @@
     {
       "source": "/canalizador-urgente-p%C3%ADas",
       "destination": "/canalizador-urgente-pias",
-      "statusCode": 301
+      "statusCode": 410
     },
     {
       "source": "/canalizador-urgente-seixo-de-ansi%C3%A3es",
@@ -2923,7 +2921,7 @@
     {
       "source": "/canalizador-urgente-o-ri%C3%B3s",
       "destination": "/canalizador-urgente-o-rios",
-      "statusCode": 301
+      "statusCode": 410
     },
     {
       "source": "/canalizador-urgente-s%C3%A3o-crist%C3%B3v%C3%A3o-do-douro",

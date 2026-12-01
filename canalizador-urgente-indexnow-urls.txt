@@ -67,7 +67,6 @@ https://canalizador-urgente.pt/canalizador-amarante
 https://canalizador-urgente.pt/canalizador-amedo
 https://canalizador-urgente.pt/canalizador-amendoeira
 https://canalizador-urgente.pt/canalizador-amieiro
-https://canalizador-urgente.pt/canalizador-andavas
 https://canalizador-urgente.pt/canalizador-andraes
 https://canalizador-urgente.pt/canalizador-anelhe
 https://canalizador-urgente.pt/canalizador-angueira
@@ -370,7 +369,6 @@ https://canalizador-urgente.pt/canalizador-cepelos
 https://canalizador-urgente.pt/canalizador-cepoes
 https://canalizador-urgente.pt/canalizador-cerejais
 https://canalizador-urgente.pt/canalizador-cerejo
-https://canalizador-urgente.pt/canalizador-cerezal-de-penahorcada
 https://canalizador-urgente.pt/canalizador-cernadela
 https://canalizador-urgente.pt/canalizador-cerva
 https://canalizador-urgente.pt/canalizador-cervos
@@ -609,7 +607,6 @@ https://canalizador-urgente.pt/canalizador-eucisia
 https://canalizador-urgente.pt/canalizador-faioes
 https://canalizador-urgente.pt/canalizador-falde
 https://canalizador-urgente.pt/canalizador-falgueiras
-https://canalizador-urgente.pt/canalizador-fariza-de-sayago
 https://canalizador-urgente.pt/canalizador-favaios
 https://canalizador-urgente.pt/canalizador-feirao
 https://canalizador-urgente.pt/canalizador-feital
@@ -864,7 +861,6 @@ https://canalizador-urgente.pt/canalizador-mondim-de-basto
 https://canalizador-urgente.pt/canalizador-mondroes
 https://canalizador-urgente.pt/canalizador-montalegre
 https://canalizador-urgente.pt/canalizador-monteiras
-https://canalizador-urgente.pt/canalizador-monterrei
 https://canalizador-urgente.pt/canalizador-montouto
 https://canalizador-urgente.pt/canalizador-morais
 https://canalizador-urgente.pt/canalizador-moredo
@@ -899,11 +895,9 @@ https://canalizador-urgente.pt/canalizador-nozelos
 https://canalizador-urgente.pt/canalizador-numao
 https://canalizador-urgente.pt/canalizador-nunes
 https://canalizador-urgente.pt/canalizador-nuzedo-de-baixo
-https://canalizador-urgente.pt/canalizador-o-rios
 https://canalizador-urgente.pt/canalizador-olas
 https://canalizador-urgente.pt/canalizador-olmos
 https://canalizador-urgente.pt/canalizador-olo
-https://canalizador-urgente.pt/canalizador-ombra
 https://canalizador-urgente.pt/canalizador-oucidres
 https://canalizador-urgente.pt/canalizador-oura
 https://canalizador-urgente.pt/canalizador-ourozinho
@@ -944,7 +938,6 @@ https://canalizador-urgente.pt/canalizador-pas
 https://canalizador-urgente.pt/canalizador-passo
 https://canalizador-urgente.pt/canalizador-passos
 https://canalizador-urgente.pt/canalizador-paus
-https://canalizador-urgente.pt/canalizador-pedralba-de-la-praderia
 https://canalizador-urgente.pt/canalizador-pedras-salgadas
 https://canalizador-urgente.pt/canalizador-pegarinhos
 https://canalizador-urgente.pt/canalizador-pena-verde
@@ -1129,7 +1122,6 @@ https://canalizador-urgente.pt/canalizador-salzedas
 https://canalizador-urgente.pt/canalizador-samaioes
 https://canalizador-urgente.pt/canalizador-sambade
 https://canalizador-urgente.pt/canalizador-samil
-https://canalizador-urgente.pt/canalizador-samir-de-los-canos
 https://canalizador-urgente.pt/canalizador-samodaes
 https://canalizador-urgente.pt/canalizador-samoes
 https://canalizador-urgente.pt/canalizador-sampaio
@@ -1341,10 +1333,8 @@ https://canalizador-urgente.pt/canalizador-tresouras
 https://canalizador-urgente.pt/canalizador-trevoes
 https://canalizador-urgente.pt/canalizador-trindade
 https://canalizador-urgente.pt/canalizador-tronco
-https://canalizador-urgente.pt/canalizador-truchas-trueitas
 https://canalizador-urgente.pt/canalizador-tuizelo
 https://canalizador-urgente.pt/canalizador-ucanha
-https://canalizador-urgente.pt/canalizador-urgente-a-gudina
 https://canalizador-urgente.pt/canalizador-urgente-abacas
 https://canalizador-urgente.pt/canalizador-urgente-acoreira
 https://canalizador-urgente.pt/canalizador-urgente-agrochao
@@ -1479,7 +1469,6 @@ https://canalizador-urgente.pt/canalizador-urgente-murcos
 https://canalizador-urgente.pt/canalizador-urgente-murias
 https://canalizador-urgente.pt/canalizador-urgente-negroes
 https://canalizador-urgente.pt/canalizador-urgente-numao
-https://canalizador-urgente.pt/canalizador-urgente-o-rios
 https://canalizador-urgente.pt/canalizador-urgente-ousilhao
 https://canalizador-urgente.pt/canalizador-urgente-paco-de-sortes
 https://canalizador-urgente.pt/canalizador-urgente-pacos
@@ -1493,7 +1482,6 @@ https://canalizador-urgente.pt/canalizador-urgente-penedono
 https://canalizador-urgente.pt/canalizador-urgente-penha-de-aguia
 https://canalizador-urgente.pt/canalizador-urgente-peso-da-r-gua
 https://canalizador-urgente.pt/canalizador-urgente-peso-da-regua
-https://canalizador-urgente.pt/canalizador-urgente-pias
 https://canalizador-urgente.pt/canalizador-urgente-pinhao
 https://canalizador-urgente.pt/canalizador-urgente-poco-do-canto
 https://canalizador-urgente.pt/canalizador-urgente-podence
@@ -1574,7 +1562,6 @@ https://canalizador-urgente.pt/canalizador-urgente-vale-de-prados
 https://canalizador-urgente.pt/canalizador-urgente-valenca-do-douro
 https://canalizador-urgente.pt/canalizador-urgente-valpacos
 https://canalizador-urgente.pt/canalizador-urgente-varzea-de-trevoes
-https://canalizador-urgente.pt/canalizador-urgente-vern
 https://canalizador-urgente.pt/canalizador-urgente-vidago
 https://canalizador-urgente.pt/canalizador-urgente-vila-boa-de-ousilhao
 https://canalizador-urgente.pt/canalizador-urgente-vila-cha-de-braciosa
@@ -1586,12 +1573,10 @@ https://canalizador-urgente.pt/canalizador-urgente-vila-real
 https://canalizador-urgente.pt/canalizador-urgente-vilar-chao
 https://canalizador-urgente.pt/canalizador-urgente-vilar-de-macada
 https://canalizador-urgente.pt/canalizador-urgente-vilarandelo
-https://canalizador-urgente.pt/canalizador-urgente-vilardevos
 https://canalizador-urgente.pt/canalizador-urgente-vilares-da-vilarica
 https://canalizador-urgente.pt/canalizador-urgente-vilarinho-de-agrochao
 https://canalizador-urgente.pt/canalizador-urgente-vilarinho-de-samarda
 https://canalizador-urgente.pt/canalizador-urgente-vilarinho-de-sao-romao
-https://canalizador-urgente.pt/canalizador-urgente-vilarino-de-conso
 https://canalizador-urgente.pt/canalizador-urgente-vilela-do-tamega
 https://canalizador-urgente.pt/canalizador-urgente-vimioso
 https://canalizador-urgente.pt/canalizador-urgente-vinhais
@@ -1664,7 +1649,6 @@ https://canalizador-urgente.pt/canalizador-veigas
 https://canalizador-urgente.pt/canalizador-velosa
 https://canalizador-urgente.pt/canalizador-ventoselo
 https://canalizador-urgente.pt/canalizador-vermiosa
-https://canalizador-urgente.pt/canalizador-vern
 https://canalizador-urgente.pt/canalizador-viade-de-baixo
 https://canalizador-urgente.pt/canalizador-viariz
 https://canalizador-urgente.pt/canalizador-vias
@@ -1716,7 +1700,6 @@ https://canalizador-urgente.pt/canalizador-vilar-seco-de-lomba
 https://canalizador-urgente.pt/canalizador-vilar-seco
 https://canalizador-urgente.pt/canalizador-vilar-torpim
 https://canalizador-urgente.pt/canalizador-vilarandelo
-https://canalizador-urgente.pt/canalizador-vilardevos
 https://canalizador-urgente.pt/canalizador-vilarelho-da-raia
 https://canalizador-urgente.pt/canalizador-vilarelhos
 https://canalizador-urgente.pt/canalizador-vilares-da-torre
