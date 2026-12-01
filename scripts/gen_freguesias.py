@@ -207,6 +207,15 @@ def json_dumps(obj):
 def main():
     data = json.load(open(DATA, encoding='utf-8'))
     rows = data['freguesias']
+    invalid = [r for r in rows if any(
+        marker in r['name']
+        for marker in ('Casa do Povo', 'Sede da Junta', 'Junta de Freguesia')
+    )]
+    if invalid:
+        raise SystemExit(
+            'Faux noms de localité dans data/freguesias.json : '
+            + ', '.join(r['name'] for r in invalid)
+        )
     concelhos = [c for c in json.load(open(CONCELHOS, encoding='utf-8')) if c.get('indexable')]
     by_slug = {c['slug']: c for c in concelhos}
 
