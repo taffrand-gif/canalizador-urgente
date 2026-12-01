@@ -19,8 +19,8 @@ Supprimer les liens internes cassés des pages servies de `canalizador-urgente.p
 
 ## Gate
 Commande prévue : `python3 ~/agents/done-gate/done-gate.py --repo . --base 1597fa91a --ref <commit code> --gates GATES.md --scope-manifest scope-manifest.json --ext html --pattern 'canalizador-gradssimo' --expect 0 --lot-files-expect 267 --witness 'w1=canalizador-gradssimo' --witness 'w2=canalizador-gradssimo' --witness 'w3=canalizador-gradssimo' --witness 'w4=canalizador-gradssimo' --witness 'w5=canalizador-gradssimo' --witness 'w6=canalizador-gradssimo' --witness 'w7=canalizador-gradssimo' --neg-witness 'canalizador-gradissimo' --regen-cmd 'true' --regen-mode replay`.
-HEAD: TBD
-FILES_SHA256: TBD
-POPULATION: TBD
+HEAD: b04bcef2a
+FILES_SHA256: b64954ce7cdd08a12f6d58a15a96acd793d2baf09d3d8b1ec3924d6f45ce28f5
+POPULATION: 2378
 BASE: 1597fa91a
 FINI = [commande] [population] [commit] [audit liens] [SOURCE] [production NON VÉRIFIÉE] [exceptions 0]
