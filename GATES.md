@@ -1,70 +1,41 @@
-# GATES.md — Doctrine SEO/GEO/AEO CU (§9), 2026-12-01
-BASE: 5d8a67466
-HEAD: 3fda460cb
-FILES_SHA256: 9982b5b710572f1c16eba54cf5cc5cc42499acb0e2ced2ddef37bace2a97745f
-POPULATION: 2611
-BRANCH: fix/cu-geo-aeo-20261201
+# GATES — lot zones CU 2026-12-01 (corrigé 44 concelhos)
 
-## Objectif mesurable (1 ligne)
-Porter à 100 % des pages locales canalizador-* conservées (hors 107 pages supprimées par #569) : réponse directe de 40-60 mots en tête, Service JSON-LD présent, et retirer « fossa » des surfaces IA (llms.txt, ai.txt), sans toucher aux sitemaps, à robots.txt ni aux 107 fichiers du lot #569.
+## Objectif
 
-## Sources actives
-- Consigne Filipe 2026-12-01 10:57 : doctrine SEO/GEO/AEO §9 de `NORTE-GOVERNANCE.md` (PR #570 mergée, main `5d8a67466`).
-- `NORTE-GOVERNANCE.md` §9 : réponse directe 40-60 mots, H2/H3 en questions, JSON-LD dans le HTML servi (Service par page métier), llms.txt à jour, robots.txt bots IA autorisés, entités identiques, aucun claim non sourcé.
-- `_governance/20-BUSINESS-FACTS.json` : 70 €/h + 30 € (semaine 09:00–18:00), 100 €/h + 50 € (nuit/week-end/fériés), pas de délai garanti.
-- `NORTE-GOVERNANCE.md` §1 : fosse septique interdite sur toutes les surfaces (pages, blog, FAQ, meta, JSON-LD, llms.txt, ai.txt, sitemaps).
-- Inventaire `origin/main` : 2 057 HTML, 1 910 pages canalizador-* conservées, 1 799 sans answer-first, 603 sans Service, 77 avec H2 « Custos discriminados ».
+Corriger le lot zones après le calcul complet des 308 concelhos PT (Overpass + Nominatim + OSRM) : 44 concelhos sont dans la zone ≤130 km. Amarante, Trancoso, Guarda, Aguiar da Beira et Fornos de Algodres sont dans la zone : leurs freguesias ne sont pas supprimées mais re-étiquetées au concelho réel. Seules restent hors zone Vila Garcia (freguesia sud de Guarda, 143,8 km), Gouveia (150,7), Borba de Godim (Felgueiras 137,1), Baldos (Moimenta da Beira 137,8), Monteiras, Colo de Pito et Mezio (Castro Daire 136,5). Les 11 concelhos manquants sont ajoutés aux données avec pages concelho.
 
-## Motif
-1. `class="answer-first"` : 0 page conservée sans le bloc ; texte 40-60 mots, prix conformes à la grille, aucun mot « fossa ».
-2. `"@type":"Service"` : 603 pages qui en manquaient en reçoivent un (HTML servi, pas JS).
-3. H2 questions : 77 pages « Custos discriminados » → « Quanto custa um canalizador em <ville> ? ».
-4. `fossa` : llms.txt ligne « Entupimento total (sanita, esgoto, fossa) » et ai.txt ligne équivalente → sans « fossa ».
+## Définition du lot
 
-Attendu : 1 799 blocs answer-first ajoutés + 74 blocs existants nettoyés (« canos e fossas » → « canos », 61→59 mots) = 1 909 pages couvertes ; 603 Service ajoutés ; 77 H2 convertis ; 0 occurrence « fossa » dans llms.txt/ai.txt et dans les blocs answer-first.
+- 34 pages freguesia re-étiquetées : 17 Amarante (Mancelos, Fregim, Lufrei, Freixo de Cima, Freixo de Baixo, Gatão, Sanche, Vila Chã do Marão, Chapa, Fridão, Olo, Canadelo, Salvador do Monte, Padronelo, Jazente, Carvalho de Rei, Folhada), Cepelos (Amarante), 12 Trancoso, Pena Verde et Eirado (Aguiar da Beira), Moreira (Aguiar da Beira), Casal do Monte (Fornos de Algodres).
+- 7 pages supprimées et couvertes par des règles 410 destination `/` : borba-de-godim, vila-garcia, gouveia-sao-simao, baldos, monteiras, colo-de-pito, mezio.
+- 11 concelhos ajoutés à `data/concelhos.json` (indexable) et pages `concelhos/<slug>.html` générées : Mêda, Figueira de Castelo Rodrigo, Pinhel, Trancoso, Tarouca, Amarante, Almeida, Celorico da Beira, Guarda, Aguiar da Beira, Fornos de Algodres.
+- `data/localidades.json` : 34 entrées déplacées vers le bon concelho, 7 hors zone retirées, clés des 11 concelhos ajoutées.
+- Sitemaps : 7 entrées retirées, 11 pages concelho ajoutées dans `sitemap.xml` et `public/sitemap.xml`.
+- Maillage : liens vers les 32 pages restaurées remis dans les 24 fichiers HTML, 0 lien vers les 7 pages hors zone.
+- Prix : grille doctrine 30 €/70 € jour, 50 €/100 € nuit ; 4 pages avec ancien 15 € corrigées.
 
-## Témoins
-| Type | Valeur |
-|---|---|
-| visible | `canos e fossas\. Dias úteis (9h–18h)` |
-| meta | `sanitas, esgotos, canos e fossas\. Dias úteis` |
-| jsonld | `canos e fossas\. Dias úteis: mão de obra` |
-| accents | `esgotos, canos e fossas\. Dias úteis` |
-| subdir | `public/sitemap.xml` (témoin technique) |
-| snapshot | `canos e fossas\. Dias úteis` |
-| source | `fossas\. Dias úteis` |
+## Checks
 
-Les témoins positifs sont des échantillons du motif retiré (`fossas\. Dias úteis`, 74→0) ; la couverture des ajouts (1 909 answer-first, 603 Service, 77 H2) est prouvée par `/tmp/geo_verify2.py` et la preview.
+1. 34 pages présentes, 7 absentes ; 0 ancien libellé « Mondim De Basto » ou « Mesao Frio ».
+2. `data/localidades.json` : 34 entrées déplacées, 7 noms hors zone absents, 44 clés indexables.
+3. `vercel.json` : 7 règles 410 destination `/` pour les 7 pages hors zone, 0 règle pour les 34 pages conservées ; JSON valide.
+4. `sitemap.xml` et `public/sitemap.xml` : 44 pages concelho, 0 des 7 slugs supprimés, 32 pages restaurées présentes.
+5. JSON-LD valide sur les pages restaurées et les 11 nouvelles pages.
+6. Gate SOURCE : 0 occurrence des 7 slugs dans la population (html, xml, json, md) ; lot de 57 fichiers HTML changés.
 
-## Invariants
-- Les 107 fichiers du lot #569 (77 fosse, 23 Espagne, 7 hors zone) ne sont ni modifiés ni supprimés ici ; `/desentupimento-esgoto.html` conservé et inclus.
-- Aucun changement d'URL ; `sitemap.xml` et `public/sitemap.xml` régénérés (lastmod des 1 909 pages), mêmes 1 487 URLs ; `vercel.json` et `robots.txt` inchangés.
-- Aucune modification de prix/horaires : `origin/main` est déjà conforme 09h–18h / 18h–9h.
-- `llms.txt` : seule la mention « fossa » retirée de la liste des urgences ; `llms-full.txt` inchangé.
-- Service JSON-LD : provider `Plumber` identique (nom, téléphone, URL) à l'entité existante ; pas de nouveau prix inventé.
-- Aucun fichier hors `canalizador-*.html`, `llms.txt`, `ai.txt`, `GATES.md`.
-- Résidu hors lot documenté : 81 pages canalizador conservent des mentions « fossa » dans des cartes de service, FAQ ou descriptions JSON-LD (65 cartes, 28 FAQ, 45 descriptions) — retrait = changement de service, GO distinct ; non touché ici.
+## Gate
 
-## Régénération rejouée
-`--regen-cmd 'python3 scripts/build_sitemap_full.py && python3 scripts/sitemap_purge.py'` en mode `replay`, worktree propre à HEAD : attendu rc 0, idempotent, 0 fichier produit (aucune URL changée).
+Commande dans `/tmp/run_gate_zones3.sh` (done-gate v3.14, base 035fce3f7, ref cc9153de4, regen replay en worktree détaché). Le motif n'est pas recopié ici.
 
-## Chaîne de preuve
-source (doctrine §9 + facts) → transformation → comptages par grep/Python → JSON-LD valide (parse) → régénération rejouée → `git diff --stat` → preview Vercel (answer-first visible, `@type` Service dans le HTML servi) → production NON AUTORISÉE (pas de merge).
+HEAD: cc9153de4
+FILES_SHA256: 4a87b5b3cf57a2f9c3a621d6725ef201c66a8bcd90284b752e7a9a371d13bfae
+POPULATION: 2458
+BASE: 035fce3f71ac7d9fc7cf5332c9690d37a2af375a
 
-## STOP autorisés
-valeur métier manquante · conflit de PR · changement de base · population instable · résultat non déterministe · périmètre dépassé.
+FINI = [commande] [population] [commit] [audit 44 concelhos + fichier CONCELHOS-ZONE-2026-12-01] [SOURCE] [production NON VÉRIFIÉE] [exceptions 0]
 
-## Résultat gate (2026-12-01T11:25Z)
-`exit 6 — PASS_SOURCE + PASS_REGEN` · population 2611/2611 · lot 1914 · motif `fossas\. Dias úteis` 74→0 · résiduel 0 · 606 invariants déclarés (603 jsonld + 3 meta) · 0 exception · régénération rc 0×2 idempotente, 0 produit.
-NON VÉRIFIÉ : BUILD (site statique), HTTP/DOM, PREVIEW publique, PRODUCTION, ROLLBACK.
+## Résultat gate (2026-12-01 15:24 UTC)
 
-## Commande de clôture
-```bash
-cd /Users/admin/work/Sites/_worktrees/cu-geo-20261201
-python3 ~/agents/done-gate/done-gate.py \
-  --repo . --base 5d8a67466 --ref HEAD \
-  --gates GATES.md \
-  --ext html,md,py,txt,json,xml,js,mjs,ts,sh,css,csv,webmanifest,svg,gitignore,vercelignore \
-  --regen-cmd 'python3 scripts/build_sitemap_full.py && python3 scripts/sitemap_purge.py' \
-  --regen-mode replay --regen-cwd /Users/admin/work/Sites/_worktrees/cu-geo-regen
-```
+`/tmp/run_gate_zones3.sh` → exit 6. POPULATION 2458 ; SOURCE résiduel 0 ; LOT 67 fichiers (60 scannés, 7 supprimés), occurrences 41 → 0 ; RÉGÉNÉRATION replay OK ; INVARIANTS 50 pages comparées, 83 changements ciblés admis par `scope-manifest.json`, non couverts : aucun.
+
+FINI = [/tmp/run_gate_zones3.sh] exit 6 | [population] 2458/2458 (lot 67) | [commit] cc9153de44c2 | [source] audit 44 concelhos (Overpass+Nominatim+OSRM) + CONCELHOS-ZONE-2026-12-01 | [niveau] PASS_SOURCE + PASS_REGEN | [production] NON VÉRIFIÉE (PR draft) | [exceptions] 0

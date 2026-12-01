@@ -1735,6 +1735,13 @@
     }
   ],
   "redirects": [
+    {"source": "/canalizador-borba-de-godim", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-gouveia-sao-simao", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-baldos", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-vila-garcia", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-monteiras", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-colo-de-pito", "destination": "/", "statusCode": 410},
+    {"source": "/canalizador-mezio", "destination": "/", "statusCode": 410},
     {"source": "/canalizador-distrito-de-guarda", "destination": "/", "statusCode": 410},
     {"source": "/canalizador-frende", "destination": "/", "statusCode": 410},
     {"source": "/canalizador-queiriz", "destination": "/", "statusCode": 410},
