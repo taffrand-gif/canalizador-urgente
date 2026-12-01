@@ -2271,18 +2271,6 @@
  {
  "name": "Gosende",
  "km": 12.8
- },
- {
- "name": "Mezio",
- "km": 14.4
- },
- {
- "name": "Colo de Pito",
- "km": 16.5
- },
- {
- "name": "Monteiras",
- "km": 17.1
  }
  ],
  "armamar": [
@@ -2507,30 +2495,6 @@
  "km": 11.7
  },
  {
- "name": "Carvalho de Rei",
- "km": 13.0
- },
- {
- "name": "Gouveia (São Simão)",
- "km": 15.4
- },
- {
- "name": "Jazente",
- "km": 16.5
- },
- {
- "name": "Folhada",
- "km": 16.6
- },
- {
- "name": "Padronelo",
- "km": 17.0
- },
- {
- "name": "Salvador do Monte",
- "km": 19.1
- },
- {
  "name": "Cepelos",
  "km": 19.3
  }
@@ -2577,84 +2541,12 @@
  "km": 10.8
  },
  {
- "name": "Baldos",
- "km": 11.7
- },
- {
- "name": "Torre do Terrenho",
- "km": 11.8
- },
- {
- "name": "Terrenho",
- "km": 12.3
- },
- {
- "name": "Rio de Mel",
- "km": 13.1
- },
- {
- "name": "Eirado",
- "km": 14.1
- },
- {
- "name": "Castaíde",
- "km": 15.0
- },
- {
- "name": "Moreira de Rei",
- "km": 16.5
- },
- {
- "name": "Casal do Monte",
- "km": 18.2
- },
- {
  "name": "Moreira",
  "km": 18.2
  },
  {
- "name": "Queiriz",
- "km": 18.6
- },
- {
- "name": "Valdujo",
- "km": 19.1
- },
- {
- "name": "Pena Verde",
- "km": 19.3
- },
- {
- "name": "Ribeira do Freixo",
- "km": 21.0
- },
- {
- "name": "Tamanhos",
- "km": 21.6
- },
- {
- "name": "Cogula",
- "km": 22.0
- },
- {
- "name": "Vale do Seixo",
- "km": 22.1
- },
- {
- "name": "Freches",
- "km": 22.8
- },
- {
- "name": "Vila Garcia",
- "km": 23.3
- },
- {
  "name": "Sobral Pichorro",
  "km": 23.4
- },
- {
- "name": "Carnicães",
- "km": 23.8
  }
  ],
  "ribeira-de-pena": [
@@ -2709,64 +2601,12 @@
  "km": 9.8
  },
  {
- "name": "Canadelo",
- "km": 9.8
- },
- {
  "name": "Campanhó",
  "km": 9.9
  },
  {
  "name": "Moreira do Castelo",
  "km": 11.4
- },
- {
- "name": "Olo",
- "km": 12.9
- },
- {
- "name": "Fridão",
- "km": 13.1
- },
- {
- "name": "Chapa",
- "km": 13.2
- },
- {
- "name": "Vila Chã do Marão",
- "km": 15.1
- },
- {
- "name": "Sanche",
- "km": 15.5
- },
- {
- "name": "Gatão",
- "km": 16.4
- },
- {
- "name": "Lufrei",
- "km": 17.1
- },
- {
- "name": "Freixo de Baixo",
- "km": 18.2
- },
- {
- "name": "Borba de Godim",
- "km": 18.6
- },
- {
- "name": "Freixo de Cima",
- "km": 18.7
- },
- {
- "name": "Fregim",
- "km": 20.7
- },
- {
- "name": "Mancelos",
- "km": 22.7
  }
  ]
 }
