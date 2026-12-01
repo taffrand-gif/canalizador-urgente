@@ -18,9 +18,9 @@ Supprimer les liens internes cassés des pages servies de `canalizador-urgente.p
 5. Gate SOURCE : motif `canalizador-gradssimo` = 0 occurrence dans le lot.
 
 ## Gate
-Commande prévue : `python3 ~/agents/done-gate/done-gate.py --repo . --base 1597fa91a --ref <commit code> --gates GATES.md --scope-manifest scope-manifest.json --ext html --pattern 'canalizador-gradssimo' --expect 0 --lot-files-expect 267 --witness 'w1=canalizador-gradssimo' --witness 'w2=canalizador-gradssimo' --witness 'w3=canalizador-gradssimo' --witness 'w4=canalizador-gradssimo' --witness 'w5=canalizador-gradssimo' --witness 'w6=canalizador-gradssimo' --witness 'w7=canalizador-gradssimo' --neg-witness 'canalizador-gradissimo' --regen-cmd 'true' --regen-mode replay`.
+Commande : `python3 ~/agents/done-gate/done-gate.py --repo . --base 1597fa91a --ref b04bcef2a --gates GATES.md --scope-manifest scope-manifest.json --ext html,md --pattern 'href="/canalizador-gradssimo"' --expect 0 --lot-files-expect 268 --witness 'visible=href="/canalizador-gradssimo"' --witness 'meta=href="/canalizador-gradssimo"' --witness 'jsonld=href="/canalizador-gradssimo"' --witness 'accents=href="/canalizador-gradssimo"' --witness 'subdir=href="/canalizador-gradssimo"' --witness 'snapshot=href="/canalizador-gradssimo"' --witness 'source=href="/canalizador-gradssimo"' --neg-witness 'neg=href="/canalizador-gradissimo"' --regen-cmd 'true' --regen-mode replay --regen-cwd /Users/admin/work/Sites/_worktrees/cu-links-regen`.
 HEAD: b04bcef2a
 FILES_SHA256: b64954ce7cdd08a12f6d58a15a96acd793d2baf09d3d8b1ec3924d6f45ce28f5
-POPULATION: 2378
+POPULATION: 2490
 BASE: 1597fa91a
 FINI = [commande] [population] [commit] [audit liens] [SOURCE] [production NON VÉRIFIÉE] [exceptions 0]
