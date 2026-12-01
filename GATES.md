@@ -1,9 +1,9 @@
 # GATES.md — Refonte llms.txt CU (piliers, villes, prix conformes), 2026-12-01
 
 BASE: 035fce3f7
-HEAD: TBD
-FILES_SHA256: TBD
-POPULATION: TBD
+HEAD: 78ffb376b
+FILES_SHA256: 734af844ae1b8cab31bebd273023978f8d859e5198e9dc3d358f24834b81038a
+POPULATION: 2504
 BRANCH: fix/cu-llms-txt-20261201
 
 ## Objectif mesurable (1 ligne)
