@@ -31,3 +31,5 @@ canalizador-urgente-vilarino-de-conso
 canalizador-vern
 canalizador-vilardevos
 canalizador-vilarino-de-conso
+canalizador-andavas
+canalizador-ombra
