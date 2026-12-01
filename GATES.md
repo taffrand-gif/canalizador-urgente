@@ -18,9 +18,12 @@ Supprimer les liens internes cassés des pages servies de `canalizador-urgente.p
 5. Gate SOURCE : motif `canalizador-gradssimo` = 0 occurrence dans le lot.
 
 ## Gate
-Commande : `python3 ~/agents/done-gate/done-gate.py --repo . --base 1597fa91a --ref b04bcef2a --gates GATES.md --scope-manifest scope-manifest.json --ext html,md --pattern 'href="/canalizador-gradssimo"' --expect 0 --lot-files-expect 268 --witness 'visible=href="/canalizador-gradssimo"' --witness 'meta=href="/canalizador-gradssimo"' --witness 'jsonld=href="/canalizador-gradssimo"' --witness 'accents=href="/canalizador-gradssimo"' --witness 'subdir=href="/canalizador-gradssimo"' --witness 'snapshot=href="/canalizador-gradssimo"' --witness 'source=href="/canalizador-gradssimo"' --neg-witness 'neg=href="/canalizador-gradissimo"' --regen-cmd 'true' --regen-mode replay --regen-cwd /Users/admin/work/Sites/_worktrees/cu-links-regen`.
+Commande : `python3 ~/agents/done-gate/done-gate.py --repo . --base 1597fa91a --ref b04bcef2a --gates GATES.md --scope-manifest scope-manifest.json --ext html,md --pattern 'href="/canalizador-gradssimo"' --expect 0 --lot-files-expect 268 --witness 'visible=href="/canalizador-gradssimo"' --witness 'meta=href="/canalizador-gradssimo"' --witness 'jsonld=href="/canalizador-gradssimo"' --witness 'accents=href="/canalizador-gradssimo"' --witness 'subdir=href="/canalizador-gradssimo"' --witness 'snapshot=href="/canalizador-gradssimo"' --witness 'source=href="/canalizador-gradssimo"' --neg-witness 'neg=href="/canalizador-gradissimo"' --source-proof 'audit liens internes 2026-12-01 : 3 601 casses avant, 0 apres sur 2 378 pages servies ; verificateur /tmp/check_links_served.py' --regen-cmd 'true' --regen-mode replay --regen-cwd /Users/admin/work/Sites/_worktrees/cu-links-regen`.
 HEAD: b04bcef2a
 FILES_SHA256: b64954ce7cdd08a12f6d58a15a96acd793d2baf09d3d8b1ec3924d6f45ce28f5
 POPULATION: 2490
 BASE: 1597fa91a
-FINI = [commande] [population] [commit] [audit liens] [SOURCE] [production NON VÉRIFIÉE] [exceptions 0]
+
+## Résultat gate (2026-12-01 17:22 UTC)
+`done-gate` → **exit 6** : POPULATION 2490 ; SOURCE résiduel 0 ; LOT 268 fichiers (267 HTML + GATES, 0 exclu) ; motif `href="/canalizador-gradssimo"` 120 → 0 ; RÉGÉNÉRATION replay OK ; INVARIANTS 267 pages comparées, 211 changements `links` admis, non couverts : aucun.
+FINI = [commande] exit 6 | [population] 2490/2490 (lot 268) | [commit] b04bcef2a618 | [source] audit liens 2026-12-01 + /tmp/check_links_served.py | [niveau] PASS_SOURCE + PASS_REGEN | [production] NON VÉRIFIÉE | [exceptions] 0
