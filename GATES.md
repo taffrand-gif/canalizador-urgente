@@ -1,41 +1,33 @@
-# GATES — lot zones CU 2026-12-01 (corrigé 44 concelhos)
+# GATES — lot freguesias CU 2026-12-01
 
 ## Objectif
-
-Corriger le lot zones après le calcul complet des 308 concelhos PT (Overpass + Nominatim + OSRM) : 44 concelhos sont dans la zone ≤130 km. Amarante, Trancoso, Guarda, Aguiar da Beira et Fornos de Algodres sont dans la zone : leurs freguesias ne sont pas supprimées mais re-étiquetées au concelho réel. Seules restent hors zone Vila Garcia (freguesia sud de Guarda, 143,8 km), Gouveia (150,7), Borba de Godim (Felgueiras 137,1), Baldos (Moimenta da Beira 137,8), Monteiras, Colo de Pito et Mezio (Castro Daire 136,5). Les 11 concelhos manquants sont ajoutés aux données avec pages concelho.
+Chaque page concelho des 44 concelhos de la zone affiche la liste officielle de ses freguesias (708 au total), avec un lien vers la page freguesia quand elle existe. Les pages freguesias manquantes des concelhos ≤110 km sont créées en priorité, avec les faits officiels geoapi.pt (aire, population 2021, code postal, code INE) et la grille de prix de `20-BUSINESS-FACTS.json`.
 
 ## Définition du lot
-
-- 34 pages freguesia re-étiquetées : 17 Amarante (Mancelos, Fregim, Lufrei, Freixo de Cima, Freixo de Baixo, Gatão, Sanche, Vila Chã do Marão, Chapa, Fridão, Olo, Canadelo, Salvador do Monte, Padronelo, Jazente, Carvalho de Rei, Folhada), Cepelos (Amarante), 12 Trancoso, Pena Verde et Eirado (Aguiar da Beira), Moreira (Aguiar da Beira), Casal do Monte (Fornos de Algodres).
-- 7 pages supprimées et couvertes par des règles 410 destination `/` : borba-de-godim, vila-garcia, gouveia-sao-simao, baldos, monteiras, colo-de-pito, mezio.
-- 11 concelhos ajoutés à `data/concelhos.json` (indexable) et pages `concelhos/<slug>.html` générées : Mêda, Figueira de Castelo Rodrigo, Pinhel, Trancoso, Tarouca, Amarante, Almeida, Celorico da Beira, Guarda, Aguiar da Beira, Fornos de Algodres.
-- `data/localidades.json` : 34 entrées déplacées vers le bon concelho, 7 hors zone retirées, clés des 11 concelhos ajoutées.
-- Sitemaps : 7 entrées retirées, 11 pages concelho ajoutées dans `sitemap.xml` et `public/sitemap.xml`.
-- Maillage : liens vers les 32 pages restaurées remis dans les 24 fichiers HTML, 0 lien vers les 7 pages hors zone.
-- Prix : grille doctrine 30 €/70 € jour, 50 €/100 € nuit ; 4 pages avec ancien 15 € corrigées.
+- Source des noms : API officielle geoapi.pt (CAOP), 708 freguesias dans 44 concelhos, fichier `data/freguesias.json`.
+- 46 pages freguesias simples créées (`canalizador-<slug>.html`) : concelhos dont la distance route est ≤110 km, noms sans union, sans homonyme et avec données officielles complètes.
+- 44 pages `concelhos/<slug>.html` : section « Freguesias do concelho » avec la liste complète, liens vers les pages existantes (275) et nouvelles (46), 321 au total, texte simple pour les unions et homonymes non couverts.
+- Sitemaps `sitemap.xml` et `public/sitemap.xml` : 46 entrées ajoutées.
+- Générateur déterministe `scripts/gen_freguesias.py` ; données `data/freguesias.json`.
+- Aucun prix, délai ou zone inventé. La recherche de fuite non destructive et le rapport assurance restent chez CNR (lien vers le site frère), pas chez CU.
 
 ## Checks
-
-1. 34 pages présentes, 7 absentes ; 0 ancien libellé « Mondim De Basto » ou « Mesao Frio ».
-2. `data/localidades.json` : 34 entrées déplacées, 7 noms hors zone absents, 44 clés indexables.
-3. `vercel.json` : 7 règles 410 destination `/` pour les 7 pages hors zone, 0 règle pour les 34 pages conservées ; JSON valide.
-4. `sitemap.xml` et `public/sitemap.xml` : 44 pages concelho, 0 des 7 slugs supprimés, 32 pages restaurées présentes.
-5. JSON-LD valide sur les pages restaurées et les 11 nouvelles pages.
-6. Gate SOURCE : 0 occurrence des 7 slugs dans la population (html, xml, json, md) ; lot de 57 fichiers HTML changés.
+1. 46 pages créées, HTTP 200 en preview, 0 page en double, 0 slug hors zone.
+2. 44 pages concelho avec la section `FREGUESIAS:START/END` et la liste officielle complète ; total 708 entrées, liens vers les pages existantes et nouvelles.
+3. JSON-LD valide sur les 46 pages (Plumber, BreadcrumbList, FAQPage, Service) ; aucun service interdit, aucune mention Espagne, aucun délai chiffré.
+4. Grille 70 €/h + 30 € jour et 100 €/h + 50 € nuit, TTC, devis écrit avant intervention, sur chaque page.
+5. `sitemap.xml` et `public/sitemap.xml` : 46 nouvelles URLs, 0 doublon.
+6. Gate SOURCE + RÉGÉNÉRATION : lot attendu 94 fichiers, 0 occurrence de service interdit, régénération replay sans diff.
+7. `data/freguesias.json` : 708 entrées, 44 concelhos, 46 `generate:true`.
 
 ## Gate
+Commande prévue dans `/tmp/run_gate_freguesias.sh` (done-gate v3.14, base `d4980ef61`, ref = commit code, regen replay dans `cu-freguesias-regen`). Le motif de contrôle est mécanique ; le lot ne supprime aucune page.
+HEAD: 3c75004bc
+FILES_SHA256: 29b08d2dfa5f36a465febc70bf6f3513a4d14387ac9e39ed82e1c29ce25f9b37
+POPULATION: 2521
+BASE: 99ba5e5b3
+FINI = [commande] [population] [commit] [geoapi.pt CAOP + 20-BUSINESS-FACTS.json] [SOURCE] [production NON VÉRIFIÉE] [exceptions 0]
 
-Commande dans `/tmp/run_gate_zones3.sh` (done-gate v3.14, base 035fce3f7, ref cc9153de4, regen replay en worktree détaché). Le motif n'est pas recopié ici.
-
-HEAD: cc9153de4
-FILES_SHA256: 4a87b5b3cf57a2f9c3a621d6725ef201c66a8bcd90284b752e7a9a371d13bfae
-POPULATION: 2458
-BASE: 035fce3f71ac7d9fc7cf5332c9690d37a2af375a
-
-FINI = [commande] [population] [commit] [audit 44 concelhos + fichier CONCELHOS-ZONE-2026-12-01] [SOURCE] [production NON VÉRIFIÉE] [exceptions 0]
-
-## Résultat gate (2026-12-01 15:24 UTC)
-
-`/tmp/run_gate_zones3.sh` → exit 6. POPULATION 2458 ; SOURCE résiduel 0 ; LOT 67 fichiers (60 scannés, 7 supprimés), occurrences 41 → 0 ; RÉGÉNÉRATION replay OK ; INVARIANTS 50 pages comparées, 83 changements ciblés admis par `scope-manifest.json`, non couverts : aucun.
-
-FINI = [/tmp/run_gate_zones3.sh] exit 6 | [population] 2458/2458 (lot 67) | [commit] cc9153de44c2 | [source] audit 44 concelhos (Overpass+Nominatim+OSRM) + CONCELHOS-ZONE-2026-12-01 | [niveau] PASS_SOURCE + PASS_REGEN | [production] NON VÉRIFIÉE (PR draft) | [exceptions] 0
+## Résultat gate (2026-12-01 16:48 UTC, après rebase sur main 99ba5e5b3)
+`/tmp/run_gate_freguesias_v2.sh` → exit 6. POPULATION 2521 ; SOURCE résiduel 0 ; LOT 94 fichiers (94 scannés, 0 supprimé, 0 exclu) ; occurrences base 0 → HEAD 0 ; RÉGÉNÉRATION replay OK ; INVARIANTS 90 pages comparées, 41 changements ciblés admis, non couverts : aucun.
+FINI = [/tmp/run_gate_freguesias_v2.sh] exit 6 | [population] 2521/2521 (lot 94) | [commit] 3c75004bcbce | [source] geoapi.pt CAOP 2021 + 20-BUSINESS-FACTS.json | [niveau] PASS_SOURCE + PASS_REGEN | [production] NON VÉRIFIÉE (PR draft) | [exceptions] 0
