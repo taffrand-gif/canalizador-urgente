@@ -21,9 +21,15 @@ Chaque page concelho des 44 concelhos de la zone affiche la liste officielle de 
 7. `data/freguesias.json` : 708 entrées, 44 concelhos, 46 `generate:true`.
 
 ## Gate
-Commande prévue dans `/tmp/run_gate_freguesias.sh` (done-gate v3.14, base `d4980ef61`, ref = commit code, regen replay dans `cu-freguesias-regen`). Le motif de contrôle est un motif de services interdits, pas une liste de suppression.
+Commande prévue dans `/tmp/run_gate_freguesias.sh` (done-gate v3.14, base `d4980ef61`, ref = commit code, regen replay dans `cu-freguesias-regen`). Le motif de contrôle est mécanique ; le lot ne supprime aucune page.
 HEAD: 2865292eb
 FILES_SHA256: 29b08d2dfa5f36a465febc70bf6f3513a4d14387ac9e39ed82e1c29ce25f9b37
-POPULATION: 2505
+POPULATION: 2521
 BASE: d4980ef61
 FINI = [commande] [population] [commit] [geoapi.pt CAOP + 20-BUSINESS-FACTS.json] [SOURCE] [production NON VÉRIFIÉE] [exceptions 0]
+
+## Résultat gate (2026-12-01 15:51 UTC)
+
+`/tmp/run_gate_freguesias.sh` → exit 6. POPULATION 2521 ; SOURCE résiduel 0 ; LOT 94 fichiers (94 scannés, 0 supprimé, 0 exclu) ; occurrences base 0 → HEAD 0 ; RÉGÉNÉRATION replay OK ; INVARIANTS 90 pages comparées, 41 changements ciblés admis, non couverts : aucun.
+
+FINI = [/tmp/run_gate_freguesias.sh] exit 6 | [population] 2521/2521 (lot 94) | [commit] 2865292eb967 | [source] geoapi.pt CAOP 2021 + 20-BUSINESS-FACTS.json | [niveau] PASS_SOURCE + PASS_REGEN | [production] NON VÉRIFIÉE (PR draft) | [exceptions] 0
