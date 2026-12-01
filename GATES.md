@@ -15,20 +15,20 @@ Ramener à 0 les 21 entrées `canalizador-torneira-*` du sitemap et rediriger ch
 - Vérification locale `035fce3f7` : 21 `<loc>` torneira dans `sitemap.xml` (sur 1457), 21 fichiers torneira, 21 pages ville cibles présentes, 0 redirect torneira dans `vercel.json`, 14/21 titres strictement identiques et 7 variantes (même contenu, doublon confirmé).
 
 ## Motif
-`<loc>https://canalizador-urgente.pt/canalizador-torneira-`
+`<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-`
 
 Attendu : 21 occurrences à la base, 0 à HEAD.
 
 ## Témoins
 | Type | Valeur |
 |---|---|
-| visible | `<loc>https://canalizador-urgente.pt/canalizador-torneira-alfandega-da-fe</loc>` |
-| meta | `<loc>https://canalizador-urgente.pt/canalizador-torneira-braganca</loc>` |
-| jsonld | `<loc>https://canalizador-urgente.pt/canalizador-torneira-chaves</loc>` |
-| accents | `<loc>https://canalizador-urgente.pt/canalizador-torneira-carrazeda-de-ansiaes</loc>` |
-| subdir | `<loc>https://canalizador-urgente.pt/canalizador-torneira-vila-nova-de-foz-coa</loc>` |
-| snapshot | `<loc>https://canalizador-urgente.pt/canalizador-torneira-` |
-| source | `<loc>https://canalizador-urgente.pt/canalizador-torneira-vinhais</loc>` |
+| visible | `<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-alfandega-da-fe</loc>` |
+| meta | `<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-braganca</loc>` |
+| jsonld | `<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-chaves</loc>` |
+| accents | `<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-carrazeda-de-ansiaes</loc>` |
+| subdir | `<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-vila-nova-de-foz-coa</loc>` |
+| snapshot | `<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-` |
+| source | `<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-vinhais</loc>` |
 
 Négatif : `<loc>https://canalizador-urgente.pt/canalizador-braganca</loc>` (page ville conservée).
 
@@ -54,14 +54,14 @@ python3 ~/agents/done-gate/done-gate.py \
   --repo . --base 035fce3f7 --ref HEAD \
   --gates GATES.md \
   --ext html,md,py,txt,json,xml,js,mjs,ts,sh,css,csv,webmanifest,svg,gitignore,vercelignore \
-  --pattern '<loc>https://canalizador-urgente.pt/canalizador-torneira-' --expect 0 \
-  --witness 'visible=<loc>https://canalizador-urgente.pt/canalizador-torneira-alfandega-da-fe</loc>' \
-  --witness 'meta=<loc>https://canalizador-urgente.pt/canalizador-torneira-braganca</loc>' \
-  --witness 'jsonld=<loc>https://canalizador-urgente.pt/canalizador-torneira-chaves</loc>' \
-  --witness 'accents=<loc>https://canalizador-urgente.pt/canalizador-torneira-carrazeda-de-ansiaes</loc>' \
-  --witness 'subdir=<loc>https://canalizador-urgente.pt/canalizador-torneira-vila-nova-de-foz-coa</loc>' \
-  --witness 'snapshot=<loc>https://canalizador-urgente.pt/canalizador-torneira-' \
-  --witness 'source=<loc>https://canalizador-urgente.pt/canalizador-torneira-vinhais</loc>' \
+  --pattern '<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-' --expect 0 \
+  --witness 'visible=<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-alfandega-da-fe</loc>' \
+  --witness 'meta=<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-braganca</loc>' \
+  --witness 'jsonld=<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-chaves</loc>' \
+  --witness 'accents=<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-carrazeda-de-ansiaes</loc>' \
+  --witness 'subdir=<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-vila-nova-de-foz-coa</loc>' \
+  --witness 'snapshot=<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-' \
+  --witness 'source=<loc>https:\/\/canalizador-urgente.pt\/canalizador-torneira-vinhais</loc>' \
   --neg-witness 'neg=<loc>https://canalizador-urgente.pt/canalizador-braganca</loc>' \
   --source-proof 'Router 2026-12-01 (doublons torneira 301) + rapport GEO baseline CU (21 URLs self-canonical)' \
   --regen-cmd 'true' --regen-mode replay \
