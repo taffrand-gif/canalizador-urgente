@@ -1,7 +1,7 @@
 # GATES.md — Lot P0 Espagne (Andavías / Oímbra / perguntas frequentes), 2026-12-01
 
 BASE: 1695fdda3
-HEAD: 147ffe88b
+HEAD: 74a0c255e
 FILES_SHA256: 679d5c42c04345eeb4467689feb398aebb7f894f00fe652fcfc260262da70c2e
 POPULATION: 2611
 BRANCH: fix/cu-p0-espagne-20261201
