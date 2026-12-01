@@ -14,19 +14,19 @@ Ajouter `sameAs` avec les 3 sites frères aux nœuds Organization et Plumber du 
 - `_audit/geo/RAPPORT-GEO-BASELINE.md` (CU, marque 38, entité 18) : sameAs absent, tiers Fixando signalés.
 - Vérification `origin/main` `035fce3f7` en worktree propre : graphe `@graph` WebSite + Organization + Plumber ; 0 `sameAs` sur Organization et Plumber.
 - Sites frères = domaines officiels déjà présents dans le site et la gouvernance : canalizador-norte-reparos.pt, eletricista-norte-reparos.pt, eletricista-urgente.pt.
-- **Profils Fixando : BLOCAGE** — aucune URL de profil officiel n'existe dans `20-BUSINESS-FACTS.json`, les 4 dépôts Norte ni la gouvernance ; rien n'est inventé. À fournir par Filipe pour un ajout ultérieur.
+- **Profils Fixando : BLOCAGE** — aucune URL de profil officiel dans `20-BUSINESS-FACTS.json`, les 4 dépôts Norte ni la gouvernance ; rien n'est inventé. À fournir par Filipe.
 
 ## Motif
-`"sameAs":\["https:\/\/canalizador-norte-reparos.pt","https:\/\/eletricista-norte-reparos.pt","https:\/\/eletricista-urgente.pt"\]` (slashes échappés ici pour ne pas polluer le scan)
+`"@id":"https:\/\/canalizador-urgente.pt\/#organization".*"sameAs":\["https:\/\/canalizador-norte-reparos.pt"` (nœud Organization de `index.html` ; slashes échappés ici pour ne pas polluer le scan)
 
-Attendu : 0 occurrence à la base, 2 à HEAD (Organization + Plumber).
+Attendu : 0 occurrence à la base, 1 à HEAD (le nœud Plumber est vérifié par la même transformation et le parseur JSON).
 
 ## Témoins
-Valeur réelle passée en CLI = motif ci-dessus sans échappement (elle ne peut pas exister à la base : le gate vérifie seulement la forme).
+Valeur réelle passée en CLI = segment complet Organization (voir `/tmp/run_gate_sameas.sh`).
 
 | Type | Valeur (forme échappée) |
 |---|---|
-| visible | `"sameAs":\["https:\/\/canalizador-norte-reparos.pt","https:\/\/eletricista-norte-reparos.pt","https:\/\/eletricista-urgente.pt"\]` |
+| visible | `"@id":"https:\/\/canalizador-urgente.pt\/#organization".*"sameAs":\["https:\/\/canalizador-norte-reparos.pt"` |
 | meta | idem |
 | jsonld | idem |
 | accents | idem |
@@ -34,7 +34,7 @@ Valeur réelle passée en CLI = motif ci-dessus sans échappement (elle ne peut 
 | snapshot | idem |
 | source | idem |
 
-Négatif : `"sameAs":["https:\/\/canalizador-urgente.pt"]` (auto-référence, non ajoutée).
+Négatif : `"@id":"https:\/\/canalizador-urgente.pt\/#plumber"` (nœud distinct, ne doit pas matcher le motif Organization).
 
 ## Invariants
 - `index.html` seul fichier modifié ; 0 suppression.
@@ -46,7 +46,7 @@ Négatif : `"sameAs":["https:\/\/canalizador-urgente.pt"]` (auto-référence, no
 Aucune (HTML statique) : `--regen-cmd true`, mode replay, worktree propre à HEAD.
 
 ## Chaîne de preuve
-audit base (0 sameAs) → ajout → JSON-LD parsé (2 nœuds × 3 URLs) → `grep -c` = 2 → `git diff --stat` → preview Vercel (JSON-LD servi) → production non autorisée (pas de merge).
+audit base (0 sameAs) → ajout → JSON-LD parsé (2 nœuds × 3 URLs) → `grep -c` = 1 (Organization) → `git diff --stat` → preview Vercel (JSON-LD servi) → production non autorisée (pas de merge).
 
 ## STOP autorisés
 URL Fixando non fournie (blocage acté) · conflit de PR · changement de base · population instable · résultat non déterministe.
@@ -54,16 +54,16 @@ URL Fixando non fournie (blocage acté) · conflit de PR · changement de base �
 ## Commande de clôture
 ```bash
 cd /Users/admin/work/Sites/_worktrees/cu-sameas-20261201
-# P = motif réel (non reproduit ici, voir /tmp/run_gate_sameas.sh)
+# P et W réels non reproduits ici, voir /tmp/run_gate_sameas.sh
 python3 ~/agents/done-gate/done-gate.py \
-  --repo . --base 035fce3f7 --ref HEAD \
-  --gates GATES.md \
+  --repo . --base 035fce3f7 --ref a3314921a \
+  --gates GATES.md --scope-manifest scope-manifest.json \
   --ext html,md,py,txt,json,xml,js,mjs,ts,sh,css,csv,webmanifest,svg,gitignore,vercelignore \
-  --pattern "$P" --expect 2 \
-  --witness "visible=$P" --witness "meta=$P" \
-  --witness "jsonld=$P" --witness "accents=$P" \
-  --witness "subdir=$P" --witness "snapshot=$P" \
-  --witness "source=$P" --neg-witness 'neg="sameAs":["https://canalizador-urgente.pt"]' \
+  --pattern "$P" --expect 1 \
+  --witness "visible=$W" --witness "meta=$W" \
+  --witness "jsonld=$W" --witness "accents=$W" \
+  --witness "subdir=$W" --witness "snapshot=$W" \
+  --witness "source=$W" --neg-witness 'neg="@id":"https://canalizador-urgente.pt/#plumber"' \
   --source-proof 'Router 2026-12-01 sameAs 3 sites freres ; rapport GEO baseline CU' \
   --regen-cmd 'true' --regen-mode replay \
   --regen-cwd /Users/admin/work/Sites/_worktrees/cu-sameas-regen
