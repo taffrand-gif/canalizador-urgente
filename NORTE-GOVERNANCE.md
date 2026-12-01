@@ -11,6 +11,20 @@
 - Métier : plomberie urgente
 - Langue client : **PT-PT uniquement** (jamais PT-BR)
 
+## 0. Positionnement — deux paires, deux rôles (décision Filipe, 2026-12-01)
+
+| Site | Rôle | Catalogue |
+|---|---|---|
+| **CNR** | Artisan plomberie | Installation, rénovation, entretien, chauffe-eau, salle de bain |
+| **CU** | Urgence plomberie | Dépannage urgent, fuites, engorgements |
+| **ENR** | Artisan électricité | Installation, mise en conformité, wallbox, entretien |
+| **EU** | Urgence électricité | Dépannage urgent, pannes, disjonctions |
+
+Règles :
+- Une page commune n'a qu'un seul propriétaire dans sa paire. La décision se prend sur la mesure GSC, pas sur une intuition.
+- CU ne supprime aucune page commune tant que la mesure n'a pas désigné le propriétaire.
+- Aucun catalogue ne déborde sur l'autre métier.
+
 ## 1. Zone d'intervention — non négociable
 
 - Portugal uniquement. **130 km maximum par route** depuis Macedo de Cavaleiros, profil voiture.
@@ -70,7 +84,15 @@
 - Travailler sur une branche identifiée, un but par commit, pas de drive-by edits.
 - Jamais de force-push, jamais de merge ou de déploiement production sans GO explicite de Filipe.
 - `NORTE-GOVERNANCE.md` et `AGENTS.md` doivent rester cohérents : en cas de désaccord, ce fichier et `_governance/` gagnent, et `AGENTS.md` est corrigé dans le même lot.
-- ⚠️ Fenêtre tarifaire : le tarif validé est 09:00–**18:00**. Vérifié par grep le 2026-12-01 : `AGENTS.md` de `main` porte déjà 18:00 ; seule la copie locale du dépôt principal (1 640 commits de retard) affiche encore 17:00. Aucune modification d'`AGENTS.md` nécessaire dans ce lot.
+- ⚠️ `AGENTS.md` actuel dit 09:00–17:00 : **faux**, le tarif validé est 09:00–18:00. À corriger.
+
+## 8. Synchronisation — origin est la source de vérité
+
+- **GitHub `origin/main` est la source de vérité**, jamais le checkout local.
+- Avant toute action : `git fetch origin` puis comparer `HEAD` et `origin/main` avec `~/agents/repo-doctor/repo-status.sh --fetch`.
+- Un fichier écrit dans le checkout principal **n'existe pas** pour un agent qui travaille dans un worktree : le worktree a sa propre copie, sur sa propre branche.
+- La production Vercel sert un SHA précis, pas `main` en direct : vérifier le déploiement avant de dire « c'est en ligne ».
+- Trois états différents (local / origin / prod) = trois vérifications différentes. Ne jamais conclure de l'un pour l'autre.
 
 ## Migration documentaire
 
