@@ -1,6 +1,6 @@
 # GATES.md — Normalisation 410 destination « / » (CU), 2026-12-01
 BASE: 035fce3f7
-HEAD: 5fea9f67e
+HEAD: 38c4180c7
 FILES_SHA256: e4475836a0f305bce46caa694ea3a7b9e57d6bf0074f0ab6f7743c45cbd3fa75
 POPULATION: 2504
 BRANCH: fix/cu-410-destination-20261201
@@ -44,6 +44,10 @@ audit `origin/main` (130×410, 20 non racine) → normalisation → `json.load` 
 
 ## STOP autorisés
 valeur métier manquante · conflit de PR · changement de base · population instable · résultat non déterministe · périmètre dépassé.
+
+## Résultat gate (2026-12-01T12:43Z)
+`exit 6 — PASS_SOURCE + PASS_REGEN` · population 2504/2504 · lot 2 · motif non racine 20→0 · résiduel 0 · 130/130 règles 410 en `/` · 369×301 inchangées · 0 exception · validation JSON rejouée rc 0×2 (aucun générateur pour un fichier de configuration).
+NON VÉRIFIÉ : BUILD (site statique), HTTP/DOM, PREVIEW publique, PRODUCTION, ROLLBACK.
 
 ## Commande de clôture
 ```bash
