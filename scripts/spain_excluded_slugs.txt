@@ -33,3 +33,16 @@ canalizador-vilardevos
 canalizador-vilarino-de-conso
 canalizador-andavas
 canalizador-ombra
+canalizador-urgente-a-gudiña
+canalizador-urgente-o-riós
+canalizador-urgente-pías
+canalizador-urgente-vilardevós
+canalizador-urgente-vilariño-de-conso
+canalizador-vilvestre
+canalizador-distrito-de-guarda
+canalizador-frende
+canalizador-queiriz
+canalizador-valadares
+distritos/guarda
+villages/mesao-frio-frende
+villages/mesao-frio-valadares
