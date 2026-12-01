@@ -29,9 +29,9 @@ Corriger le mapping des localités mal rattachées (audit Nominatim + OSRM, rout
 
 Commande dans `/tmp/run_gate_zones.sh` (done-gate v3.14, base 035fce3f7, ref = commit code, ext html,xml, regen replay en worktree détaché). Le motif n'est pas recopié ici.
 
-HEAD: dcce4cf67
-FILES_SHA256: 4c9f6537bc56c50cbcf3ed09209950a452c9f4c46c08ac216abf2f6839948722
-POPULATION: 2295
+HEAD: deffdd9fa
+FILES_SHA256: 5f0877034164a667c977f78da9e0aefa703c77a94714da406e19ed14af74aba7
+POPULATION: 2414
 BASE: 035fce3f71ac7d9fc7cf5332c9690d37a2af375a
 
 FINI = [commande] [population] [commit] [audit router 14:17 + fichier ZONES-INTERVENTION-2026-12-01] [SOURCE] [production NON VÉRIFIÉE] [exceptions 0]
