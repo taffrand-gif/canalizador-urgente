@@ -1,8 +1,8 @@
 # GATES.md — Normalisation 410 destination « / » (CU), 2026-12-01
 BASE: 035fce3f7
-HEAD: TBD
-FILES_SHA256: TBD
-POPULATION: TBD
+HEAD: 556ed0528
+FILES_SHA256: e4475836a0f305bce46caa694ea3a7b9e57d6bf0074f0ab6f7743c45cbd3fa75
+POPULATION: 2504
 BRANCH: fix/cu-410-destination-20261201
 
 ## Objectif mesurable (1 ligne)
