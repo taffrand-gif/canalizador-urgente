@@ -1,33 +1,29 @@
-# GATES — lot freguesias CU 2026-12-01
+# GATES — lot liens internes CU 2026-12-01
 
 ## Objectif
-Chaque page concelho des 44 concelhos de la zone affiche la liste officielle de ses freguesias (708 au total), avec un lien vers la page freguesia quand elle existe. Les pages freguesias manquantes des concelhos ≤110 km sont créées en priorité, avec les faits officiels geoapi.pt (aire, population 2021, code postal, code INE) et la grille de prix de `20-BUSINESS-FACTS.json`.
+Supprimer les liens internes cassés des pages servies de `canalizador-urgente.pt`, en particulier les 3 211 liens morts de `indice-a-z.html`, et retirer les liens qui pointent vers des pages 410 ou des localités espagnoles hors zone. Aucun contenu commercial, prix ou promesse de délai n'est ajouté.
 
 ## Définition du lot
-- Source des noms : API officielle geoapi.pt (CAOP), 708 freguesias dans 44 concelhos, fichier `data/freguesias.json`.
-- 46 pages freguesias simples créées (`canalizador-<slug>.html`) : concelhos dont la distance route est ≤110 km, noms sans union, sans homonyme et avec données officielles complètes.
-- 44 pages `concelhos/<slug>.html` : section « Freguesias do concelho » avec la liste complète, liens vers les pages existantes (275) et nouvelles (46), 321 au total, texte simple pour les unions et homonymes non couverts.
-- Sitemaps `sitemap.xml` et `public/sitemap.xml` : 46 entrées ajoutées.
-- Générateur déterministe `scripts/gen_freguesias.py` ; données `data/freguesias.json`.
-- Aucun prix, délai ou zone inventé. La recherche de fuite non destructive et le rapport assurance restent chez CNR (lien vers le site frère), pas chez CU.
+- `indice-a-z.html` : suppression des ancres dont la cible n'existe pas ou répond 410 ; suppression des sections devenues vides ; compteur mis à jour.
+- Pages servies (hors `_archive`) : correction des fautes de slug évidentes (`canalizador-gradssimo` → `canalizador-gradissimo`, `distritos/bragana` → `distritos/braganca`, `canalizador-urgente-macedo` → `canalizador-urgente-macedo-de-cavaleiros`, `contacto` → `contactos`, `zonas-de-intervencao` → `zonas-deslocacao`).
+- Liens vers des pages 410, des localités espagnoles ou des articles de blog supprimés : ancre retirée, texte conservé.
+- Liens électriques présents dans les guides CU : ancre retirée, le site CU ne revendique pas le service électrique.
+- Aucun fichier `_archive` modifié.
 
 ## Checks
-1. 46 pages créées, HTTP 200 en preview, 0 page en double, 0 slug hors zone.
-2. 44 pages concelho avec la section `FREGUESIAS:START/END` et la liste officielle complète ; total 708 entrées, liens vers les pages existantes et nouvelles.
-3. JSON-LD valide sur les 46 pages (Plumber, BreadcrumbList, FAQPage, Service) ; aucun service interdit, aucune mention Espagne, aucun délai chiffré.
-4. Grille 70 €/h + 30 € jour et 100 €/h + 50 € nuit, TTC, devis écrit avant intervention, sur chaque page.
-5. `sitemap.xml` et `public/sitemap.xml` : 46 nouvelles URLs, 0 doublon.
-6. Gate SOURCE + RÉGÉNÉRATION : lot attendu 94 fichiers, 0 occurrence de service interdit, régénération replay sans diff.
-7. `data/freguesias.json` : 708 entrées, 44 concelhos, 46 `generate:true`.
+1. `python3 /tmp/check_links_served.py` : 0 lien interne cassé sur les 2 378 pages servies (avant : 3 601).
+2. `python3 /tmp/check_410_links.py` : 0 lien vers une des 137 règles 410 (avant : 1).
+3. `indice-a-z.html` : toutes les ancres restantes résolvent un fichier servi ; plus aucune section vide ; compteur = nombre d'ancres.
+4. Diff limité aux balises `<a>` et au compteur de l'indice ; 0 modification de prix, titre, description ou JSON-LD.
+5. Gate SOURCE : motif `canalizador-gradssimo` = 0 occurrence dans le lot.
 
 ## Gate
-Commande prévue dans `/tmp/run_gate_freguesias.sh` (done-gate v3.14, base `d4980ef61`, ref = commit code, regen replay dans `cu-freguesias-regen`). Le motif de contrôle est mécanique ; le lot ne supprime aucune page.
-HEAD: 3c75004bc
-FILES_SHA256: 29b08d2dfa5f36a465febc70bf6f3513a4d14387ac9e39ed82e1c29ce25f9b37
-POPULATION: 2521
-BASE: 99ba5e5b3
-FINI = [commande] [population] [commit] [geoapi.pt CAOP + 20-BUSINESS-FACTS.json] [SOURCE] [production NON VÉRIFIÉE] [exceptions 0]
+Commande : `python3 ~/agents/done-gate/done-gate.py --repo . --base 1597fa91a --ref b04bcef2a --gates GATES.md --scope-manifest scope-manifest.json --ext html,md --pattern 'href="/canalizador-gradssimo"' --expect 0 --lot-files-expect 268 --witness 'visible=href="/canalizador-gradssimo"' --witness 'meta=href="/canalizador-gradssimo"' --witness 'jsonld=href="/canalizador-gradssimo"' --witness 'accents=href="/canalizador-gradssimo"' --witness 'subdir=href="/canalizador-gradssimo"' --witness 'snapshot=href="/canalizador-gradssimo"' --witness 'source=href="/canalizador-gradssimo"' --neg-witness 'neg=href="/canalizador-gradissimo"' --source-proof 'audit liens internes 2026-12-01 : 3 601 casses avant, 0 apres sur 2 378 pages servies ; verificateur /tmp/check_links_served.py' --regen-cmd 'true' --regen-mode replay --regen-cwd /Users/admin/work/Sites/_worktrees/cu-links-regen`.
+HEAD: b04bcef2a
+FILES_SHA256: b64954ce7cdd08a12f6d58a15a96acd793d2baf09d3d8b1ec3924d6f45ce28f5
+POPULATION: 2490
+BASE: 1597fa91a
 
-## Résultat gate (2026-12-01 16:48 UTC, après rebase sur main 99ba5e5b3)
-`/tmp/run_gate_freguesias_v2.sh` → exit 6. POPULATION 2521 ; SOURCE résiduel 0 ; LOT 94 fichiers (94 scannés, 0 supprimé, 0 exclu) ; occurrences base 0 → HEAD 0 ; RÉGÉNÉRATION replay OK ; INVARIANTS 90 pages comparées, 41 changements ciblés admis, non couverts : aucun.
-FINI = [/tmp/run_gate_freguesias_v2.sh] exit 6 | [population] 2521/2521 (lot 94) | [commit] 3c75004bcbce | [source] geoapi.pt CAOP 2021 + 20-BUSINESS-FACTS.json | [niveau] PASS_SOURCE + PASS_REGEN | [production] NON VÉRIFIÉE (PR draft) | [exceptions] 0
+## Résultat gate (2026-12-01 17:22 UTC)
+`done-gate` → **exit 6** : POPULATION 2490 ; SOURCE résiduel 0 ; LOT 268 fichiers (267 HTML + GATES, 0 exclu) ; motif `href="/canalizador-gradssimo"` 120 → 0 ; RÉGÉNÉRATION replay OK ; INVARIANTS 267 pages comparées, 211 changements `links` admis, non couverts : aucun.
+FINI = [commande] exit 6 | [population] 2490/2490 (lot 268) | [commit] b04bcef2a618 | [source] audit liens 2026-12-01 + /tmp/check_links_served.py | [niveau] PASS_SOURCE + PASS_REGEN | [production] NON VÉRIFIÉE | [exceptions] 0
