@@ -4280,6 +4280,156 @@
       "source": "/canalizador-ao-domingo-m%C3%AAda",
       "destination": "/canalizador-ao-domingo-mêda",
       "statusCode": 410
+    },
+    {
+      "source": "/canalizador-autoclismo-vern",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-autoclismo-vern.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-canalizacao-nova-vern",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-canalizacao-nova-vern.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-desentupimento-vern",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-desentupimento-vern.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-esquentador-vern",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-esquentador-vern.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-ferreruela-de-tabara",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-ferreruela-de-tabara.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-fuga-agua-vern",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-fuga-agua-vern.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-la-pena",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-la-pena.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-la-vidola",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-la-vidola.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-perena-de-la-ribera",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-perena-de-la-ribera.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-pressao-agua-vern",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-pressao-agua-vern.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-pruoba",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-pruoba.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-san-pedro-de-la-silba",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-san-pedro-de-la-silba.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-torneira-vern",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-torneira-vern.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-urgente-ferreruela-de-tabara",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-urgente-ferreruela-de-tabara.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-vilarino-de-conso",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/canalizador-vilarino-de-conso.html",
+      "statusCode": 410,
+      "destination": "/"
     }
   ],
   "ignoreCommand": "if bash ./vercel-ignore.sh; then exit 0; else exit 1; fi"
