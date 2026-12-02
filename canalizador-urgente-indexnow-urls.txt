@@ -152,7 +152,6 @@ https://canalizador-urgente.pt/canalizador-autoclismo-torre-de-moncorvo
 https://canalizador-urgente.pt/canalizador-autoclismo-trevoes
 https://canalizador-urgente.pt/canalizador-autoclismo-valdigem
 https://canalizador-urgente.pt/canalizador-autoclismo-valpacos
-https://canalizador-urgente.pt/canalizador-autoclismo-vern
 https://canalizador-urgente.pt/canalizador-autoclismo-vidago
 https://canalizador-urgente.pt/canalizador-autoclismo-vila-flor
 https://canalizador-urgente.pt/canalizador-autoclismo-vila-franca-das-naves
@@ -302,7 +301,6 @@ https://canalizador-urgente.pt/canalizador-canalizacao-nova-torre-de-moncorvo
 https://canalizador-urgente.pt/canalizador-canalizacao-nova-trevoes
 https://canalizador-urgente.pt/canalizador-canalizacao-nova-valdigem
 https://canalizador-urgente.pt/canalizador-canalizacao-nova-valpacos
-https://canalizador-urgente.pt/canalizador-canalizacao-nova-vern
 https://canalizador-urgente.pt/canalizador-canalizacao-nova-vidago
 https://canalizador-urgente.pt/canalizador-canalizacao-nova-vila-flor
 https://canalizador-urgente.pt/canalizador-canalizacao-nova-vila-franca-das-naves
@@ -485,7 +483,6 @@ https://canalizador-urgente.pt/canalizador-desentupimento-torre-de-moncorvo
 https://canalizador-urgente.pt/canalizador-desentupimento-trevoes
 https://canalizador-urgente.pt/canalizador-desentupimento-valdigem
 https://canalizador-urgente.pt/canalizador-desentupimento-valpacos
-https://canalizador-urgente.pt/canalizador-desentupimento-vern
 https://canalizador-urgente.pt/canalizador-desentupimento-vidago
 https://canalizador-urgente.pt/canalizador-desentupimento-vila-flor
 https://canalizador-urgente.pt/canalizador-desentupimento-vila-franca-das-naves
@@ -590,7 +587,6 @@ https://canalizador-urgente.pt/canalizador-esquentador-torre-de-moncorvo
 https://canalizador-urgente.pt/canalizador-esquentador-trevoes
 https://canalizador-urgente.pt/canalizador-esquentador-valdigem
 https://canalizador-urgente.pt/canalizador-esquentador-valpacos
-https://canalizador-urgente.pt/canalizador-esquentador-vern
 https://canalizador-urgente.pt/canalizador-esquentador-vidago
 https://canalizador-urgente.pt/canalizador-esquentador-vila-flor
 https://canalizador-urgente.pt/canalizador-esquentador-vila-franca-das-naves
@@ -615,7 +611,6 @@ https://canalizador-urgente.pt/canalizador-ferradosa
 https://canalizador-urgente.pt/canalizador-ferreira
 https://canalizador-urgente.pt/canalizador-ferreirim
 https://canalizador-urgente.pt/canalizador-ferreiros-de-avoes
-https://canalizador-urgente.pt/canalizador-ferreruela-de-tabara
 https://canalizador-urgente.pt/canalizador-fervidelas
 https://canalizador-urgente.pt/canalizador-fiaes-do-rio
 https://canalizador-urgente.pt/canalizador-fiaes-do-tamega
@@ -717,7 +712,6 @@ https://canalizador-urgente.pt/canalizador-fuga-agua-torre-de-moncorvo
 https://canalizador-urgente.pt/canalizador-fuga-agua-trevoes
 https://canalizador-urgente.pt/canalizador-fuga-agua-valdigem
 https://canalizador-urgente.pt/canalizador-fuga-agua-valpacos
-https://canalizador-urgente.pt/canalizador-fuga-agua-vern
 https://canalizador-urgente.pt/canalizador-fuga-agua-vidago
 https://canalizador-urgente.pt/canalizador-fuga-agua-vila-flor
 https://canalizador-urgente.pt/canalizador-fuga-agua-vila-franca-das-naves
@@ -768,8 +762,6 @@ https://canalizador-urgente.pt/canalizador-jou
 https://canalizador-urgente.pt/canalizador-junca
 https://canalizador-urgente.pt/canalizador-junqueira
 https://canalizador-urgente.pt/canalizador-justes
-https://canalizador-urgente.pt/canalizador-la-pena
-https://canalizador-urgente.pt/canalizador-la-vidola
 https://canalizador-urgente.pt/canalizador-lagoa
 https://canalizador-urgente.pt/canalizador-lagoaca
 https://canalizador-urgente.pt/canalizador-lajeosa-do-mondego
@@ -952,7 +944,6 @@ https://canalizador-urgente.pt/canalizador-peredo-dos-castelhanos
 https://canalizador-urgente.pt/canalizador-peredo
 https://canalizador-urgente.pt/canalizador-pereira
 https://canalizador-urgente.pt/canalizador-pereiros
-https://canalizador-urgente.pt/canalizador-perena-de-la-ribera
 https://canalizador-urgente.pt/canalizador-peso-da-regua
 https://canalizador-urgente.pt/canalizador-picote
 https://canalizador-urgente.pt/canalizador-pinela
@@ -1044,7 +1035,6 @@ https://canalizador-urgente.pt/canalizador-pressao-agua-torre-de-moncorvo
 https://canalizador-urgente.pt/canalizador-pressao-agua-trevoes
 https://canalizador-urgente.pt/canalizador-pressao-agua-valdigem
 https://canalizador-urgente.pt/canalizador-pressao-agua-valpacos
-https://canalizador-urgente.pt/canalizador-pressao-agua-vern
 https://canalizador-urgente.pt/canalizador-pressao-agua-vidago
 https://canalizador-urgente.pt/canalizador-pressao-agua-vila-flor
 https://canalizador-urgente.pt/canalizador-pressao-agua-vila-franca-das-naves
@@ -1058,7 +1048,6 @@ https://canalizador-urgente.pt/canalizador-pressao-agua-vinhais
 https://canalizador-urgente.pt/canalizador-pretarouca
 https://canalizador-urgente.pt/canalizador-prova
 https://canalizador-urgente.pt/canalizador-provesende
-https://canalizador-urgente.pt/canalizador-pruoba
 https://canalizador-urgente.pt/canalizador-queimadela
 https://canalizador-urgente.pt/canalizador-quinta-da-roca
 https://canalizador-urgente.pt/canalizador-quinta-de-montezinho
@@ -1121,7 +1110,6 @@ https://canalizador-urgente.pt/canalizador-samil
 https://canalizador-urgente.pt/canalizador-samodaes
 https://canalizador-urgente.pt/canalizador-samoes
 https://canalizador-urgente.pt/canalizador-sampaio
-https://canalizador-urgente.pt/canalizador-san-pedro-de-la-silba
 https://canalizador-urgente.pt/canalizador-sanceriz
 https://canalizador-urgente.pt/canalizador-sanche
 https://canalizador-urgente.pt/canalizador-sande
@@ -1306,7 +1294,6 @@ https://canalizador-urgente.pt/canalizador-torneira-torre-de-moncorvo
 https://canalizador-urgente.pt/canalizador-torneira-trevoes
 https://canalizador-urgente.pt/canalizador-torneira-valdigem
 https://canalizador-urgente.pt/canalizador-torneira-valpacos
-https://canalizador-urgente.pt/canalizador-torneira-vern
 https://canalizador-urgente.pt/canalizador-torneira-vidago
 https://canalizador-urgente.pt/canalizador-torneira-vila-flor
 https://canalizador-urgente.pt/canalizador-torneira-vila-franca-das-naves
@@ -1403,7 +1390,6 @@ https://canalizador-urgente.pt/canalizador-urgente-failde
 https://canalizador-urgente.pt/canalizador-urgente-faioes
 https://canalizador-urgente.pt/canalizador-urgente-favaios
 https://canalizador-urgente.pt/canalizador-urgente-fermentaos
-https://canalizador-urgente.pt/canalizador-urgente-ferreruela-de-tabara
 https://canalizador-urgente.pt/canalizador-urgente-fiaes-do-tamega
 https://canalizador-urgente.pt/canalizador-urgente-fiaes
 https://canalizador-urgente.pt/canalizador-urgente-figueira-de-castelo-rodrigo
@@ -1709,7 +1695,6 @@ https://canalizador-urgente.pt/canalizador-vilarinho-de-sao-romao
 https://canalizador-urgente.pt/canalizador-vilarinho-do-monte
 https://canalizador-urgente.pt/canalizador-vilarinho-dos-freires
 https://canalizador-urgente.pt/canalizador-vilarinho-dos-galegos
-https://canalizador-urgente.pt/canalizador-vilarino-de-conso
 https://canalizador-urgente.pt/canalizador-vilarouco
 https://canalizador-urgente.pt/canalizador-vilas-boas
 https://canalizador-urgente.pt/canalizador-vilela-do-tamega
