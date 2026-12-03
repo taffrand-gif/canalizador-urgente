@@ -47,7 +47,7 @@ a{color:var(--accent)}.wrap{max-width:980px;margin:0 auto;padding:0 18px}
 .site-header{background:var(--blue);color:#fff;padding:14px 0}.site-header .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:18px}.brand small{display:block;font-weight:500;font-size:12px;opacity:.9}
 .header-actions{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap}.btn{display:inline-block;padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:800}
-.btn-phone{background:#fff;color:var(--blue)}.btn-wa{background:#25d366;color:#fff}
+.btn-phone{background:#fff;color:var(--blue)}.btn-wa{background:#075e54;color:#fff}
 .hero{padding:38px 0 24px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#f7fbfd,#fff)}
 .kicker{margin:0 0 8px;color:var(--red);font-weight:800;text-transform:uppercase;letter-spacing:.04em;font-size:12px}
 h1{font-size:clamp(28px,4vw,44px);line-height:1.15;margin:0 0 14px;color:var(--blue)}h1 span{display:block;font-size:.55em;color:var(--muted);font-weight:600;margin-top:6px}
