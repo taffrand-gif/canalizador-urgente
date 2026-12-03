@@ -4,6 +4,8 @@
  * POST /api/r (beacon) : 204, ligne comptée.
  * Aucune donnée personnelle : date, site, type, chemin. Ni IP, ni user-agent, ni cookie.
  */
+const { waitUntil } = require('@vercel/functions');
+
 const SITE = 'cu';
 const TEL = '+351928484451';
 const WA = '351928484451';
@@ -17,7 +19,8 @@ async function record(row) {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
       body: JSON.stringify(row),
-      signal: AbortSignal.timeout(4000)
+      redirect: 'manual',
+      signal: AbortSignal.timeout(8000)
     });
   } catch (e) {
     console.error('counter_post_failed', e && e.message);
@@ -33,7 +36,7 @@ module.exports = async function handler(req, res) {
     const kind = body.kind === 'wa' ? 'wa' : 'tel';
     const path = String(body.path || '').slice(0, 300);
     res.status(204).end();
-    await record({ ts: new Date().toISOString(), site: SITE, kind, path, src: 'beacon' });
+    waitUntil(record({ ts: new Date().toISOString(), site: SITE, kind, path, src: 'beacon' }));
     return;
   }
   const kind = String((req.query && req.query.kind) || '') === 'wa' ? 'wa' : 'tel';
@@ -47,5 +50,5 @@ module.exports = async function handler(req, res) {
   res.status(302);
   res.setHeader('Location', target);
   res.end();
-  await record({ ts: new Date().toISOString(), site: SITE, kind, path, src: 'redirect' });
+  waitUntil(record({ ts: new Date().toISOString(), site: SITE, kind, path, src: 'redirect' }));
 }
