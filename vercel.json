@@ -3,6 +3,14 @@
   "trailingSlash": false,
   "rewrites": [
     {
+      "source": "/r/telefone",
+      "destination": "/api/r?kind=tel"
+    },
+    {
+      "source": "/r/whatsapp",
+      "destination": "/api/r?kind=wa"
+    },
+    {
       "source": "/contactos",
       "destination": "/contactos.html"
     },
