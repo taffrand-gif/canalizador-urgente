@@ -17,7 +17,7 @@ async function record(row) {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
       body: JSON.stringify(row),
-      signal: AbortSignal.timeout(1200)
+      signal: AbortSignal.timeout(4000)
     });
   } catch (e) {
     console.error('counter_post_failed', e && e.message);
@@ -32,8 +32,8 @@ module.exports = async function handler(req, res) {
     if (!body || typeof body !== 'object') body = {};
     const kind = body.kind === 'wa' ? 'wa' : 'tel';
     const path = String(body.path || '').slice(0, 300);
-    await record({ ts: new Date().toISOString(), site: SITE, kind, path, src: 'beacon' });
     res.status(204).end();
+    await record({ ts: new Date().toISOString(), site: SITE, kind, path, src: 'beacon' });
     return;
   }
   const kind = String((req.query && req.query.kind) || '') === 'wa' ? 'wa' : 'tel';
@@ -41,11 +41,11 @@ module.exports = async function handler(req, res) {
   const ref = String(req.headers.referer || '');
   try { path = new URL(ref).pathname; } catch (e) {}
   if (req.query && req.query.path) path = String(req.query.path).slice(0, 300);
-  await record({ ts: new Date().toISOString(), site: SITE, kind, path, src: 'redirect' });
   const target = kind === 'wa'
     ? 'https://wa.me/' + WA + '?text=' + encodeURIComponent('Olá, preciso de um orçamento.')
     : 'tel:' + TEL;
   res.status(302);
   res.setHeader('Location', target);
   res.end();
+  await record({ ts: new Date().toISOString(), site: SITE, kind, path, src: 'redirect' });
 }
