@@ -1,0 +1,6 @@
+/canalizador-esquentador-armamar	https://canalizador-norte-reparos.pt/canalizador-esquentador-armamar
+/canalizador-freixo-de-espada-a-cinta	https://canalizador-norte-reparos.pt/canalizador-freixo-espada-cinta
+/concelhos/braganca	https://canalizador-norte-reparos.pt/concelhos/braganca
+/concelhos/freixo-de-espada-a-cinta	https://canalizador-norte-reparos.pt/concelhos/freixo-de-espada-a-cinta
+/concelhos/miranda-do-douro	https://canalizador-norte-reparos.pt/concelhos/miranda-do-douro
+/concelhos/mirandela	https://canalizador-norte-reparos.pt/concelhos/mirandela
