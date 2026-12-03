@@ -450,7 +450,7 @@ def briques_geo(c: dict, neighbors: list[str]) -> str:
 <h2 role="heading" aria-level="2" style="color:#0a4d68;font-size:1.4rem;margin-bottom:.8rem">{h2q}</h2>
 <p itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer" style="margin-bottom:1rem;line-height:1.7"><span itemprop="text">{intro}</span></p>
 <div style="background:#fff;padding:1rem;border-radius:8px;margin-bottom:1rem">
-<p><strong>📍 Zona tarifária:</strong> Z{zone} · <strong>Deslocação:</strong> {desloc}€ · <strong>Distância desde Macedo de Cavaleiros:</strong> {km_str}</p>
+<p><strong>📍 Zona tarifária:</strong> Z{zone} · <strong>Deslocação:</strong> {desloc}€ · <strong>Distância em Trás-os-Montes:</strong> {km_str}</p>
 <p><strong>🏷️ Tarifa:</strong> {TARIF_HORA}€/h (mão de obra). Hora de trabalho e deslocação confirmadas por telefone antes da deslocação.</p>
 <p><strong>📞 Atendimento 24h/7d</strong> mediante confirmação por chamada.</p>
 </div>
