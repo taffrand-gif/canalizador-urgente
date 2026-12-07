@@ -71,6 +71,6 @@ Sim, com NIF, com a mão de obra e o material, IVA incluído.
 
 ## Concelhos vizinhos
 
-[Penedono](/concelhos/penedono) · [Mêda](/concelhos/meda) · [Pinhel](/concelhos/pinhel) · [Celorico da Beira](/concelhos/celorico-da-beira) · [Fornos de Algodres](/concelhos/fornos-de-algodres) · [Sernancelhe](/concelhos/sernancelhe)
+[Penedono](/concelhos/penedono) · [Mêda](/concelhos/meda) · [Pinhel](/concelhos/pinhel) · [Celorico da Beira](/concelhos/celorico-da-beira) · [Sernancelhe](/concelhos/sernancelhe)
 
 [Ligar 928 484 451](tel:+351928484451) · [WhatsApp](https://wa.me/351928484451)

@@ -71,6 +71,6 @@ Não prometemos minutos. Ao telefone dizemos-lhe com franqueza quando podemos es
 
 ## Concelhos vizinhos
 
-[Vila Nova de Foz Côa](/concelhos/vila-nova-de-foz-coa) · [Figueira de Castelo Rodrigo](/concelhos/figueira-de-castelo-rodrigo) · [Almeida](/concelhos/almeida) · [Guarda](/concelhos/guarda) · [Celorico da Beira](/concelhos/celorico-da-beira) · [Trancoso](/concelhos/trancoso) · [Mêda](/concelhos/meda)
+[Vila Nova de Foz Côa](/concelhos/vila-nova-de-foz-coa) · [Figueira de Castelo Rodrigo](/concelhos/figueira-de-castelo-rodrigo) · [Almeida](/concelhos/almeida) · [Celorico da Beira](/concelhos/celorico-da-beira) · [Trancoso](/concelhos/trancoso) · [Mêda](/concelhos/meda)
 
 [Ligar 928 484 451](tel:+351928484451) · [WhatsApp](https://wa.me/351928484451)
