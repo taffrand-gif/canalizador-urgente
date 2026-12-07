@@ -111,7 +111,7 @@ def build(slug):
     body = md_to_html(md)
     nav = (' <nav role="navigation" style="font-size:.85rem;color:#666;margin-bottom:1rem">'
            '<a href="/" style="color:#2193b0;text-decoration:none">Início</a> » Concelhos » '
-           + html.escape(re.search(r"^# .*? em (.+)$", md, re.M).group(1)) + "</nav>")
+           + html.escape(re.search(r"^# .*? (?:em|no|na|nos|nas) (.+)$", md, re.M).group(1)) + "</nav>")
     page = f"{head}</head>\n<body>\n{nav}\n<main>\n{body}\n</main>\n{tail}"
     open(os.path.join(OUT, slug + ".html"), "w", encoding="utf-8").write(page)
     return slug
