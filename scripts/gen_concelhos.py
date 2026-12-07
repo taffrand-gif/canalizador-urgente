@@ -57,8 +57,6 @@ def page(c, locs):
         "name": f"Norte Reparos — Canalizador Urgente {name}",
         "telephone": TEL,
         "priceRange": "sob orçamento",
-        "address": {"@type": "PostalAddress", "addressLocality": name,
-                    "addressRegion": district, "addressCountry": "PT"},
         "areaServed": {"@type": "AdministrativeArea", "name": f"Concelho de {name}"},
         "openingHoursSpecification": {"@type": "OpeningHoursSpecification",
             "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
