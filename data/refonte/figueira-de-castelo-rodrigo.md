@@ -24,7 +24,7 @@ Atendimento telefónico 24h/24, 7 dias por semana. A janela de chegada é confir
 
 ## Um concelho de fronteira
 
-Figueira de Castelo Rodrigo é uma vila raiana do distrito da Guarda. Os pontos mais altos do concelho são a aldeia histórica de Castelo Rodrigo e a Serra da Marofa. O território é banhado pelos rios Douro, Águeda e Côa e pelas albufeiras das barragens de Santa Maria de Aguiar e da Vermiosa.
+Figueira de Castelo Rodrigo é uma vila do distrito da Guarda. Os pontos mais altos do concelho são a aldeia histórica de Castelo Rodrigo e a Serra da Marofa. O território é banhado pelos rios Douro, Águeda e Côa e pelas albufeiras das barragens de Santa Maria de Aguiar e da Vermiosa.
 
 Numa aldeia histórica ou numa casa antiga, a canalização tem muitas vezes várias épocas. Antes de partir uma parede, procuramos a fuga com detetor de humidade e câmara endoscópica quando o diagnóstico o justifica. → [Detetar uma fuga escondida](/blog/fuga-agua-escondida-detetar)
 

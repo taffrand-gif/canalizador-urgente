@@ -19,9 +19,9 @@ Atendimento telefónico 24h/24, 7 dias por semana, nas 16 freguesias. A janela d
 
 Paga-se cada hora iniciada. O material é cobrado à parte, como indicado no orçamento escrito. A deslocação é igual nas duas margens do Côa.
 
-## Terra raiana de Riba-Côa
+## Terras de Riba-Côa
 
-Almeida é um município raiano do distrito da Guarda, nas Terras de Riba-Côa. A vila é conhecida pela fortaleza em estrela de doze pontas, do século XVII. Castelo Bom e Castelo Mendo são vilas medievais fortificadas. O rio Côa atravessa o município de sul para norte e divide-o em dois. Junto ao antigo castelo, a altitude ronda os 765 metros.
+Almeida é um município do distrito da Guarda, nas Terras de Riba-Côa. A vila é conhecida pela fortaleza em estrela de doze pontas, do século XVII. Castelo Bom e Castelo Mendo são vilas medievais fortificadas. O rio Côa atravessa o município de sul para norte e divide-o em dois. Junto ao antigo castelo, a altitude ronda os 765 metros.
 
 Dentro de muralhas e em casario antigo, não se parte uma parede às cegas. Primeiro localizamos a fuga, com detetor de humidade e câmara endoscópica quando o caso o pede. Depois explicamos o que vamos fazer. → [Detetar uma fuga escondida](/blog/fuga-agua-escondida-detetar)
 
