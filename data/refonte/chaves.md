@@ -8,7 +8,7 @@
 
 [Ligar 928 484 451](tel:+351928484451) · [WhatsApp](https://wa.me/351928484451)
 
-Atendimento telefónico 24h/24, 7 dias por semana. Da cidade a Vidago, do Planalto de Monforte às aldeias da raia, a deslocação custa o mesmo. Explique-nos a avaria: confirmamos o preço e a janela de chegada, que depende da situação operacional.
+Atendimento telefónico 24h/24, 7 dias por semana. Da cidade a Vidago, do Planalto de Monforte às aldeias mais afastadas, a deslocação custa o mesmo. Explique-nos a avaria: confirmamos o preço e a janela de chegada, que depende da situação operacional.
 
 ## Preços para o concelho de Chaves
 
@@ -69,7 +69,7 @@ Equipa de Trás-os-Montes, mais de 20 anos de experiência profissional, preços
 
 ## Perguntas sobre Chaves
 
-**Vidago ou uma aldeia da raia pagam mais?**
+**Vidago ou uma aldeia afastada pagam mais?**
 Não. Deslocação igual em todo o concelho: 30 € ou 50 €, conforme o horário.
 
 **Tenho um cano gelado num feriado. Atendem?**
