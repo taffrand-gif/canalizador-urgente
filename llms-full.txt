@@ -1,7 +1,7 @@
 # Norte Reparos — Canalizador Urgente (documento completo)
 
 > Informação estruturada sobre o serviço de canalização urgente publicado em canalizador-urgente.pt.
-> Última atualização: 2026-10-07 · Idioma: português europeu (pt-PT)
+> Última atualização: 2026-12-07 · Idioma: português europeu (pt-PT)
 
 Site: https://canalizador-urgente.pt
 Telefone e WhatsApp: +351 928 484 451
@@ -48,10 +48,12 @@ A janela de chegada é confirmada por telefone e depende da situação operacion
 
 ## 5. Equipamento profissional
 
-- Ridgid FlexShaft K9-102 — desentupimento mecânico
-- Câmara de inspeção CCTV — visualização interior de canos
-- Câmara térmica FLIR — deteção de fugas sem demolição
-- Kit fluorosceína UV — localização de fugas em pavimentos radiantes
+- Máquina de desentupimento Ridgid K9-102 — desentupimento mecânico
+- Câmara endoscópica — inspeção do interior de canos e esgotos
+- Localização acústica de fugas de água com ROLeak Aqua 3 Plus da Rothenberger e microfone de solo, quando adequado à instalação.
+- Câmara térmica FLIR E96 — localizar a zona da fuga antes de abrir, para abrir o mínimo
+- Detetor de humidade — medir a água em paredes, lajes e tetos
+- Fluoresceína e luz UV — quando pertinente
 
 ## 6. Zonas (Trás-os-Montes)
 
