@@ -16,6 +16,7 @@ SRC = os.path.join(REPO, "data", "refonte")
 OUT = os.path.join(REPO, "concelhos")
 BASE = "https://canalizador-urgente.pt"
 TAIL_MARK = '<script data-rgpd-marker="RGPD-t_'
+REF_TAIL = "macedo-de-cavaleiros"  # page conforme (bandeau RGPD + cta-stack)
 
 STYLE = """ <style>
  body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; line-height: 1.7; color: #333; }
@@ -99,6 +100,13 @@ def build(slug):
     head = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url}">', head)
     head = re.sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">', head)
     head = re.sub(r"\s*<style>.*?</style>", "", head, flags=re.S) + "\n" + STYLE + "\n"
+    # Pages sans bandeau RGPD (GA4 chargé sans consentement) : retirer le chargeur
+    # statique et reprendre le bandeau + cta-stack d'une page conforme.
+    head = re.sub(r'\n?<script async src="https://www\.googletagmanager\.com/gtag/js\?id=[^"]+"></script>',
+                  "\n<!-- GA4 gtag.js : chargé seulement après consentement explicite (bandeau RGPD, applyChoice) -->", head)
+    if TAIL_MARK not in old:
+        ref = open(os.path.join(OUT, REF_TAIL + ".html"), encoding="utf-8").read()
+        old = old.replace("</body>", ref[ref.index(TAIL_MARK):].split("</body>")[0] + "</body>", 1)
     tail = old[old.index(TAIL_MARK):]
     body = md_to_html(md)
     nav = (' <nav role="navigation" style="font-size:.85rem;color:#666;margin-bottom:1rem">'
