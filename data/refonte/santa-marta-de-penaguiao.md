@@ -66,8 +66,8 @@ Sim, por WhatsApp. Damos uma estimativa indicativa; o preço final sai do diagn�
 **Quanto tempo demoram?**
 Não prometemos minutos. Ao telefone dizemos-lhe com franqueza quando podemos estar aí.
 
-## Concelhos vizinhos
+## Concelhos vizinhos e próximos
 
-[Vila Real](/concelhos/vila-real) · [Peso da Régua](/concelhos/peso-da-regua) · [Amarante](/concelhos/amarante)
+[Vila Real](/concelhos/vila-real) · [Peso da Régua](/concelhos/peso-da-regua) · [Amarante](/concelhos/amarante) · [Sabrosa](/concelhos/sabrosa)
 
 [Ligar 928 484 451](tel:+351928484451) · [WhatsApp](https://wa.me/351928484451)

@@ -9,7 +9,7 @@ description, le canonical, le robots et le contenu visible sont remplacés.
 gen_concelhos.py saute les slugs présents dans data/refonte/.
 Idempotent.
 """
-import glob, html, os, re
+import glob, html, json, os, re
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(REPO, "data", "refonte")
@@ -88,6 +88,45 @@ def meta(md, key):
     if not m: raise SystemExit(f"meta {key} absente")
     return m.group(1).strip()
 
+LD_MARK = '<script type="application/ld+json" data-refonte="hub">'
+ORG = {"@type": "Organization", "name": "Norte Reparos", "url": BASE, "telephone": "+351928484451"}
+
+
+def ville_of(md):
+    return re.search(r"^# .*? (?:em|no|na|nos|nas) (.+)$", md, re.M).group(1).strip()
+
+
+def faq_pairs(md):
+    """Paires Q/R visibles : ligne « **…?** » suivie de la réponse (format des brouillons)."""
+    body = re.sub(r"<!--.*?-->", "", md, flags=re.S)
+    return [(q.strip(), a.strip()) for q, a in re.findall(r"^\*\*(.+?\?)\*\*\n(.+)$", body, re.M)]
+
+
+def plain(s):
+    s = re.sub(r"\*\*(.+?)\*\*", r"\1", s)
+    return re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", s)
+
+
+def hub_ld(md, slug):
+    """FAQPage (FAQ visible) + Service + BreadcrumbList. Pas d'adresse postale, pas de prix en Offer."""
+    ville, url = ville_of(md), f"{BASE}/concelhos/{slug}"
+    graph = [
+        {"@type": "Service", "@id": url + "#service", "name": f"Canalizador urgente em {ville}",
+         "serviceType": "Canalizador urgente", "provider": ORG,
+         "areaServed": {"@type": "AdministrativeArea", "name": f"Concelho de {ville}"},
+         "availableChannel": {"@type": "ServiceChannel", "servicePhone": {"@type": "ContactPoint", "telephone": "+351928484451", "contactType": "customer service", "availableLanguage": "pt-PT"}}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Início", "item": BASE + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Concelhos", "item": BASE + "/concelhos"},
+            {"@type": "ListItem", "position": 3, "name": ville, "item": url}]},
+    ]
+    faqs = faq_pairs(md)
+    if faqs:
+        graph.append({"@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": plain(q), "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in faqs]})
+    return LD_MARK + json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False) + "</script>"
+
+
 def build(slug):
     md = open(os.path.join(SRC, slug + ".md"), encoding="utf-8").read()
     old = open(os.path.join(OUT, slug + ".html"), encoding="utf-8").read()
@@ -99,7 +138,9 @@ def build(slug):
     head = re.sub(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{html.escape(title)}">', head)
     head = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url}">', head)
     head = re.sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">', head)
-    head = re.sub(r"\s*<style>.*?</style>", "", head, flags=re.S) + "\n" + STYLE + "\n"
+    head = re.sub(r"\s*<style>.*?</style>", "", head, flags=re.S)
+    head = re.sub(r"\s*" + re.escape(LD_MARK) + r".*?</script>", "", head, flags=re.S)
+    head = head.rstrip() + "\n" + STYLE + "\n" + hub_ld(md, slug) + "\n"
     # Pages sans bandeau RGPD (GA4 chargé sans consentement) : retirer le chargeur
     # statique et reprendre le bandeau + cta-stack d'une page conforme.
     head = re.sub(r'\n?<script async src="https://www\.googletagmanager\.com/gtag/js\?id=[^"]+"></script>',
@@ -110,12 +151,97 @@ def build(slug):
     tail = old[old.index(TAIL_MARK):]
     body = md_to_html(md)
     nav = (' <nav role="navigation" style="font-size:.85rem;color:#666;margin-bottom:1rem">'
-           '<a href="/" style="color:#2193b0;text-decoration:none">Início</a> » Concelhos » '
-           + html.escape(re.search(r"^# .*? (?:em|no|na|nos|nas) (.+)$", md, re.M).group(1)) + "</nav>")
+           '<a href="/" style="color:#2193b0;text-decoration:none">Início</a> » '
+           '<a href="/concelhos" style="color:#2193b0;text-decoration:none">Concelhos</a> » '
+           + html.escape(ville_of(md)) + "</nav>")
     page = f"{head}</head>\n<body>\n{nav}\n<main>\n{body}\n</main>\n{tail}"
     open(os.path.join(OUT, slug + ".html"), "w", encoding="utf-8").write(page)
     return slug
 
+def facts():
+    """Prix lus dans _governance/20-BUSINESS-FACTS.json (jamais écrits à la main)."""
+    d = REPO
+    while d != os.path.dirname(d):
+        f = os.path.join(d, "_governance", "20-BUSINESS-FACTS.json")
+        if os.path.exists(f):
+            return json.load(open(f, encoding="utf-8"))["pricing"]
+        d = os.path.dirname(d)
+    raise SystemExit("20-BUSINESS-FACTS.json introuvable")
+
+
+MONEY = [("braganca", "Bragança"), ("macedo-de-cavaleiros", "Macedo de Cavaleiros"), ("mirandela", "Mirandela"),
+         ("chaves", "Chaves"), ("vila-real", "Vila Real")]
+
+
+def build_index(slugs):
+    """Hub /concelhos : les concelhos indexables (un brouillon data/refonte/ chacun), triés par nom."""
+    pr = facts(); d, n = pr["weekday_day"], pr["night_weekend_holiday"]
+    villes = sorted(((ville_of(open(os.path.join(SRC, s + ".md"), encoding="utf-8").read()), s) for s in slugs),
+                    key=lambda v: v[0].replace("Á", "A").replace("É", "E"))
+    ref = open(os.path.join(OUT, REF_TAIL + ".html"), encoding="utf-8").read()
+    url, title = f"{BASE}/concelhos", f"Canalizador urgente: {len(villes)} concelhos servidos | Norte Reparos"
+    desc = (f"Canalizador urgente em {len(villes)} concelhos. Deslocação {d['travel_eur']} € "
+            f"ou {n['travel_eur']} €, igual em todos. Orçamento por escrito antes de intervir.")
+    head = ref.split("</head>")[0]
+    head = re.sub(r"<title>.*?</title>", f"<title>{html.escape(title, quote=False)}</title>", head, flags=re.S)
+    for attr in ('name="description"', 'property="og:description"'):
+        head = re.sub(rf'<meta {attr} content="[^"]*">', f'<meta {attr} content="{html.escape(desc)}">', head)
+    head = re.sub(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{html.escape(title)}">', head)
+    head = re.sub(r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url}">', head)
+    head = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url}">', head)
+    head = re.sub(r'\s*<script type="application/ld\+json"[^>]*>.*?</script>', "", head, flags=re.S)
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "CollectionPage", "@id": url, "name": title, "url": url, "inLanguage": "pt-PT",
+         "mainEntity": {"@type": "ItemList", "numberOfItems": len(villes), "itemListElement": [
+             {"@type": "ListItem", "position": i + 1, "name": v, "url": f"{BASE}/concelhos/{s}"} for i, (v, s) in enumerate(villes)]}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Início", "item": BASE + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Concelhos", "item": url}]}]}
+    head = head.rstrip() + "\n" + LD_MARK + json.dumps(ld, ensure_ascii=False) + "</script>\n"
+    lista = " · ".join(f"[{v}](/concelhos/{s})" for v, s in villes)
+    money = "\n".join(f"- **{v}**: [desentupimentos](/canalizador-desentupimento-{s}) · [deteção de fugas de água](/canalizador-fuga-agua-{s}) · [página do concelho](/concelhos/{s})" for s, v in MONEY)
+    md = f"""# Canalizador urgente: os concelhos onde intervimos
+
+**Fuga de água, cano rebentado, sanita ou esgoto entupido: atendemos em {len(villes)} concelhos. A deslocação custa {d['travel_eur']} € em dias úteis, das 9h às 18h, e {n['travel_eur']} € à noite, ao fim de semana e nos feriados. É igual em todos os concelhos desta lista. A hora de trabalho custa {d['labor_eur_per_hour']} € ou {n['labor_eur_per_hour']} €, conforme o horário. Valores TTC, IVA incluído. Orçamento por escrito antes de qualquer intervenção, sem surpresas na fatura.**
+
+[Ligar 928 484 451](tel:+351928484451) · [WhatsApp](https://wa.me/351928484451)
+
+Atendimento telefónico 24h/24, 7 dias por semana. A janela de chegada é confirmada por telefone e depende da situação operacional.
+
+## Os {len(villes)} concelhos servidos
+
+{lista}
+
+Cada página de concelho indica as freguesias, as situações mais comuns no local e as respostas às perguntas que mais ouvimos ao telefone.
+
+## Desentupimentos e fugas de água nas cidades principais
+
+{money}
+
+## Valores
+
+| | Dias úteis, 9h–18h | Noite, fim de semana, feriado |
+|---|---|---|
+| Deslocação | {d['travel_eur']} € | {n['travel_eur']} € |
+| Mão de obra, por hora | {d['labor_eur_per_hour']} € | {n['labor_eur_per_hour']} € |
+
+Paga-se cada hora iniciada. O material é faturado à parte, como indicado no orçamento escrito. Fatura com NIF.
+
+## O seu concelho não está na lista?
+
+Ligue na mesma e diga-nos a localidade. Confirmamos por telefone se conseguimos lá ir e em que condições.
+
+[Ligar 928 484 451](tel:+351928484451) · [WhatsApp](https://wa.me/351928484451)
+"""
+    tail = ref[ref.index(TAIL_MARK):]
+    nav = (' <nav role="navigation" style="font-size:.85rem;color:#666;margin-bottom:1rem">'
+           '<a href="/" style="color:#2193b0;text-decoration:none">Início</a> » Concelhos</nav>')
+    head = re.sub(r"\s*<style>.*?</style>", "", head, flags=re.S).rstrip() + "\n" + STYLE + "\n"
+    page = f"{head}</head>\n<body>\n{nav}\n<main>\n{md_to_html(md)}\n</main>\n{tail}"
+    open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(page)
+
+
 if __name__ == "__main__":
     done = [build(os.path.basename(p)[:-3]) for p in sorted(glob.glob(os.path.join(SRC, "*.md")))]
-    print("refonte écrites:", len(done), done)
+    build_index(done)
+    print("refonte écrites:", len(done), done, "+ concelhos/index.html")

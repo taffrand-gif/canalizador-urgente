@@ -58,8 +58,8 @@ Sempre, por escrito. Só avançamos com o seu acordo.
 **Quanto tempo até chegarem?**
 Não prometemos minutos. Ao telefone dizemos-lhe com franqueza quando conseguimos estar aí.
 
-## Concelhos vizinhos
+## Concelhos vizinhos e próximos
 
-[Lamego](/concelhos/lamego) · [Armamar](/concelhos/armamar)
+[Lamego](/concelhos/lamego) · [Armamar](/concelhos/armamar) · [Peso da Régua](/concelhos/peso-da-regua) · [Mesão Frio](/concelhos/mesao-frio)
 
 [Ligar 928 484 451](tel:+351928484451) · [WhatsApp](https://wa.me/351928484451)
