@@ -236,7 +236,6 @@ Em Trás-os-Montes, onde muitas casas têm canalizações antigas (30-40 anos), 
 - Geofone (ouve fugas enterradas)
 - Câmara termográfica (vê água quente)
 - Correlacionador acústico (localiza exata)
-- Gás traçador (fugas difíceis)
 
 **Custo:** €100-300 (deteção) + arranjo
 
