@@ -394,7 +394,7 @@ Use a tabela acima para identificar o tipo de ruído.
 ### Diagnóstico Profissional
 - Equipamento deteção acústica
 - Manómetro digital
-- Câmara térmica FLIR
+- Câmara térmica
 - Identificação causa exata
 
 ### Soluções Definitivas

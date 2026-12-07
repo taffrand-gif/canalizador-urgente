@@ -97,7 +97,7 @@ keywords: ["infiltrações parede", "humidade parede", "bolor parede", "pichelei
 - Conta água alta
 
 **Solução**:
-- [Deteção câmara térmica FLIR](/blog/fuga-agua-escondida-detetar): €80-120
+- [Deteção com câmara térmica](/blog/fuga-agua-escondida-detetar): €80-120
 - Arranjar fuga: €150-400
 - Substituir troço: €200-600
 
@@ -389,7 +389,7 @@ keywords: ["infiltrações parede", "humidade parede", "bolor parede", "pichelei
 
 ### Deteção Profissional
 
-- **Câmara térmica FLIR** (única região)
+- **Câmara térmica**
 - Identifica causa exata
 - Sem partir paredes
 - Relatório detalhado

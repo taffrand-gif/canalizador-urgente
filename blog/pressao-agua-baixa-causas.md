@@ -111,7 +111,7 @@ Canalizador usa **manómetro digital** que mede:
 - Chão quente/frio
 - Som de água a correr
 
-**Solução**: [Deteção com câmara térmica FLIR](/blog/fuga-agua-escondida-detetar) + arranjo (€150-800).
+**Solução**: [Deteção com câmara térmica](/blog/fuga-agua-escondida-detetar) + arranjo (€150-800).
 
 ### 5. Pressão Baixa da Rede Pública
 

@@ -10,7 +10,7 @@ keywords: ["contador água disparado", "conta água alta", "fuga água escondida
 
 # Contador de Água Disparado: Fuga Escondida ou Erro Leitura?
 
-**Conta água €200-500 vs €30-50 normal? Contador rodou 100m³ num mês?** Contador disparado indica **fuga escondida (80% casos)**, erro contador (15%) ou fraude (5%). Uma fuga pequena (1L/min) desperdiça 43m³/mês = €150-200 extra. Neste guia completo, explicamos como verificar contador, detetar fugas escondidas com câmara térmica FLIR, reclamar erro e custos arranjo €80-600.
+**Conta água €200-500 vs €30-50 normal? Contador rodou 100m³ num mês?** Contador disparado indica **fuga escondida (80% casos)**, erro contador (15%) ou fraude (5%). Uma fuga pequena (1L/min) desperdiça 43m³/mês = €150-200 extra. Neste guia completo, explicamos como verificar contador, detetar fugas escondidas com câmara térmica, reclamar erro e custos arranjo €80-600.
 
 ## 🚨 Sinais Contador Disparado
 
@@ -195,7 +195,7 @@ keywords: ["contador água disparado", "conta água alta", "fuga água escondida
 
 ### Deteção Fuga
 
-**Câmara térmica FLIR**: €80-120
+**Câmara térmica**: €80-120
 - Localiza fuga exata
 - Sem partir paredes
 - Relatório detalhado
@@ -381,7 +381,7 @@ keywords: ["contador água disparado", "conta água alta", "fuga água escondida
 
 ### Deteção Profissional
 
-- **Câmara térmica FLIR** (única região)
+- **Câmara térmica** (única região)
 - Localiza fuga exata
 - Sem partir paredes
 - Relatório detalhado

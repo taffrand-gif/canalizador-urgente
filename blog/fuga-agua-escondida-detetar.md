@@ -4,7 +4,7 @@ slug: "fuga-agua-escondida-detetar"
 category: "problemas-comuns"
 date: "2026-03-03"
 author: "Norte Reparos"
-excerpt: "Aprenda a detetar fugas de água escondidas sem partir paredes. Sinais, métodos profissionais (câmara térmica FLIR) e quando chamar canalizador urgente."
+excerpt: "Aprenda a detetar fugas de água escondidas sem partir paredes. Sinais, métodos profissionais (câmara térmica) e quando chamar canalizador urgente."
 keywords: ["fuga água escondida", "detetar fuga", "câmara térmica", "canalizador", "Trás-os-Montes"]
 ---
 
@@ -40,8 +40,8 @@ Se o contador continua a rodar, **há fuga garantida**.
 
 ## 🔍 Métodos Profissionais de Deteção
 
-### Câmara Térmica FLIR (Melhor Método)
-A **Norte Reparos** usa câmara térmica FLIR de €5000+ que:
+### Câmara Térmica (Melhor Método)
+A **Norte Reparos** usa câmara térmica de alta resolução que:
 - Vê diferenças de temperatura através das paredes
 - Identifica localização exata da fuga em conforme zona
 - **Não precisa partir paredes, chão ou azulejos**
@@ -100,7 +100,7 @@ Para fugas em canalização enterrada:
 ## ✅ Por Que Escolher Norte Reparos
 
 ### Equipamento Profissional
-- **Câmara térmica FLIR** (única em Trás-os-Montes)
+- **Câmara térmica**
 - Equipamento Ridgid profissional
 - Teste de pressão digital
 - Fluorosceína UV
@@ -143,13 +143,13 @@ Atendemos 24h/7 dias garantida. Sem compromisso.
 ## ❓ Perguntas Frequentes
 
 ### Quanto custa detetar uma fuga escondida?
-**€80-120** com câmara térmica FLIR. Muito mais barato que partir paredes (€500-2000).
+**€80-120** com câmara térmica. Muito mais barato que partir paredes (€500-2000).
 
 ### Quanto tempo demora?
 **conforme zona** para detetar com câmara térmica. Arranjo depende da gravidade (conforme zona).
 
 ### Precisa partir paredes?
-**Não** com câmara térmica FLIR. Identificamos localização exata sem obras.
+**Não** com câmara térmica. Identificamos localização exata sem obras.
 
 ### Funciona em casas antigas?
 **Sim**. Funciona em qualquer tipo de construção: pedra, tijolo, betão.
@@ -159,6 +159,6 @@ Cobrimos **86 cidades** em Trás-os-Montes. Ligue para confirmar.
 
 ---
 
-**Não deixe uma fuga escondida destruir a sua casa. Contacte-nos hoje para deteção profissional com câmara térmica FLIR.**
+**Não deixe uma fuga escondida destruir a sua casa. Contacte-nos hoje para deteção profissional com câmara térmica.**
 
 📞 +351 928 484 451 | 💬 WhatsApp | 🌐 canalizador-norte-reparos.pt

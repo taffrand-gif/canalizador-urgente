@@ -289,7 +289,7 @@ Precisa de um canalizador urgente a qualquer hora? Este guia completo explica co
 - MB Way
 - Multibanco próximo
 
-### PASSO 3: Chegada Técnico (15-90 min)
+### PASSO 3: Chegada do técnico (janela confirmada por telefone)
 
 **Técnico chega com:**
 - Viatura equipada completa
@@ -393,16 +393,13 @@ Precisa de um canalizador urgente a qualquer hora? Este guia completo explica co
 - Apenas paga deslocação + material
 - Sem letra pequena
 
-### Garantia Resposta: 15-90 Minutos
-- Bragança: máx 25 min
-- Zona intermédia: máx 50 min
-- Zona afastada: máx 90 min
-- Se atrasar: desconto 10€
+### Resposta: mediante contacto
+- A janela de chegada é confirmada por telefone e depende da situação operacional.
 
 ## Perguntas Frequentes Atendemos 24h/7d
 
 ### 1. Quanto tempo demoram a chegar?
-**conforme zona** conforme localização. Bragança e arredores: 15-40 min. Zonas afastadas: até 90 min. Tempo exato informado na chamada.
+**conforme zona** conforme localização. A janela de chegada é confirmada por telefone e depende da situação operacional.
 
 ### 2. Trabalham mesmo Atendemos 24h/7d todos os dias?
 **Sim, 365 dias/ano.** Incluindo Natal, Ano Novo, feriados. Sempre alguém disponível.
