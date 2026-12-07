@@ -190,14 +190,14 @@ def build_index(slugs):
     head = re.sub(r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url}">', head)
     head = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url}">', head)
     head = re.sub(r'\s*<script type="application/ld\+json"[^>]*>.*?</script>', "", head, flags=re.S)
-    ld = {"@context": "https://schema.org", "@graph": [
-        {"@type": "CollectionPage", "@id": url, "name": title, "url": url, "inLanguage": "pt-PT",
-         "mainEntity": {"@type": "ItemList", "numberOfItems": len(villes), "itemListElement": [
-             {"@type": "ListItem", "position": i + 1, "name": v, "url": f"{BASE}/concelhos/{s}"} for i, (v, s) in enumerate(villes)]}},
-        {"@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Início", "item": BASE + "/"},
-            {"@type": "ListItem", "position": 2, "name": "Concelhos", "item": url}]}]}
-    head = head.rstrip() + "\n" + LD_MARK + json.dumps(ld, ensure_ascii=False) + "</script>\n"
+    head = re.sub(r'<meta name="geo.placename" content="[^"]*">', '<meta name="geo.placename" content="Trás-os-Montes, Portugal">', head)
+    distr = {}
+    for v, s in villes:
+        g = re.search(r'geo.placename" content="[^"]*, ([^"]+)"', open(os.path.join(OUT, s + ".html"), encoding="utf-8").read())
+        distr[g.group(1)] = distr.get(g.group(1), 0) + 1
+    prep = {"Guarda": "da Guarda", "Porto": "do Porto"}
+    dl = [f"{c} do distrito {prep.get(k, 'de ' + k)}" for k, c in sorted(distr.items(), key=lambda x: (-x[1], x[0]))]
+    dtxt = ", ".join(dl[:-1]) + " e " + dl[-1]
     lista = " · ".join(f"[{v}](/concelhos/{s})" for v, s in villes)
     money = "\n".join(f"- **{v}**: [desentupimentos](/canalizador-desentupimento-{s}) · [deteção de fugas de água](/canalizador-fuga-agua-{s}) · [página do concelho](/concelhos/{s})" for s, v in MONEY)
     md = f"""# Canalizador urgente: os concelhos onde intervimos
@@ -208,15 +208,31 @@ def build_index(slugs):
 
 Atendimento telefónico 24h/24, 7 dias por semana. A janela de chegada é confirmada por telefone e depende da situação operacional.
 
+## Um só preço em {len(villes)} concelhos
+
+Intervimos em {len(villes)} concelhos do interior norte: {dtxt}. A lista abaixo é a lista completa. Se o seu concelho está nela, a deslocação custa o mesmo na sede do concelho e em qualquer freguesia: {d['travel_eur']} € ou {n['travel_eur']} €, conforme o horário. Não há zonas, não há suplemento por distância e não há um preço diferente para as aldeias.
+
+Cada página de concelho foi escrita para esse concelho: as freguesias, o clima, o tipo de casas e os problemas de canalização que aparecem com mais frequência nesse território, com as perguntas que nos fazem ao telefone.
+
 ## Os {len(villes)} concelhos servidos
 
 {lista}
 
 Cada página de concelho indica as freguesias, as situações mais comuns no local e as respostas às perguntas que mais ouvimos ao telefone.
 
-## Desentupimentos e fugas de água nas cidades principais
+## Cinco cidades com páginas por serviço
+
+Em Bragança, Macedo de Cavaleiros, Mirandela, Chaves e Vila Real temos, além da página do concelho, uma página para cada um dos dois serviços que mais exigem equipamento: o desentupimento e a deteção de fugas de água. Explicam o método, os sinais a que deve estar atento e os primeiros gestos enquanto espera.
 
 {money}
+
+Para desentupir usamos a máquina Ridgid K9-102 e, quando é preciso ver dentro do tubo, a câmara endoscópica. Para procurar fugas de água escondidas usamos a localização acústica de fugas de água com ROLeak Aqua 3 Plus da Rothenberger e microfone de solo, quando adequado à instalação, a câmara térmica FLIR E96 e o detetor de humidade. O objetivo é localizar antes de abrir, para abrir o mínimo.
+
+## Prazos: o que dizemos ao telefone
+
+Atendemos 24h/24, 7 dias por semana, e uma pessoa da equipa ouve o que se passa antes de marcar a visita. A janela de chegada depende da situação operacional: a hora do pedido, os trabalhos já em curso e a localidade. Não prometemos minutos. Ao telefone dizemos-lhe com franqueza quando conseguimos estar aí, e se não conseguirmos a tempo também lho dizemos.
+
+Enquanto espera, cada página de concelho e de serviço tem os primeiros gestos para limitar os estragos: fechar a água no corte geral, parar de usar o ponto entupido, fotografar a fuga ou o ralo.
 
 ## Valores
 
@@ -227,12 +243,52 @@ Cada página de concelho indica as freguesias, as situações mais comuns no loc
 
 Paga-se cada hora iniciada. O material é faturado à parte, como indicado no orçamento escrito. Fatura com NIF.
 
+## Como escolher um canalizador urgente
+
+Numa urgência, a tentação é ligar ao primeiro número que aparece. Antes de aceitar uma visita, faça estas perguntas, a nós ou a quem for:
+
+- **Quanto custa a deslocação e a hora?** O preço deve ser dito antes de alguém sair, e não depender da sua aflição.
+- **Há orçamento por escrito antes de começar?** Um orçamento escrito evita surpresas e permite-lhe recusar.
+- **Passam fatura com NIF?** Sem fatura não há prova do trabalho feito, nem para si nem para o seguro.
+- **Com que equipamento localizam a fuga ou o entupimento?** Localizar antes de abrir poupa paredes e chão.
+- **Têm seguro de responsabilidade civil?** O nosso cobre até 50.000 €.
+- **Prometem chegar em poucos minutos?** Desconfie: ninguém sabe ao certo o trânsito, a estrada e o trabalho em curso.
+
+## Perguntas frequentes
+
+**A deslocação é mais cara numa aldeia?**
+Não. Nos {len(villes)} concelhos desta lista e nas respetivas freguesias, a deslocação custa {d['travel_eur']} € em dias úteis, das 9h às 18h, e {n['travel_eur']} € à noite, ao fim de semana e nos feriados.
+
+**Quanto tempo demoram a chegar?**
+A janela de chegada é confirmada por telefone e depende da situação operacional. Não prometemos minutos.
+
+**Fazem orçamento grátis?**
+Não quando é preciso deslocação: a deslocação e a mão de obra são devidas. Uma estimativa à distância, com fotografias, é indicativa. No local, o orçamento é escrito antes de qualquer intervenção.
+
+**Que trabalhos fazem?**
+Fugas de água, canos rebentados, desentupimentos de sanitas, canos e esgotos, e avarias de esquentador. A nossa equipa realiza intervenções em esquentadores elétricos e a gás, com a habilitação necessária. Não fazemos trabalhos de eletricidade nem fossas sépticas.
+
+**O meu concelho não está na lista. Podem vir?**
+Ligue na mesma e diga-nos a localidade. Confirmamos por telefone se conseguimos lá ir e em que condições.
+
+**Passam fatura com NIF?**
+Sim, com a mão de obra e o material, IVA incluído.
+
 ## O seu concelho não está na lista?
 
 Ligue na mesma e diga-nos a localidade. Confirmamos por telefone se conseguimos lá ir e em que condições.
 
 [Ligar 928 484 451](tel:+351928484451) · [WhatsApp](https://wa.me/351928484451)
 """
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "CollectionPage", "@id": url, "name": title, "url": url, "inLanguage": "pt-PT",
+         "mainEntity": {"@type": "ItemList", "numberOfItems": len(villes), "itemListElement": [
+             {"@type": "ListItem", "position": i + 1, "name": v, "url": f"{BASE}/concelhos/{s}"} for i, (v, s) in enumerate(villes)]}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Início", "item": BASE + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Concelhos", "item": url}]},
+        {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": plain(r)}} for q, r in faq_pairs(md)]}]}
+    head = head.rstrip() + "\n" + LD_MARK + json.dumps(ld, ensure_ascii=False) + "</script>\n"
     tail = ref[ref.index(TAIL_MARK):]
     nav = (' <nav role="navigation" style="font-size:.85rem;color:#666;margin-bottom:1rem">'
            '<a href="/" style="color:#2193b0;text-decoration:none">Início</a> » Concelhos</nav>')
