@@ -207,6 +207,8 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     written = []; skipped = []
     for c in concelhos:
+        if os.path.exists(os.path.join(DATA, "refonte", c["slug"] + ".md")):
+            skipped.append((c["name"], "refonte")); continue  # page produite par gen_concelhos_refonte.py
         if not c.get("indexable") or c.get("drive_time_status") != "real_tomtom":
             skipped.append((c["name"], c.get("drive_time_status"))); continue
         html = page(c, localidades.get(c["slug"], []))
