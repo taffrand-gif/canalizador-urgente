@@ -1,6 +1,7 @@
 <!-- BROUILLON — pilote CU services lot 2. Réécrit /canalizador-fuga-agua-vila-real (même URL). Sources : prix = 20-BUSINESS-FACTS.json pricing ; ROLeak = wording_pt_pt_after_activation ; FLIR E96, endoscópica, fluoresceína+UV, detetor de humidade = equipment ; relatório seguro = insurance_technical_reports ; faits = ../data/vila-real.json (planalto ~450 m ; Alvão e Marão ; neve acima de 600 m) ; freguesias = idem (20). -->
 <!-- title : Deteção de Fugas de Água em Vila Real | ROLeak e FLIR | Norte Reparos -->
 <!-- meta description : Deteção de fugas de água em Vila Real: apartamentos e moradias, ROLeak com microfone de solo, câmara térmica FLIR, detetor de humidade. Deslocação 30 € ou 50 €. -->
+<!-- Sources enrichissement 2026-12-07 : Vila_Real, pt.wikipedia (wikitext lu le 2026-12-07) : précipitation annuelle cumulée supérieure à 1000 mm ; partie ancienne (Vila Velha) sur le promontoire Corgo/Cabril. -->
 
 # Deteção de fugas de água em Vila Real
 
@@ -95,6 +96,18 @@ Saber qual é evita obras inúteis. Ao telefone fazemos as perguntas certas; no 
 3. Avise o vizinho de baixo, se a água pode passar.
 4. Fotografe tudo, com data, para o relatório e o seguro.
 
+## Prédios antigos, canos antigos
+
+A parte mais antiga de Vila Real, a Vila Velha, fica no promontório onde o rio Cabril se junta ao Corgo. Em prédios e moradias com várias décadas, a canalização original ainda está muitas vezes dentro das paredes, e envelhece por dentro:
+
+- **tubos de ferro galvanizado** que ganham ferrugem por dentro e acabam por furar numa rosca ou numa curva;
+- **uniões refeitas aos bocados**, com materiais diferentes ligados entre si;
+- **tubos embutidos sem plantas**, que ninguém sabe ao certo por onde passam.
+
+Numa cidade com mais de 1000 mm de chuva por ano, a primeira dúvida perante uma mancha é sempre a mesma: é chuva ou é o cano? O contador responde a parte da pergunta. Se continua a andar com tudo fechado, a água vem da canalização. Se está parado e a mancha cresce quando chove, é mais provável uma infiltração.
+
+Quando a fuga é na canalização, seguimos o tubo de água quente com a câmara térmica FLIR E96 e medimos a humidade na parede, para abrir o mínimo num tubo antigo. Quando o diagnóstico mostra que a rede está no fim de vida, dizemo-lo com franqueza; substituir um troço ou a rede fica sempre sob orçamento.
+
 ## Freguesias de Vila Real
 
 Abaças · Adoufe e Vilarinho de Samardã · Andrães · Arroios · Borbela e Lamas de Olo · Campeã · Constantim e Vale de Nogueiras · Folhadela · Guiães · Lordelo · Mateus · Mondrões · Mouçós e Lamares · Nogueira e Ermida · Parada de Cunhos · Pena, Quintã e Vila Cova · São Tomé do Castelo e Justes · Torgueda · Vila Marim · Vila Real
@@ -141,6 +154,6 @@ Não prometemos minutos. Ao telefone dizemos-lhe com franqueza quando conseguimo
 
 ## Deteção de fugas perto de Vila Real
 
-[Sabrosa](/canalizador-fuga-agua-sabrosa) · [Peso da Régua](/canalizador-fuga-agua-peso-da-regua) · [Santa Marta de Penaguião](/canalizador-fuga-agua-santa-marta-de-penaguiao) · [Vila Pouca de Aguiar](/canalizador-fuga-agua-vila-pouca-de-aguiar)
+[Sabrosa](/concelhos/sabrosa) · [Peso da Régua](/canalizador-fuga-agua-peso-da-regua) · [Santa Marta de Penaguião](/concelhos/santa-marta-de-penaguiao) · [Vila Pouca de Aguiar](/concelhos/vila-pouca-de-aguiar)
 
 [Ligar 928 484 451](tel:+351928484451) · [WhatsApp](https://wa.me/351928484451)

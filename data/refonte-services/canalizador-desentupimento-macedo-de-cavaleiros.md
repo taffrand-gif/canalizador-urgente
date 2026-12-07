@@ -1,6 +1,7 @@
 <!-- BROUILLON — pilote CU services lot 2. Réécrit /canalizador-desentupimento-macedo-de-cavaleiros (même URL). Sources : prix = 20-BUSINESS-FACTS.json pricing ; équipement = equipment.plumbing_only + high_pressure_scope_2026_11_02 ; faits = ../data/macedo-de-cavaleiros.json (Município gère l'eau : DR 2026 ; ETA Azibo e Camba : CM ; Terra Quente / Serra de Bornes e Nogueira : wikipedia) ; freguesias = idem (30). Base jamais mentionnée. -->
 <!-- title : Desentupimentos em Macedo de Cavaleiros 24h | Preços à vista | Norte Reparos -->
 <!-- meta description : Desentupimentos em Macedo de Cavaleiros e nas 30 freguesias: sanita, esgoto, cozinha, duche. Máquina Ridgid K9-102 e câmara de inspeção. Deslocação 30 € ou 50 €. -->
+<!-- Sources enrichissement 2026-12-07 : Macedo_de_Cavaleiros, pt.wikipedia (wikitext lu le 2026-12-07) : climat marqué par la continentalité, températures plus contrastées hiver/été, pluviosité moyenne annuelle plus faible ; territoire traversé par le rio Sabor (SE) et le rio Azibo ; Albufeira do Azibo conçue pour le regadio agricole, devenue Paisagem Protegida. -->
 
 # Desentupimentos em Macedo de Cavaleiros
 
@@ -95,6 +96,20 @@ Se reconhece dois ou mais, diga-nos ao telefone. Ajuda a preparar a máquina e a
 5. Numa casa que fica fechada, deite água nos sifões quando regressar.
 6. Se o entupimento se repete, peça uma inspeção com câmara em vez de desentupir de novo.
 
+## Casa cheia: quando o esgoto não aguenta
+
+O clima do concelho é marcado pela continentalidade, com temperaturas mais contrastadas entre o inverno e o verão e menos chuva média anual. O território é atravessado pelo rio Sabor, a sudeste, e pelo rio Azibo, cuja albufeira foi pensada para apoiar o regadio agrícola e é hoje Paisagem Protegida.
+
+Quando uma casa que passa boa parte do ano com pouca gente recebe a família inteira, numa festa ou nas férias, o esgoto trabalha de outra maneira: várias máquinas a despejar, duches seguidos, a cozinha sempre a funcionar. Um tubo meio obstruído, que aguentava o uso de uma ou duas pessoas, deixa de escoar.
+
+Sinais de que a canalização está no limite:
+
+- a sanita do rés-do-chão borbulha quando se esvazia a banheira do andar de cima;
+- o lava-loiça demora a escoar depois da loiça de um almoço grande;
+- a máquina de lavar roupa faz subir água no ralo do chão.
+
+Antes de receber muita gente, deixe correr água em cada ralo e veja se escoa sem demora. Não deite a gordura de grelhados e fritos no lava-loiça e ponha um caixote para toalhitas na casa de banho. Se um destes sinais aparecer, pare de usar as máquinas e ligue-nos: um entupimento parcial resolve-se melhor antes de transbordar.
+
 ## Freguesias de Macedo de Cavaleiros
 
 Ala e Vilarinho do Monte · Amendoeira · Arcas · Bornes e Burga · Carrapatas · Castelãos e Vilar do Monte · Chacim · Cortiços · Corujas · Espadanedo, Edroso, Murçós e Soutelo Mourisco · Ferreira · Grijó · Lagoa · Lamalonga · Lamas · Lombo · Macedo de Cavaleiros · Morais · Olmos · Peredo · Podence e Santa Combinha · Salselas · Sezulfe · Talhas · Talhinhas e Bagueixe · Vale Benfeito · Vale da Porca · Vale de Prados · Vilarinho de Agrochão · Vinhas
@@ -123,6 +138,12 @@ Não realizamos reparação, instalação, limpeza, esvaziamento ou bombagem de 
 
 **Quando conseguem vir?**
 Não prometemos minutos. Ao telefone dizemos-lhe com franqueza quando conseguimos estar aí.
+
+**Os ralos borbulham quando a máquina de lavar despeja. É grave?**
+É sinal de que a água não está a escoar bem mais abaixo na canalização, ou de que falta ventilação ao esgoto. Pare de usar a máquina e ligue-nos; o técnico vê a causa no local e entrega o orçamento por escrito.
+
+**Trabalham de noite e ao fim de semana?**
+Sim, o atendimento é 24h/24, 7 dias por semana. Fora dos dias úteis das 9h às 18h, a deslocação é 50 € e a hora de trabalho 100 €.
 
 ## Também em Macedo de Cavaleiros
 

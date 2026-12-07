@@ -1,6 +1,7 @@
 <!-- BROUILLON — pilote CU services lot 2. Réécrit /canalizador-desentupimento-chaves (même URL). Sources : prix = 20-BUSINESS-FACTS.json pricing ; équipement = equipment.plumbing_only + high_pressure_scope_2026_11_02 ; faits = ../data/chaves.json (invernos frios e mais chuvosos ; ~54 dias/ano abaixo de 0 °C, mais de metade dos dias de janeiro : wikitext) ; freguesias = idem (39, noms officiels). Doctrine Espagne : aucune mention de frontière dans le texte rédigé. -->
 <!-- title : Desentupimentos em Chaves 24h | Preços à vista | Norte Reparos -->
 <!-- meta description : Desentupimentos em Chaves, Vidago e nas 39 freguesias: sanita, esgoto, lava-loiça, caixa de esgoto. Ridgid K9-102 e câmara de inspeção. Deslocação 30 € ou 50 €. -->
+<!-- Sources enrichissement 2026-12-07 : Chaves_(Portugal), pt.wikipedia (wikitext lu le 2026-12-07) : climat Csa à la frontière du Csb, environ 58 jours par an au-dessus de 30 °C, étés secs, nuits d'été fraîches ; hivers froids et plus pluvieux ; eaux chaudes minéro-médicinales exploitées depuis l'époque romaine (termas) ; sub-região Alto Tâmega. -->
 
 # Desentupimentos em Chaves
 
@@ -93,6 +94,18 @@ Nestas casas, um desentupimento resolve a urgência, mas o problema volta se a c
 4. Caixa de esgoto acessível e limpa, sem terra nem folhas em cima.
 5. Caleiras desobstruídas antes do inverno.
 6. Ao primeiro sinal de escoamento lento, não espere pelo entupimento completo.
+
+## Verão seco, primeira chuva de outono
+
+Chaves, no Alto Tâmega, é conhecida desde o tempo dos romanos pelas águas quentes das termas. O clima tem verões quentes e secos, com cerca de 58 dias por ano acima dos 30 °C e noites de verão bastante frescas; depois vêm invernos frios e mais chuvosos.
+
+É essa passagem do seco para o molhado que enche a nossa agenda no outono. Durante meses, os ralos exteriores quase não recebem água e vão juntando pó, terra, folhas e pequenos ramos. Quando chega a primeira chuva a sério:
+
+- **ralos de pátio e de varanda** não dão vazão e a água entra por baixo das portas;
+- **caixas de esgoto do quintal**, onde também chega a água das caleiras, enchem de terra e transbordam;
+- **tubos de queda** entupidos com folhas fazem a água escorrer pela fachada.
+
+Para evitar o pior, faça uma volta à casa no fim do verão: limpe os ralos e as grelhas, tire as folhas das caleiras e levante a tampa das caixas de esgoto para ver se a água corre. Se uma caixa estiver cheia de terra ou de raízes, não force com uma mangueira: ligue-nos, e o técnico vê com a máquina Ridgid K9-102 ou com a câmara endoscópica onde está o bloqueio.
 
 ## Freguesias do concelho de Chaves
 
