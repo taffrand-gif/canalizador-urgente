@@ -233,7 +233,7 @@ priority: "CRITICAL"
 3. Soldar/roscar ligações
 4. Testar pressão
 
-**Custo:** €80-250 (dependendo do acesso e material) 
+**Custo:** €80-250 (dependendo do acesso e material)
 **Tempo:** conforme zona
 
 **Opção B: Substituir Cano Completo**
@@ -243,7 +243,7 @@ priority: "CRITICAL"
 - Múltiplas fugas
 - Corrosão generalizada
 
-**Custo:** €150-800 (dependendo do comprimento e acesso) 
+**Custo:** €150-800 (dependendo do comprimento e acesso)
 **Tempo:** conforme zona
 
 **Opção C: Substituir Tubagem da Casa**
@@ -253,7 +253,7 @@ priority: "CRITICAL"
 - Canos de ferro galvanizado
 - Múltiplos problemas
 
-**Custo:** €1.200-4.000 (casa T3) 
+**Custo:** €1.200-4.000 (casa T3)
 **Tempo:** 2-5 dias
 
 ## 💰 Custos de Arranjo
@@ -427,15 +427,15 @@ Cano rebentado é **emergência que requer ação imediata**:
 
 **Norte Reparos — Picheleiro Urgente 24h**
 
-📞 **Ligue AGORA: [928 484 451](tel:+351928484451)** 
+📞 **Ligue AGORA: [928 484 451](tel:+351928484451)**
 💬 **WhatsApp: [Clique aqui](https://wa.me/351928484451?text=URGÊNCIA%3A%20Cano%20rebentado!%20Preciso%20de%20ajuda%20imediata!)**
 
-✅ **Disponível Atendemos 24h/7d, 7 dias por semana** 
-✅ **Atendemos 24h/7 dias — janela confirmada por telefone** 
-✅ **Arranjo imediata** 
-✅ **Equipamento profissional** 
-✅ **Minimizamos danos** 
-✅ **Garantia no serviço** 
+✅ **Disponível Atendemos 24h/7d, 7 dias por semana**
+✅ **Atendemos 24h/7 dias — janela confirmada por telefone**
+✅ **Arranjo imediata**
+✅ **Equipamento profissional**
+✅ **Minimizamos danos**
+✅ **Garantia no serviço**
 ✅ **Cobrimos Bragança, Mirandela, Trás-os-Montes e toda a região**
 
 **Cada minuto conta!** Quanto mais rápido arranjar, menos danos. Contacte-nos JÁ para intervenção urgente.
