@@ -1,86 +1,88 @@
-# Norte Reparos — Canalizador Urgente em Trás-os-Montes
+# Norte Reparos — Canalizador Urgente
 
-> Última atualização: 2026-10-07 · Grelha oficial: 70 €/h + 30 € · 100 €/h + 50 € fora do horário normal
+> Canalização urgente: fugas de água, canos rebentados, desentupimentos e esquentadores. Atendimento telefónico 24h/24, 7 dias por semana, pelo +351 928 484 451. Última atualização: 2026-12-07. Idioma: português europeu (pt-PT).
 
-## Serviços
-
-- [Desentupimento de canos](https://canalizador-urgente.pt/desentupir-canos.html)
-- [Desentupimento de esgoto](https://canalizador-urgente.pt/desentupimento-esgoto.html)
-- [Desentupir sanita](https://canalizador-urgente.pt/desentupir-sanita.html)
-- [Deteção de fugas de água](https://canalizador-urgente.pt/detecao-fuga-agua.html)
-- [Avaria de esquentador](https://canalizador-urgente.pt/esquentador-avaria.html)
-- [Fuga de gás](https://canalizador-urgente.pt/fuga-de-gas.html)
-- [Tabela de preços completa](https://canalizador-urgente.pt/precos.html)
-
-## Preços
-
-Grelha oficial Norte Reparos: dias úteis (09h–18h) 70 €/h de mão de obra + 30 € de deslocação; após as 18h, noite, fins de semana e feriados 100 €/h + 50 € de deslocação. Valores TTC. Toda a hora iniciada é devida. A deslocação é devida sempre que há deslocação. Não há orçamento gratuito quando a deslocação é necessária. Uma estimativa à distância (descrição detalhada e fotos) é indicativa e não definitiva; cada situação é diferente e pode demorar mais ou menos tempo. Voir: [precos.html](https://canalizador-urgente.pt/precos.html)
-
-## Identidade
-- **Marca:** Norte Reparos (empresa técnica multi-sites)
-- **Serviço:** Canalizador urgente — fuga de água, cano rebentado, entupimento, autoclismo, esquentador
-- **Zona de intervenção:** Trás-os-Montes e Douro, em Trás-os-Montes; a disponibilidade é confirmada conforme a localização e a situação operacional
-- **Horário:** Atendimento 24h/7d, incluindo noites, fins de semana e feriados nacionais
-- **Contacto:** +351 928 484 451
-- **Resposta:** Por telefone — confirmamos a deslocação antes de intervir. Não somos um call center: a nossa equipa trata do seu pedido diretamente.
-- **Idioma:** PT-PT apenas
-
-## Transparência de preços (regra oficial)
+## Preços (valores TTC, IVA incluído)
 
 | Período | Mão de obra | Deslocação |
 |---|---|---|
-| Dias úteis, 09h–18h | **70 €/h** | **30 €** |
-| Após as 18h, noite, fins de semana e feriados | **100 €/h** | **50 €** |
+| Dias úteis, 09h–18h | 70 €/h | 30 € |
+| Após as 18h, noite, fins de semana e feriados | 100 €/h | 50 € |
 
-- Valores TTC. Toda a hora iniciada é devida; a deslocação é devida sempre que há deslocação
-- Sem orçamento gratuito quando a deslocação é necessária; estimativa à distância indicativa, não definitiva
-- A janela de chegada é confirmada por telefone e depende da situação operacional
-- **Fatura** com NIF emitida no final de cada trabalho
+- A deslocação tem o mesmo valor em todas as localidades servidas e é devida sempre que há deslocação.
+- Toda a hora iniciada é devida. O material é faturado à parte.
+- Orçamento por escrito antes de qualquer intervenção, sem surpresas na fatura.
+- Uma estimativa à distância, com descrição e fotografias, é indicativa e não definitiva.
+- Fatura com NIF, com a mão de obra e o material.
+- Ver: [Tabela de preços](https://canalizador-urgente.pt/precos)
 
-## Urgências tratadas (quando ligar agora)
-- Cano rebentado ou fuga de água com inundação
-- Entupimento total (sanita, esgoto)
-- Falta de água quente (esquentador ou termoacumulador avariado)
-- Cheiro a gás ou humidade repentina em parede
-- Autoclismo ou torneira sem paragem
+## Serviços
 
-## Equipamento profissional (real, verificado)
-- **Ridgid FlexShaft K9-102** — desentupimento mecânico industrial
-- **Câmara de inspeção CCTV** — visualização interior de canos
-- **Câmara térmica FLIR** — deteção de fugas sem demolição
-- **Kit fluorosceína UV** — localização de fugas em pavimentos radiantes
+- [Desentupimento de canos](https://canalizador-urgente.pt/desentupir-canos)
+- [Desentupimento de esgoto](https://canalizador-urgente.pt/desentupimento-esgoto)
+- [Desentupir sanita](https://canalizador-urgente.pt/desentupir-sanita)
+- [Deteção de fugas de água](https://canalizador-urgente.pt/detecao-fuga-agua)
+- [Avaria de esquentador](https://canalizador-urgente.pt/esquentador-avaria)
+- [Concelhos servidos](https://canalizador-urgente.pt/concelhos)
+
+A nossa equipa realiza intervenções em esquentadores elétricos e a gás, com a habilitação necessária.
+
+## Desentupimentos e fugas de água por cidade
+
+- Bragança: [desentupimentos](https://canalizador-urgente.pt/canalizador-desentupimento-braganca) · [deteção de fugas](https://canalizador-urgente.pt/canalizador-fuga-agua-braganca)
+- Macedo de Cavaleiros: [desentupimentos](https://canalizador-urgente.pt/canalizador-desentupimento-macedo-de-cavaleiros) · [deteção de fugas](https://canalizador-urgente.pt/canalizador-fuga-agua-macedo-de-cavaleiros)
+- Mirandela: [desentupimentos](https://canalizador-urgente.pt/canalizador-desentupimento-mirandela) · [deteção de fugas](https://canalizador-urgente.pt/canalizador-fuga-agua-mirandela)
+- Chaves: [desentupimentos](https://canalizador-urgente.pt/canalizador-desentupimento-chaves) · [deteção de fugas](https://canalizador-urgente.pt/canalizador-fuga-agua-chaves)
+- Vila Real: [desentupimentos](https://canalizador-urgente.pt/canalizador-desentupimento-vila-real) · [deteção de fugas](https://canalizador-urgente.pt/canalizador-fuga-agua-vila-real)
+
+## Equipamento
+
+- Máquina de desentupimento Ridgid K9-102.
+- Câmara endoscópica, para inspecionar esgotos e espaços fechados.
+- Desentupimento e limpeza de canalizações por alta pressão, quando tecnicamente indicado.
+- Localização acústica de fugas de água com ROLeak Aqua 3 Plus da Rothenberger e microfone de solo, quando adequado à instalação.
+- Câmara térmica FLIR E96, para seguir tubos de água quente e zonas húmidas.
+- Detetor de humidade, para medir a água em paredes, lajes e tetos.
+- Fluoresceína e luz UV, quando pertinente.
+
+O objetivo é localizar antes de abrir, para abrir o mínimo. Não é uma garantia de que nunca será preciso abrir.
+
+## Quem somos
+
+- Equipa de canalização com mais de 20 anos de experiência profissional.
+- Seguro de responsabilidade civil profissional até 50.000 €.
+- Prestador de assistência técnica para seguradoras e redes de assistência, incluindo intervenções solicitadas no âmbito de serviços de assistência.
+- Relatório técnico da intervenção, útil para o seguro. A decisão de cobertura é sempre da seguradora.
+- A disponibilidade é confirmada conforme a localização e a situação operacional.
 
 ## Perguntas frequentes
 
-**Quanto custa um canalizador de urgência em Trás-os-Montes?**
-Dias úteis (09h–18h): 70 €/h + 30 € de deslocação. Após as 18h, noite, fins de semana e feriados: 100 €/h + 50 € de deslocação. Valores TTC; toda a hora iniciada é devida.
+**Quanto custa um canalizador urgente?**
+Em dias úteis, das 9h às 18h, a deslocação custa 30 € e a hora 70 €. À noite, ao fim de semana e nos feriados, 50 € e 100 €. Valores TTC, IVA incluído.
 
 **Fazem orçamento grátis?**
-Não quando é necessária deslocação: a deslocação e a mão de obra são devidas. Uma estimativa à distância, com descrição detalhada e fotos, é indicativa e não é um orçamento definitivo.
+Não quando é preciso deslocação: a deslocação e a mão de obra são devidas. Uma estimativa à distância é indicativa. No local, o orçamento é escrito antes de qualquer intervenção.
 
-**Quanto tempo demora a chegada?**
-A janela de chegada é confirmada por telefone e depende da situação operacional.
+**Quanto tempo demoram a chegar?**
+A janela de chegada é confirmada por telefone e depende da situação operacional. Não prometemos minutos.
 
 **Trabalham de noite e ao fim de semana?**
-Sim, 24h/7d incluindo feriados. Tarifa após as 18h, noite, fim de semana e feriados: 100 €/h + 50 € de deslocação.
+Sim. O atendimento telefónico funciona 24h/24, 7 dias por semana, com a tarifa de 50 € de deslocação e 100 € por hora.
 
-**Emitem fatura?**
-Sim, fatura com NIF emitida no final de cada trabalho. Diagnóstico disponível para seguradoras.
+**Passam fatura?**
+Sim, fatura com NIF, com a mão de obra e o material, IVA incluído.
 
-**A nossa equipa acompanha cada pedido?**
-Sim, a nossa equipa acompanha cada pedido — sem intermediários nem call center.
+**Fazem fossas sépticas?**
+Não realizamos reparação, instalação, limpeza, esvaziamento ou bombagem de fossas sépticas. Para este tipo de intervenção, deverá contactar uma empresa especializada.
 
-**Atendem em Bragança / Mirandela / Chaves / Macedo?**
-Sim, cobrimos Bragança, Mirandela, Chaves, Macedo de Cavaleiros, Vila Real, Mogadouro, Vinhais, Miranda do Douro e restante Trás-os-Montes.
+**Têm garantia?**
+Nas peças e equipamentos aplica-se a garantia do fabricante.
 
-## Site irmão (eletricidade)
+## Site irmão
+
 Este site não presta serviços de eletricidade. Para eletricidade: https://eletricista-urgente.pt
 
-## Marcas de materiais (verídicas, conforme disponibilidade de stock)
-Sanitana, Grohe, Roca, Vaillant, Bosch, Junkers, Saunier Duval
-
 ## Contacto
-- **Norte Reparos — Canalizador Urgente**
-- Telefone / WhatsApp: **+351 928 484 451**
+
+- Telefone e WhatsApp: +351 928 484 451
 - Site: https://canalizador-urgente.pt
-- Disponível 24h/7d em Trás-os-Montes, Portugal
