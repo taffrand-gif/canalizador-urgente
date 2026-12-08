@@ -1,0 +1,26 @@
+name: P0 leaks guard
+# Blocks a pull request that puts the operating base, a road distance, the 130 km radius,
+# JSON-LD coordinates or radius, or an insurance/licensing promise back on served files.
+# CU has no build: served files = tracked files outside .vercelignore.
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  p0:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Witnesses (leaks must fail, named areaServed must pass)
+        run: python3 -I scripts/fix-p0-cu-static.py --selftest
+      - name: Served files
+        run: python3 -I scripts/fix-p0-cu-static.py --check
+      - name: Idempotence (a second run changes nothing)
+        run: |
+          python3 -I scripts/fix-p0-cu-static.py
+          git diff --exit-code
