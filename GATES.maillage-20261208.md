@@ -1,7 +1,7 @@
 # GATES — CU maillage + mots-clés (2026-12-08)
 
 BASE: 32d5fd1b0b
-HEAD: (rempli à la clôture)
+HEAD: a4239f6661 (commit de code du lot ; ce commit GATES suit)
 BRANCH: feat/maillage-cu-20261208
 Mesures : `_audit/2026-12-08-maillage-mots-cles/` (crawl.py DOM Playwright + routage vercel.json émulé ; analyze.py)
 
