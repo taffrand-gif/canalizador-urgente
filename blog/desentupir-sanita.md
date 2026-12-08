@@ -71,7 +71,7 @@ A nossa equipa chega com o equipamento profissional descrito abaixo e segue um m
 
 - **Mola desentupidora profissional (cabo espiral motorizado).** Permite alcançar bloqueios a vários metros dentro da tubagem, desfazendo o entupimento por rotação. É o método mecânico mais eficaz para obstruções entre o sifão e a caixa de inspeção.
 - **Máquina desentupidora de alta pressão.** Para bloqueios mais profundos ou compactados, a jato de água profissional resolve sem atacar paredes dos canos.
-- **Câmara de inspeção 30 m.** Visualização do interior dos canos para localizar a obstrução, identificar a causa (raiz, calcário, objeto, deflexão) e decidir o método mais adequado.
+- **Câmara de inspeção 70 m.** Visualização do interior dos canos para localizar a obstrução, identificar a causa (raiz, calcário, objeto, deflexão) e decidir o método mais adequado.
 - **ROLeak Aqua 3Plus — correlação acústica.** Localização precisa de fugas ou bloqueios em tubagens enterradas ou dentro de paredes, sem abertura desnecessária. Diferenciador raro no mercado regional.
 - **FLIR E96 — câmara térmica.** Identificação visual de anomalias em tubagens e paredes (humidade, variações térmicas associadas a bloqueios ou fugas).
 
