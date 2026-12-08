@@ -1,6 +1,7 @@
 <!-- BROUILLON — pilote CU services lot 2. Réécrit /canalizador-fuga-agua-chaves (même URL). Sources : prix = 20-BUSINESS-FACTS.json pricing ; ROLeak = wording_pt_pt_after_activation ; FLIR E96, endoscópica, fluoresceína+UV, detetor de humidade = equipment ; relatório seguro = insurance_technical_reports ; faits = ../data/chaves.json (~54 dias/ano abaixo de 0 °C, mais de metade dos dias de janeiro) ; freguesias = idem (39, noms officiels). Doctrine Espagne : aucune mention de frontière dans le texte rédigé. -->
 <!-- title : Deteção de Fugas de Água em Chaves | ROLeak e câmara térmica | Norte Reparos -->
 <!-- meta description : Deteção de fugas de água em Chaves e Vidago: ROLeak com microfone de solo, câmara térmica FLIR, detetor de humidade. Canos rebentados pelo gelo. Deslocação 30 € ou 50 €. -->
+<!-- Sources enrichissement 2026-12-07 : Chaves_(Portugal), pt.wikipedia (wikitext lu le 2026-12-07) : environ 58 jours par an au-dessus de 30 °C, étés secs, nuits d'été fraîches. -->
 
 # Deteção de fugas de água em Chaves
 
@@ -91,6 +92,19 @@ Qualquer destes sinais justifica um telefonema. Quanto mais cedo se encontra a f
 
 Se o contador está parado e a mancha só cresce com a chuva, é provavelmente uma infiltração pela fachada, telhado ou terraço, e não uma fuga de canalização. Se o contador avança com tudo fechado, é canalização. Ao telefone ajudamos a distinguir; no local, o detetor de humidade e a câmara térmica confirmam. Assim evita pagar a reparação errada.
 
+## No verão seco, a fuga denuncia-se no chão
+
+Em Chaves, os verões são secos e quentes, com cerca de 58 dias por ano acima dos 30 °C e noites bastante frescas. Nessa altura, quase tudo à volta da casa está seco, e uma fuga enterrada torna-se mais fácil de suspeitar:
+
+- **uma faixa de erva mais verde** ou de terra escura entre o contador e a casa;
+- **um muro com humidade na base** sem ter chovido;
+- **uma poça que não seca** junto a uma torneira de jardim ou a um anexo;
+- **a pressão a cair** na torneira mais afastada quando outra está aberta.
+
+Antes de nos ligar, faça o teste do contador: feche todas as torneiras e veja se o contador continua a andar. Se andar e não encontrar água em casa, a fuga está provavelmente no exterior, depois do contador.
+
+Num tubo enterrado, usamos a localização acústica com ROLeak Aqua 3 Plus da Rothenberger e microfone de solo, quando adequado à instalação, para marcar o ponto mais provável antes de escavar. Abre-se o mínimo, mas não prometemos que nunca é preciso abrir: o orçamento escrito diz o que está previsto.
+
 ## As 39 freguesias de Chaves
 
 Águas Frias · Anelhe · Bustelo · Calvão e Soutelinho da Raia · Cimo de Vila da Castanheira · Curalha · Eiras, São Julião de Montenegro e Cela · Ervededo · Faiões · Lama de Arcos · Loivos e Póvoa de Agrações · Madalena e Samaiões · Mairos · Moreiras · Nogueira da Montanha · Oura · Outeiro Seco · Paradela de Monforte · Planalto de Monforte · Redondelo · Sanfins · Santa Cruz/Trindade e Sanjurge · Santa Leocádia · Santa Maria Maior · Santo António de Monforte · Santo Estêvão · São Pedro de Agostém · São Vicente · Soutelo e Seara Velha · Travancas e Roriz · Tronco · Vale de Anta · Vidago, Arcossó, Selhariz e Vilarinho das Paranheiras · Vila Verde da Raia · Vilar de Nantes · Vilarelho da Raia · Vilas Boas · Vilela do Tâmega · Vilela Seca
@@ -137,6 +151,6 @@ Não prometemos minutos. Ao telefone dizemos-lhe com franqueza quando conseguimo
 
 ## Deteção de fugas à volta de Chaves
 
-[Valpaços](/canalizador-fuga-agua-valpacos) · [Vila Pouca de Aguiar](/canalizador-fuga-agua-vila-pouca-de-aguiar) · [Boticas](/canalizador-fuga-agua-boticas) · [Montalegre](/canalizador-fuga-agua-montalegre)
+[Valpaços](/concelhos/valpacos) · [Vila Pouca de Aguiar](/concelhos/vila-pouca-de-aguiar) · [Boticas](/concelhos/boticas) · [Montalegre](/concelhos/montalegre)
 
 [Ligar 928 484 451](tel:+351928484451) · [WhatsApp](https://wa.me/351928484451)

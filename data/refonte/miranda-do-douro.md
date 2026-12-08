@@ -83,8 +83,8 @@ Não prometemos minutos. Ao telefone dizemos-lhe com franqueza quando podemos es
 **Passam fatura?**
 Sim. Emitimos fatura com NIF, com a mão de obra e o material, IVA incluído.
 
-## Concelhos vizinhos
+## Concelhos vizinhos e próximos
 
-[Mogadouro](/concelhos/mogadouro) · [Vimioso](/concelhos/vimioso)
+[Mogadouro](/concelhos/mogadouro) · [Vimioso](/concelhos/vimioso) · [Macedo de Cavaleiros](/concelhos/macedo-de-cavaleiros) · [Alfândega da Fé](/concelhos/alfandega-da-fe)
 
 [Ligar 928 484 451](tel:+351928484451) · [WhatsApp](https://wa.me/351928484451)

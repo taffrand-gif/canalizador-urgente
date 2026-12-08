@@ -3,6 +3,7 @@ Sources : prix = 20-BUSINESS-FACTS.json pricing ; équipement = equipment.plumbi
 Retiré de la page actuelle : « fossa sética » (service exclu), « hidrojato » associé, « -10 °C en janvier » (sans source), « câmara de inspeção 30 m » (spec non confirmée), emojis dans title/H1. -->
 <!-- title : Desentupimentos em Bragança 24h | Preços publicados | Norte Reparos -->
 <!-- meta description : Desentupimentos em Bragança e nas 39 freguesias: sanita, esgoto, lava-loiça, ralo. Máquina Ridgid K9-102 e câmara de inspeção. Deslocação 30 € ou 50 €. -->
+<!-- Sources enrichissement 2026-12-07 : Bragança_(Portugal), pt.wikipedia (wikitext lu le 2026-12-07) : été morne et sec, pluie d'été surtout par trovoadas de fim de tarde ; ville traversée par le rio Fervença (serra de Nogueira -> Sabor, réf. Infopédia). -->
 
 # Desentupimentos em Bragança
 
@@ -82,6 +83,18 @@ Se a rua inteira tem a caixa de saneamento a transbordar, ou se o problema come�
 4. No local, o técnico localiza o entupimento e entrega o orçamento por escrito.
 5. Com o seu acordo, desentupimos, verificamos que a água escoa e emitimos a fatura.
 
+## Verão em Bragança: trovoadas ao fim da tarde
+
+O verão em Bragança é normalmente morno, seco e soalheiro, e a pouca chuva que cai nessa estação vem sobretudo de trovoadas ao fim da tarde. Depois de semanas sem chover, uma trovoada despeja muita água de uma só vez, e é nessa altura que se descobre o que foi entupindo devagar durante o tempo seco:
+
+- **ralos de pátio, de terraço e de garagem** com terra, pó e folhas secas acumulados;
+- **caleiras e tubos de queda** que levam a água do telhado para a mesma caixa onde liga o esgoto da casa, quando a instalação foi feita assim;
+- **caixas de esgoto no quintal** tapadas por vasos, gravilha ou relva, que ninguém abre há anos.
+
+A cidade é atravessada pelo rio Fervença, que nasce na serra de Nogueira e desagua no rio Sabor. Em qualquer bairro, numa casa de rés-do-chão ou com cave, se a água volta pelos ralos sempre que chove com força, o bloqueio pode estar na ligação da casa ao coletor e não num ponto da casa de banho. A câmara endoscópica ajuda a ver onde está, antes de decidir o que fazer.
+
+No início do verão, levante a tampa da caixa de esgoto do quintal e confirme que a água corre. Antes de sair de férias, limpe os ralos exteriores.
+
 ## As 39 freguesias de Bragança
 
 Alfaião · Aveleda e Rio de Onor · Babe · Baçal · Carragosa · Castrelos e Carrazedo · Castro de Avelãs · Coelhoso · Donai · Espinhosela · França · Gimonde · Gondesende · Gostei · Grijó de Parada · Izeda, Calvelhe e Paradinha Nova · Macedo do Mato · Mós · Nogueira · Outeiro · Parada e Failde · Parâmio · Pinela · Quintanilha · Quintela de Lampaças · Rabal · Rebordainhos e Pombares · Rebordãos · Rio Frio e Milhão · Salsas · Samil · Santa Comba de Rossas · São Julião de Palácios e Deilão · São Pedro de Sarracenos · Sé, Santa Maria e Meixedo · Sendas · Serapicos · Sortes · Zoio
@@ -114,12 +127,15 @@ Não prometemos minutos. Ao telefone dizemos-lhe com franqueza quando conseguimo
 **Passam fatura com NIF?**
 Sim, com a mão de obra e o material, IVA incluído.
 
+**A água volta pelo ralo da garagem quando chove. É entupimento?**
+Pode ser uma obstrução na caixa ou no tubo de saída, ou água da chuva ligada à rede do esgoto. O técnico confirma no local, se for preciso com a câmara endoscópica, e o orçamento escrito diz o que há a fazer.
+
 ## Também em Bragança
 
 [Canalizador urgente em Bragança](/concelhos/braganca) · [Deteção de fugas em Bragança](/canalizador-fuga-agua-braganca)
 
 ## Desentupimentos nos concelhos vizinhos
 
-[Macedo de Cavaleiros](/canalizador-desentupimento-macedo-de-cavaleiros) · [Vinhais](/canalizador-desentupimento-vinhais) · [Vimioso](/canalizador-desentupimento-vimioso)
+[Macedo de Cavaleiros](/canalizador-desentupimento-macedo-de-cavaleiros) · [Vinhais](/concelhos/vinhais) · [Vimioso](/concelhos/vimioso) · [Mirandela](/canalizador-desentupimento-mirandela)
 
 [Ligar 928 484 451](tel:+351928484451) · [WhatsApp](https://wa.me/351928484451)

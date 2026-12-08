@@ -63,8 +63,8 @@ Não. 30 € ou 50 €, conforme o horário, em todas as freguesias.
 **Quanto tempo demoram?**
 Não prometemos minutos. Ao telefone dizemos-lhe com franqueza quando podemos estar aí.
 
-## Concelhos vizinhos
+## Concelhos vizinhos e próximos
 
-[Boticas](/concelhos/boticas) · [Vila Pouca de Aguiar](/concelhos/vila-pouca-de-aguiar) · [Vila Real](/concelhos/vila-real)
+[Boticas](/concelhos/boticas) · [Vila Pouca de Aguiar](/concelhos/vila-pouca-de-aguiar) · [Vila Real](/concelhos/vila-real) · [Chaves](/concelhos/chaves)
 
 [Ligar 928 484 451](tel:+351928484451) · [WhatsApp](https://wa.me/351928484451)

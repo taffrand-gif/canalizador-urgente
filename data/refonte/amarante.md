@@ -66,8 +66,8 @@ Pode enviar fotografias por WhatsApp. A estimativa é indicativa; o orçamento p
 **Em quanto tempo estão cá?**
 Não prometemos minutos. Ao telefone dizemos-lhe com franqueza quando conseguimos estar aí.
 
-## Concelhos vizinhos
+## Concelhos vizinhos e próximos
 
-[Vila Real](/concelhos/vila-real) · [Santa Marta de Penaguião](/concelhos/santa-marta-de-penaguiao)
+[Vila Real](/concelhos/vila-real) · [Santa Marta de Penaguião](/concelhos/santa-marta-de-penaguiao) · [Peso da Régua](/concelhos/peso-da-regua) · [Ribeira de Pena](/concelhos/ribeira-de-pena)
 
 [Ligar 928 484 451](tel:+351928484451) · [WhatsApp](https://wa.me/351928484451)

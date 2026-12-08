@@ -3,6 +3,7 @@ Sources : prix = 20-BUSINESS-FACTS.json pricing ; ROLeak = decision_2026_10_25_r
 Exclus : geofone, correlador, gás traçador, ensaio/teste de pressão, manómetro (unconfirmed / not_available) ; « Fluke T6-1000 » et « 43 200 px » (page actuelle, non confirmés) ; toute promesse « sem partir ». -->
 <!-- title : Deteção de Fugas de Água em Bragança | ROLeak e câmara térmica | Norte Reparos -->
 <!-- meta description : Deteção de fugas de água em Bragança: ROLeak com microfone de solo, câmara térmica FLIR, fluoresceína. Contador a girar, humidade, infiltrações. Deslocação 30 € ou 50 €. -->
+<!-- Sources enrichissement 2026-12-07 : Bragança_(Portugal), pt.wikipedia (wikitext lu le 2026-12-07) : été typiquement morne, sec et ensoleillé ; hiver long, froid et humide. -->
 
 # Deteção de fugas de água em Bragança
 
@@ -84,6 +85,20 @@ Se tem seguro de habitação, a seguradora costuma pedir a causa da fuga. Prepar
 4. No local, procuramos e localizamos a fuga; depois entregamos o orçamento por escrito da reparação.
 5. Com o seu acordo, reparamos e emitimos a fatura.
 
+## Casas que só abrem no verão
+
+O verão em Bragança é tipicamente morno, seco e soalheiro, e muitas casas de aldeia do concelho só voltam a ter gente nessa altura. Depois de um inverno longo, frio e húmido, abrir a água sem cuidado é a forma mais rápida de descobrir uma fuga da pior maneira: com o chão molhado.
+
+Ao abrir a casa, siga esta ordem:
+
+1. **Antes de abrir o corte geral**, veja se há manchas novas em tetos e paredes, ou tubos à vista com fissuras.
+2. **Abra o corte geral devagar**, com todas as torneiras fechadas, e fique uns momentos a ouvir.
+3. **Olhe para o contador.** Se continua a andar com tudo fechado, há água a sair em algum lado.
+4. **Abra uma torneira de cada vez** e veja por baixo dos lava-loiças, atrás da sanita e junto ao esquentador.
+5. **Não se esqueça do exterior**: torneira de jardim, tubo enterrado entre o contador e a casa, ligação de um anexo.
+
+No tempo seco, uma fuga enterrada pode deixar uma faixa de terra húmida ou de erva mais verde no meio do quintal. Num tubo enterrado, a localização acústica com ROLeak Aqua 3 Plus da Rothenberger e microfone de solo, quando adequado à instalação, ajuda a marcar o ponto antes de abrir.
+
 ## As 39 freguesias de Bragança
 
 Alfaião · Aveleda e Rio de Onor · Babe · Baçal · Carragosa · Castrelos e Carrazedo · Castro de Avelãs · Coelhoso · Donai · Espinhosela · França · Gimonde · Gondesende · Gostei · Grijó de Parada · Izeda, Calvelhe e Paradinha Nova · Macedo do Mato · Mós · Nogueira · Outeiro · Parada e Failde · Parâmio · Pinela · Quintanilha · Quintela de Lampaças · Rabal · Rebordainhos e Pombares · Rebordãos · Rio Frio e Milhão · Salsas · Samil · Santa Comba de Rossas · São Julião de Palácios e Deilão · São Pedro de Sarracenos · Sé, Santa Maria e Meixedo · Sendas · Serapicos · Sortes · Zoio
@@ -113,12 +128,18 @@ Sim, preparamos um relatório técnico da intervenção. A decisão de cobertura
 **Quanto tempo demoram a chegar?**
 Não prometemos minutos. Ao telefone dizemos-lhe com franqueza quando conseguimos estar aí.
 
+**A fuga é no quintal, num tubo enterrado. Também a procuram?**
+Sim, em toda a canalização depois do contador, dentro e fora de casa. Antes do contador, a rede é da entidade gestora: o contacto vem na sua fatura da água.
+
+**Abri a casa depois do inverno e há água no chão. O que faço?**
+Feche já o corte geral e, se a água chegou perto de tomadas ou do quadro, desligue a eletricidade. Fotografe o local e ligue-nos: confirmamos o preço da deslocação e da hora conforme o horário.
+
 ## Também em Bragança
 
 [Canalizador urgente em Bragança](/concelhos/braganca) · [Desentupimentos em Bragança](/canalizador-desentupimento-braganca)
 
 ## Deteção de fugas nos concelhos vizinhos
 
-[Macedo de Cavaleiros](/canalizador-fuga-agua-macedo-de-cavaleiros) · [Vinhais](/canalizador-fuga-agua-vinhais) · [Vimioso](/canalizador-fuga-agua-vimioso)
+[Macedo de Cavaleiros](/canalizador-fuga-agua-macedo-de-cavaleiros) · [Vinhais](/canalizador-fuga-agua-vinhais) · [Vimioso](/concelhos/vimioso) · [Mirandela](/canalizador-fuga-agua-mirandela)
 
 [Ligar 928 484 451](tel:+351928484451) · [WhatsApp](https://wa.me/351928484451)

@@ -61,8 +61,8 @@ Se a avaria está depois do contador, sim. Diagnóstico e orçamento por escrito
 **Chegam em quanto tempo?**
 Não prometemos minutos. Ao telefone dizemos-lhe com franqueza quando conseguimos estar aí.
 
-## Concelhos vizinhos
+## Concelhos vizinhos e próximos
 
-[Figueira de Castelo Rodrigo](/concelhos/figueira-de-castelo-rodrigo) · [Pinhel](/concelhos/pinhel)
+[Figueira de Castelo Rodrigo](/concelhos/figueira-de-castelo-rodrigo) · [Pinhel](/concelhos/pinhel) · [Vila Nova de Foz Côa](/concelhos/vila-nova-de-foz-coa) · [Celorico da Beira](/concelhos/celorico-da-beira)
 
 [Ligar 928 484 451](tel:+351928484451) · [WhatsApp](https://wa.me/351928484451)

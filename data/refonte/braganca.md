@@ -93,8 +93,8 @@ Sim. O material é faturado à parte e está indicado no orçamento escrito que 
 **Passam fatura com NIF?**
 Sim, com a mão de obra e o material, IVA incluído.
 
-## Concelhos vizinhos
+## Concelhos vizinhos e próximos
 
-[Macedo de Cavaleiros](/concelhos/macedo-de-cavaleiros) · [Vinhais](/concelhos/vinhais) · [Vimioso](/concelhos/vimioso)
+[Macedo de Cavaleiros](/concelhos/macedo-de-cavaleiros) · [Vinhais](/concelhos/vinhais) · [Vimioso](/concelhos/vimioso) · [Mirandela](/concelhos/mirandela)
 
 [Ligar 928 484 451](tel:+351928484451) · [WhatsApp](https://wa.me/351928484451)

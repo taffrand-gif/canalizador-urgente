@@ -1,6 +1,7 @@
 <!-- BROUILLON — pilote CU services lot 2. Réécrit /canalizador-fuga-agua-macedo-de-cavaleiros (même URL ; noindex aujourd'hui -> index + sitemap). Sources : prix = 20-BUSINESS-FACTS.json pricing ; ROLeak = decision_2026_10_25_roleak_order.wording_pt_pt_after_activation ; FLIR E96, endoscópica, fluoresceína+UV, detetor de humidade = equipment ; relatório seguro = insurance_technical_reports ; faits = ../data/macedo-de-cavaleiros.json (Município gère l'eau ; ~4 300 contadores inteligentes : ECO 2024 ; ETA Azibo e Camba ; Terra Quente / Bornes e Nogueira). Base jamais mentionnée. -->
 <!-- title : Deteção de Fugas de Água em Macedo de Cavaleiros | ROLeak | Norte Reparos -->
 <!-- meta description : Fuga de água em Macedo de Cavaleiros? Localização com ROLeak e microfone de solo, câmara térmica FLIR e detetor de humidade. Deslocação 30 € ou 50 €, IVA incluído. -->
+<!-- Sources enrichissement 2026-12-07 : Macedo_de_Cavaleiros, pt.wikipedia (wikitext lu le 2026-12-07) : climat marqué par la continentalité, températures plus contrastées hiver/été ; zones basses en Terra Quente, Serra de Bornes en Terra Fria. -->
 
 # Deteção de fugas de água em Macedo de Cavaleiros
 
@@ -94,6 +95,19 @@ Ao telefone fazemos-lhe estas perguntas. No local, o detetor de humidade e a câ
 4. Fotografe a mancha e o contador, com data: servem para o relatório.
 5. Se a água cai do teto, ponha um balde e avise o vizinho de cima.
 
+## Anexos, adegas e tubos à vista
+
+O clima do concelho é marcado pela continentalidade, com temperaturas mais contrastadas entre o inverno e o verão. Um tubo à vista num anexo, numa adega ou num alpendre passa pelo frio da Serra de Bornes no inverno e pelo calor da Terra Quente no verão. É nesses pontos, longe da vista, que muitas fugas correm durante semanas.
+
+Onde procurar primeiro:
+
+- **ligação ao anexo ou à adega**, muitas vezes feita anos depois da casa, com uniões à vista;
+- **torneira de pátio ou de quintal** com o tubo encostado a um muro virado a norte;
+- **tubo que atravessa uma garagem** sem isolamento;
+- **contador em caixa no muro**, onde uma união pode pingar sem ninguém dar por isso.
+
+Feche todas as torneiras e veja se o contador continua a andar. Se andar, vá aos anexos antes de suspeitar da casa. Se não encontrar nada, ligue-nos. Seguimos o tubo de água quente com a câmara térmica FLIR E96, medimos a água nas paredes com o detetor de humidade e, nos tubos enterrados, usamos a localização acústica quando adequado à instalação.
+
 ## Freguesias servidas
 
 Ala e Vilarinho do Monte · Amendoeira · Arcas · Bornes e Burga · Carrapatas · Castelãos e Vilar do Monte · Chacim · Cortiços · Corujas · Espadanedo, Edroso, Murçós e Soutelo Mourisco · Ferreira · Grijó · Lagoa · Lamalonga · Lamas · Lombo · Macedo de Cavaleiros · Morais · Olmos · Peredo · Podence e Santa Combinha · Salselas · Sezulfe · Talhas · Talhinhas e Bagueixe · Vale Benfeito · Vale da Porca · Vale de Prados · Vilarinho de Agrochão · Vinhas
@@ -131,12 +145,15 @@ Sim, com a mão de obra e o material, IVA incluído.
 **Quanto tempo até chegarem?**
 Não prometemos minutos. Ao telefone dizemos-lhe com franqueza quando conseguimos estar aí.
 
+**A fuga é num anexo ou na adega. Também procuram?**
+Sim, em toda a canalização depois do contador: casa, anexos, adega e quintal. A deslocação é a mesma, 30 € ou 50 € conforme o horário.
+
 ## Também em Macedo de Cavaleiros
 
 [Canalizador urgente em Macedo de Cavaleiros](/concelhos/macedo-de-cavaleiros) · [Desentupimentos em Macedo de Cavaleiros](/canalizador-desentupimento-macedo-de-cavaleiros)
 
 ## Deteção de fugas nos concelhos vizinhos
 
-[Bragança](/canalizador-fuga-agua-braganca) · [Mirandela](/canalizador-fuga-agua-mirandela) · [Mogadouro](/canalizador-fuga-agua-mogadouro) · [Alfândega da Fé](/canalizador-fuga-agua-alfandega-da-fe)
+[Bragança](/canalizador-fuga-agua-braganca) · [Mirandela](/canalizador-fuga-agua-mirandela) · [Mogadouro](/concelhos/mogadouro) · [Alfândega da Fé](/concelhos/alfandega-da-fe)
 
 [Ligar 928 484 451](tel:+351928484451) · [WhatsApp](https://wa.me/351928484451)
