@@ -69,8 +69,8 @@ Sim, a fatura sai com o NIF que nos indicar.
 **Quanto tempo demoram?**
 Não prometemos minutos. Ao telefone dizemos-lhe com franqueza quando conseguimos estar aí.
 
-## Concelhos vizinhos
+## Concelhos vizinhos e próximos
 
-[Trancoso](/concelhos/trancoso) · [Pinhel](/concelhos/pinhel)
+[Trancoso](/concelhos/trancoso) · [Pinhel](/concelhos/pinhel) · [Mêda](/concelhos/meda) · [Almeida](/concelhos/almeida)
 
 [Ligar 928 484 451](tel:+351928484451) · [WhatsApp](https://wa.me/351928484451)

@@ -64,8 +64,8 @@ Feche a torneira de corte geral, abra as torneiras para esvaziar a canalização
 **Em quanto tempo chegam?**
 Não prometemos minutos. Ao telefone dizemos-lhe com franqueza quando podemos estar aí.
 
-## Concelhos vizinhos
+## Concelhos vizinhos e próximos
 
-[Chaves](/concelhos/chaves) · [Boticas](/concelhos/boticas)
+[Chaves](/concelhos/chaves) · [Boticas](/concelhos/boticas) · [Vila Pouca de Aguiar](/concelhos/vila-pouca-de-aguiar) · [Ribeira de Pena](/concelhos/ribeira-de-pena)
 
 [Ligar 928 484 451](tel:+351928484451) · [WhatsApp](https://wa.me/351928484451)

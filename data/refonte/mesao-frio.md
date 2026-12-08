@@ -57,8 +57,8 @@ Sim, desde que fique depois do contador. Primeiro diagnóstico, depois orçament
 **Quando chegam?**
 Não prometemos minutos. Ao telefone dizemos-lhe com franqueza quando conseguimos estar aí.
 
-## Concelhos vizinhos
+## Concelhos vizinhos e próximos
 
-[Peso da Régua](/concelhos/peso-da-regua) · [Lamego](/concelhos/lamego)
+[Peso da Régua](/concelhos/peso-da-regua) · [Lamego](/concelhos/lamego) · [Armamar](/concelhos/armamar) · [Sabrosa](/concelhos/sabrosa)
 
 [Ligar 928 484 451](tel:+351928484451) · [WhatsApp](https://wa.me/351928484451)
