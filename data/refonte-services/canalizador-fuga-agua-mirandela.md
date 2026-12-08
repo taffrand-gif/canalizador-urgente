@@ -1,6 +1,7 @@
 <!-- BROUILLON — pilote CU services lot 2. Réécrit /canalizador-fuga-agua-mirandela (même URL). Sources : prix = 20-BUSINESS-FACTS.json pricing ; ROLeak = wording_pt_pt_after_activation ; FLIR E96, endoscópica, fluoresceína+UV, detetor de humidade = equipment ; relatório seguro = insurance_technical_reports ; faits = ../data/mirandela.json (Vale do Tua, 210–280 m ; ~45 dias/ano abaixo de 0 °C) ; freguesias = idem (30). -->
 <!-- title : Deteção de Fugas de Água em Mirandela | ROLeak e FLIR | Norte Reparos -->
 <!-- meta description : Deteção de fugas de água em Mirandela e nas 30 freguesias: ROLeak com microfone de solo, câmara térmica FLIR, fluoresceína. Deslocação 30 € ou 50 €. -->
+<!-- Sources enrichissement 2026-12-07 : Mirandela, pt.wikipedia (wikitext lu le 2026-12-07) : climat Csa, étés chauds et secs, environ 68 jours par an au-dessus de 30 °C ; rios Rabaçal et Tuela formant le Tua. -->
 
 # Deteção de fugas de água em Mirandela
 
@@ -97,6 +98,19 @@ Para o autoclismo, um truque simples: deite umas gotas de corante alimentar no d
 
 Se no fim não quiser reparar connosco, paga apenas a deslocação e as horas de procura.
 
+## Fugas na água quente
+
+Mirandela tem verões quentes e secos, com cerca de 68 dias por ano acima dos 30 °C, mas a água quente corre o ano inteiro: duche, lava-loiça, máquina. As fugas no circuito de água quente têm sinais próprios:
+
+- **o esquentador arranca sozinho** ou o termoacumulador aquece mais vezes do que devia;
+- **um ponto do chão está morno** junto a uma parede, sem aquecimento por baixo;
+- **a fatura do gás ou da eletricidade sobe** ao mesmo tempo que a da água;
+- **gotas na válvula ou nas ligações** por baixo do aparelho.
+
+O primeiro teste é simples: com todas as torneiras fechadas, o aparelho de água quente não deve ligar. Se ligar, há água quente a sair em algum lado.
+
+Para seguir um tubo de água quente dentro da parede ou do chão, usamos a câmara térmica FLIR E96: o tubo aparece mais quente do que a parede à volta, e a fuga mostra uma mancha de calor que se espalha. Confirmamos com o detetor de humidade antes de abrir. Se a fuga for no próprio aparelho, a nossa equipa realiza intervenções em esquentadores elétricos e a gás, com a habilitação necessária.
+
 ## Freguesias do concelho
 
 Abambres · Abreiro · Aguieiras · Alvites · Avantos e Romeu · Avidagos, Navalho e Pereira · Barcel, Marmelos e Valverde da Gestosa · Bouça · Cabanelas · Caravelas · Carvalhais · Cedães · Cobro · Fradizela · Franco e Vila Boa · Frechas · Freixeda e Vila Verde · Lamas de Orelhão · Mascarenhas · Mirandela · Múrias · Passos · São Pedro Velho · São Salvador · Suçães · Torre de Dona Chama · Vale de Asnes · Vale de Gouvinhas · Vale de Salgueiro · Vale de Telhas
@@ -140,6 +154,6 @@ Não prometemos minutos. Ao telefone dizemos-lhe com franqueza quando conseguimo
 
 ## Deteção de fugas perto de Mirandela
 
-[Macedo de Cavaleiros](/canalizador-fuga-agua-macedo-de-cavaleiros) · [Vila Flor](/canalizador-fuga-agua-vila-flor) · [Murça](/canalizador-fuga-agua-murca) · [Valpaços](/canalizador-fuga-agua-valpacos)
+[Macedo de Cavaleiros](/canalizador-fuga-agua-macedo-de-cavaleiros) · [Vila Flor](/concelhos/vila-flor) · [Murça](/canalizador-fuga-agua-murca) · [Valpaços](/concelhos/valpacos)
 
 [Ligar 928 484 451](tel:+351928484451) · [WhatsApp](https://wa.me/351928484451)

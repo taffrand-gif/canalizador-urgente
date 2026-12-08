@@ -1,6 +1,7 @@
 <!-- BROUILLON — pilote CU services lot 2. Réécrit /canalizador-desentupimento-mirandela (même URL). Sources : prix = 20-BUSINESS-FACTS.json pricing ; équipement = equipment.plumbing_only + high_pressure_scope_2026_11_02 ; faits = ../data/mirandela.json (Vale do Tua, 210–280 m ; invernos frios e mais chuvosos, cerca de 45 dias/ano abaixo de 0 °C : wikitext) ; freguesias = idem (30). -->
 <!-- title : Desentupimentos em Mirandela 24h | Preços publicados | Norte Reparos -->
 <!-- meta description : Desentupimentos em Mirandela e nas 30 freguesias: sanita, esgoto, cozinha, caixa de esgoto. Ridgid K9-102 e câmara de inspeção. Deslocação 30 € ou 50 €. -->
+<!-- Sources enrichissement 2026-12-07 : Mirandela, pt.wikipedia (wikitext lu le 2026-12-07) : climat méditerranéen Csa, étés chauds et secs, environ 68 jours par an au-dessus de 30 °C ; municipe traversé par les rios Rabaçal et Tuela qui y forment le rio Tua. -->
 
 # Desentupimentos em Mirandela
 
@@ -91,6 +92,20 @@ Com estas respostas, confirmamos o preço da deslocação e da hora e dizemos-lh
 - No outono, limpe caleiras e ralos do pátio antes das primeiras chuvas.
 - Se uma casa fica fechada meses, deixe água nos sifões e volte a enchê-los ao regressar.
 
+## Calor de verão e cheiro a esgoto
+
+Mirandela tem um clima mediterrânico de verões quentes e secos: em média, cerca de 68 dias por ano passam dos 30 °C. O município é atravessado pelos rios Rabaçal e Tuela, que aqui formam o rio Tua.
+
+Com calor, os problemas de esgoto mudam de cara. Em vez de água a transbordar, aparece o cheiro:
+
+- **casas de banho pouco usadas**: com calor, a água do sifão evapora mais depressa e deixa passar o ar do esgoto;
+- **ralos de pátio e de terraço** sem água a correr durante semanas, onde se juntam terra e folhas secas;
+- **lava-loiça com mau cheiro**, por restos de comida presos no sifão que fermentam com a temperatura.
+
+Nem todo o cheiro é entupimento. Comece por deitar água em todos os ralos e sifões da casa. Se o cheiro voltar no mesmo dia, ou se a água escoar devagar, pode haver uma obstrução ou um problema de ventilação do esgoto. Nesse caso, a câmara endoscópica mostra o que está dentro do tubo antes de se decidir abrir.
+
+Se vai sair de casa várias semanas no verão, feche as tampas das sanitas e deixe água em cada ralo. Quando voltar, deixe correr água em cada ponto antes de ligar as máquinas.
+
 ## As 30 freguesias de Mirandela
 
 Abambres · Abreiro · Aguieiras · Alvites · Avantos e Romeu · Avidagos, Navalho e Pereira · Barcel, Marmelos e Valverde da Gestosa · Bouça · Cabanelas · Caravelas · Carvalhais · Cedães · Cobro · Fradizela · Franco e Vila Boa · Frechas · Freixeda e Vila Verde · Lamas de Orelhão · Mascarenhas · Mirandela · Múrias · Passos · São Pedro Velho · São Salvador · Suçães · Torre de Dona Chama · Vale de Asnes · Vale de Gouvinhas · Vale de Salgueiro · Vale de Telhas
@@ -137,6 +152,6 @@ Não prometemos minutos. Ao telefone dizemos-lhe com franqueza quando conseguimo
 
 ## Desentupimentos perto de Mirandela
 
-[Macedo de Cavaleiros](/canalizador-desentupimento-macedo-de-cavaleiros) · [Vila Flor](/canalizador-desentupimento-vila-flor) · [Murça](/canalizador-desentupimento-murca) · [Valpaços](/canalizador-desentupimento-valpacos)
+[Macedo de Cavaleiros](/canalizador-desentupimento-macedo-de-cavaleiros) · [Vila Flor](/concelhos/vila-flor) · [Murça](/canalizador-desentupimento-murca) · [Valpaços](/canalizador-desentupimento-valpacos)
 
 [Ligar 928 484 451](tel:+351928484451) · [WhatsApp](https://wa.me/351928484451)

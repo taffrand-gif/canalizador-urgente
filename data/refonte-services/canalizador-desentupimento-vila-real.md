@@ -1,6 +1,7 @@
 <!-- BROUILLON — pilote CU services lot 2. Réécrit /canalizador-desentupimento-vila-real (même URL). Sources : prix = 20-BUSINESS-FACTS.json pricing ; équipement = equipment.plumbing_only + high_pressure_scope_2026_11_02 ; faits = ../data/vila-real.json (planalto a cerca de 450 m ; Serras do Alvão e do Marão ; comum nevar pelo menos uma vez por ano acima de 600 m : wikitext) ; freguesias = idem (20). -->
 <!-- title : Desentupimentos em Vila Real 24h | Preços publicados | Norte Reparos -->
 <!-- meta description : Desentupimentos em Vila Real e nas 20 freguesias: sanita, esgoto, cozinha, prédios e moradias. Ridgid K9-102 e câmara de inspeção. Deslocação 30 € ou 50 €. -->
+<!-- Sources enrichissement 2026-12-07 : Vila_Real, pt.wikipedia (wikitext lu le 2026-12-07) : climat méditerranéen Csb, température moyenne annuelle 13,3 °C, précipitation annuelle cumulée supérieure à 1000 mm ; partie ancienne (Vila Velha) sur le promontoire formé par la confluence des rios Corgo et Cabril. -->
 
 # Desentupimentos em Vila Real
 
@@ -95,6 +96,18 @@ Entregamos orçamento e fatura com a descrição do trabalho, o que facilita a d
 
 Tratar cedo é mais simples e mais barato do que esperar pelo transbordo.
 
+## Mais de 1000 mm de chuva por ano
+
+Vila Real tem um clima mediterrânico de verão moderadamente quente, com uma temperatura média anual de 13,3 °C e mais de 1000 mm de chuva por ano. A parte mais antiga da cidade, a Vila Velha, assenta no promontório formado pela confluência dos rios Corgo e Cabril.
+
+Com tanta chuva, a água dos telhados e dos pátios é uma parte importante do trabalho dos esgotos. Em muitas casas mais antigas, caleiras, tubos de queda e ralos de pátio descarregam na mesma caixa que recebe o esgoto da casa. Quando essa caixa ou o tubo de saída estão parcialmente obstruídos, cada chuvada forte põe à prova a canalização:
+
+- **água a subir no ralo do chão** da cozinha ou da lavandaria enquanto chove;
+- **caixa do quintal a transbordar** só nos dias de chuva;
+- **gorgolejo na sanita** quando a água do telhado entra na rede.
+
+Se o problema só aparece com chuva, diga-nos ao telefone: ajuda a perceber se o bloqueio está na caixa, no tubo de saída ou na ligação ao coletor. No local, a câmara endoscópica mostra o interior do tubo e o orçamento escrito explica o que há a desentupir ou a corrigir. Separar as águas pluviais do esgoto é uma obra que fica sempre sob orçamento.
+
 ## As 20 freguesias de Vila Real
 
 Abaças · Adoufe e Vilarinho de Samardã · Andrães · Arroios · Borbela e Lamas de Olo · Campeã · Constantim e Vale de Nogueiras · Folhadela · Guiães · Lordelo · Mateus · Mondrões · Mouçós e Lamares · Nogueira e Ermida · Parada de Cunhos · Pena, Quintã e Vila Cova · São Tomé do Castelo e Justes · Torgueda · Vila Marim · Vila Real
@@ -141,6 +154,6 @@ Não prometemos minutos. Ao telefone dizemos-lhe com franqueza quando conseguimo
 
 ## Desentupimentos perto de Vila Real
 
-[Sabrosa](/canalizador-desentupimento-sabrosa) · [Peso da Régua](/canalizador-desentupimento-peso-da-regua) · [Santa Marta de Penaguião](/canalizador-desentupimento-santa-marta-de-penaguiao) · [Vila Pouca de Aguiar](/canalizador-desentupimento-vila-pouca-de-aguiar)
+[Sabrosa](/canalizador-desentupimento-sabrosa) · [Peso da Régua](/canalizador-desentupimento-peso-da-regua) · [Santa Marta de Penaguião](/concelhos/santa-marta-de-penaguiao) · [Vila Pouca de Aguiar](/canalizador-desentupimento-vila-pouca-de-aguiar)
 
 [Ligar 928 484 451](tel:+351928484451) · [WhatsApp](https://wa.me/351928484451)
