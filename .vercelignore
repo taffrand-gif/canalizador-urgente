@@ -66,3 +66,8 @@ blog/*.md
 # publicDir sur ce site : le dossier n'est jamais servi. Les URL ayant un équivalent
 # réel sont redirigées en 301 dans vercel.json ; les autres répondent 404.
 /public/
+
+# 2026-12-08 : DELETE-MANIFEST.json est un manifeste interne de suppression
+# (raison, exclusions, chemins). Il répondait 200 en production. Gardé dans
+# le dépôt comme trace, jamais servi.
+/DELETE-MANIFEST.json
