@@ -71,3 +71,9 @@ blog/*.md
 # (raison, exclusions, chemins). Il répondait 200 en production. Gardé dans
 # le dépôt comme trace, jamais servi.
 /DELETE-MANIFEST.json
+
+# 2026-12-08 : vercel-ignore.sh est le script de l'Ignored Build Step
+# (ignoreCommand dans vercel.json). Il répondait 200 en production avec son
+# code source. Gardé dans le dépôt pour ignoreCommand, jamais servi. Un
+# statusCode 404 dans `redirects` gardait le corps du fichier (3 643 octets).
+/vercel-ignore.sh
