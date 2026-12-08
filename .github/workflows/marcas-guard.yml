@@ -23,3 +23,9 @@ jobs:
       # it is replayed locally by the done-gate and by ~/agents/norte-guards/check_marcas_cu.py --regen.
       - name: After regeneration of service pages (2 passes)
         run: python3 -I .github/scripts/check_marcas_cu.py . --regen --only services
+      # Concelhos generator: only reads pricing from 20-BUSINESS-FACTS.json. CI uses a stub with
+      # placeholder amounts (0), never the real prices: the check is about brands, not prices.
+      - name: After regeneration of concelhos pages (2 passes, pricing stub)
+        run: |
+          echo '{"pricing":{"weekday_day":{"travel_eur":0,"labor_eur_per_hour":0},"night_weekend_holiday":{"travel_eur":0,"labor_eur_per_hour":0}}}' > "$RUNNER_TEMP/facts-stub.json"
+          python3 -I .github/scripts/check_marcas_cu.py . --regen --only concelhos --facts "$RUNNER_TEMP/facts-stub.json"
