@@ -106,7 +106,7 @@ $css
 <div class="hero"><div class="wrap">
 <p class="kicker">Urgência de canalização · $concelho</p>
 <h1>Canalizador urgente em $name<span>$concelho, distrito de $district</span></h1>
-<p class="answer-first">A Norte Reparos intervém em $name ($concelho), a $km km por estrada de Macedo de Cavaleiros. Linha humana 24h/24, 7 dias por semana, para fugas, entupimentos e falhas de água quente. Preço anunciado antes: 70 €/h + 30 € de deslocação em horário útil; 100 €/h + 50 € à noite, fins de semana e feriados, TTC. Orçamento escrito antes da intervenção.</p>
+<p class="answer-first">A Norte Reparos intervém em $name ($concelho). Linha humana 24h/24, 7 dias por semana, para fugas, entupimentos e falhas de água quente. Preço anunciado antes: 70 €/h + 30 € de deslocação em horário útil; 100 €/h + 50 € à noite, fins de semana e feriados, TTC. Orçamento escrito antes da intervenção.</p>
 <div class="hero-actions">
 <a class="btn btn-phone" href="tel:$phone_href" onclick="trackTelClick('$phone_href')">📞 Ligar agora</a>
 <a class="btn btn-wa" href="$wa" onclick="trackWhatsAppClick('$slug')">💬 Pedir orçamento no WhatsApp</a>
@@ -149,14 +149,13 @@ $css
 <tr><th>Edifícios clássicos (2021)</th><td>$buildings</td></tr>
 <tr><th>Código postal</th><td>$postal</td></tr>
 <tr><th>Código INE</th><td>$ine</td></tr>
-<tr><th>Distância da base</th><td>$km km por estrada</td></tr>
 </tbody></table></div>
 <p class="note">Fonte: geoapi.pt / CAOP 2021 e INE, Censos 2021. Dados publicados para identificar a freguesia; não substituem o diagnóstico no local.</p>
 </section>
 
 <section>
 <h2>Cobertura e deslocação a $name</h2>
-<p>A base operacional da Norte Reparos fica em Macedo de Cavaleiros. $name situa-se a $km km por estrada, no concelho de $concelho, distrito de $district. A disponibilidade é confirmada conforme a localização e a situação operacional; não anunciamos um tempo de chegada fixo. A zona de intervenção é definida por estrada, até 130 km da base.</p>
+<p>$name situa-se no concelho de $concelho, distrito de $district. A disponibilidade é confirmada conforme a localização e a situação operacional; não anunciamos um tempo de chegada fixo.</p>
 <p>Para pedir assistência, indique a localidade exata, o tipo de problema e, se possível, envie uma fotografia pelo WhatsApp. A confirmação da deslocação e do período tarifário é feita antes da intervenção.</p>
 </section>
 
@@ -265,7 +264,7 @@ def main():
             '@context': 'https://schema.org', '@type': 'Plumber',
             'name': 'Norte Reparos — Canalizador urgente em %s' % r['name'],
             'description': meta, 'telephone': PHONE, 'url': canonical,
-            'address': {'@type': 'PostalAddress', 'addressLocality': 'Macedo de Cavaleiros', 'addressRegion': 'Bragança', 'addressCountry': 'PT'},
+            'address': {'@type': 'PostalAddress', 'addressRegion': 'Bragança', 'addressCountry': 'PT'},
             'areaServed': {'@type': 'AdministrativeArea', 'name': r['name'], 'containedInPlace': {'@type': 'AdministrativeArea', 'name': r['concelho']}},
             'openingHoursSpecification': [{'@type': 'OpeningHoursSpecification', 'dayOfWeek': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], 'opens': '00:00', 'closes': '23:59'}],
             'priceRange': '€€', 'sameAs': SAME_AS,
@@ -319,7 +318,7 @@ def main():
         )
         block = ('<!-- FREGUESIAS:START -->\n'
                  '<h2>Freguesias do concelho de %s</h2>\n'
-                 '<p>O concelho de %s tem %d freguesias. A Norte Reparos cobre a zona por estrada, até 130 km da base em Macedo de Cavaleiros. Os nomes com ligação têm página própria; os restantes ficam como referência.</p>\n'
+                 '<p>O concelho de %s tem %d freguesias. A disponibilidade é confirmada conforme a localização e a situação operacional. Os nomes com ligação têm página própria; os restantes ficam como referência.</p>\n'
                  '<ul class="freguesias-grid" style="columns:2;column-gap:28px;list-style:none;padding:0">%s</ul>\n'
                  '<!-- FREGUESIAS:END -->\n' % (escape(c['name']), escape(c['name']), len(fregs), items))
         path = os.path.join(ROOT, 'concelhos', c['slug'] + '.html')

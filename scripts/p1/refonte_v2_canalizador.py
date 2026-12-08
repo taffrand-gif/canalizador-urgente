@@ -23,6 +23,12 @@ Usage :
   python3 scripts/p1/refonte_v2_canalizador.py --all --apply
 """
 import argparse, json, re, sys, unicodedata, hashlib, shutil
+
+# Retired 2026-12-08 (lot P0 CU): the templates below publish the operating base, road distances
+# and legacy zone pricing (Z1–Z6, 65 €/h), all forbidden by _governance/20-BUSINESS-FACTS.json.
+# Kept for history only; running it would reintroduce the leaks.
+if __name__ == "__main__":
+    sys.exit("refonte_v2_canalizador.py est retiré (P0 CU 2026-12-08) : base, distances et zones interdites.")
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent

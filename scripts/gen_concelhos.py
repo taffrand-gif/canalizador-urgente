@@ -20,21 +20,19 @@ OUT = os.path.join(REPO, "concelhos")
 BASE = "https://canalizador-urgente.pt"
 TEL = "+351 928 484 451"
 TEL_RAW = "928484451"
-HUB = "Macedo de Cavaleiros"
 INVALID_LOCALITY_MARKERS = ("Casa do Povo", "Sede da Junta", "Junta de Freguesia")
 
 def page(c, locs):
     name = c["name"]; slug = c["slug"]; district = c["district"]; zone = c["zone"]
     p = c["price"]; desloc_day = p["desloc_day"]; hour_day = p["hour_day"]
     desloc_night = p["desloc_night"]; hour_night = p["hour_night"]
-    rkm = c["route_km"]; rmin = c["route_min"]; is_hub = c.get("hub")
+    is_hub = c.get("hub")
     url = f"{BASE}/concelhos/{slug}"
 
     if is_hub:
-        dist_line = "Macedo de Cavaleiros é a nossa base de operações. A disponibilidade é confirmada conforme a localização e a situação operacional."
+        dist_line = "A disponibilidade é confirmada conforme a localização e a situação operacional."
     else:
-        dist_line = (f"A {rkm:.0f} km de {HUB} (tempo médio de viagem ~{rmin} min). "
-                     f"Deslocamo-nos a todo o concelho de {name}.")
+        dist_line = (f"Deslocamo-nos a todo o concelho de {name}.")
 
     if locs:
         items = "".join(
@@ -142,7 +140,6 @@ window.trackWhatsAppClick = function(source) {{ gtag('event', 'click_whatsapp', 
  <div class="info-box">
  <p><strong>Concelho:</strong> {name}</p>
  <p><strong>Distrito:</strong> {district}</p>
- <p><strong>Distância desde {HUB}:</strong> {dist_desc(c)}</p>
  <p><strong>Deslocação:</strong> {desloc_day} € em dias úteis (9h–18h) e {desloc_night} € à noite, fins de semana e feriados</p>
  </div>
 
@@ -167,7 +164,7 @@ window.trackWhatsAppClick = function(source) {{ gtag('event', 'click_whatsapp', 
  </div>
 
  <h2>Sobre a Norte Reparos</h2>
- <p>A Norte Reparos é uma equipa de canalizadores com base em {HUB}, ao serviço do concelho de {name} e de toda a região transmontana. Atendimento 24 horas por dia, 7 dias por semana, incluindo fins de semana e feriados. Fatura com NIF e garantia do fabricante nos equipamentos e peças.</p>
+ <p>A Norte Reparos é uma equipa de canalizadores ao serviço do concelho de {name} e de toda a região transmontana. Atendimento 24 horas por dia, 7 dias por semana, incluindo fins de semana e feriados. Fatura com NIF e garantia do fabricante nos equipamentos e peças.</p>
 
  <h2>Perguntas frequentes — Canalizador em {name}</h2>
  <p><strong>Quanto tempo demoram a chegar a {name}?</strong><br>{faq_time(c)}</p>
@@ -190,13 +187,9 @@ def district_slug(d):
     s=''.join(c for c in unicodedata.normalize('NFD',d) if unicodedata.category(c)!='Mn').lower()
     return s.replace(' ','-')
 
-def dist_desc(c):
-    if c.get("hub"): return "0 km (base de operações)"
-    return f"{c['route_km']:.0f} km por estrada (~{c['route_min']} min)"
-
 def faq_time(c):
     if c.get("hub"):
-        return "Macedo de Cavaleiros é a nossa base. A janela de atendimento é confirmada por telefone."
+        return "A janela de atendimento é confirmada por telefone."
     return "A janela de atendimento é confirmada por telefone conforme a disponibilidade operacional. Para emergências, ligue diretamente."
 
 def main():
