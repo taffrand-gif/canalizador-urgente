@@ -125,7 +125,6 @@ LOCAL_DETAIL_POOL = [
     "Os contadores antigos estão frequentemente instalados em nichos exteriores sem isolamento, expostos à geada e ao calor.",
     "As válvulas de corte geral instaladas antes de 1990 são de modelo esférico e tendem a prender quando pouco manuseadas.",
     "Os autoclismos exteriores pendurados nas traseiras usam mecanismo de bóia e têm elevada probabilidade de gotejar.",
-    "Os esquentadores a gás butano ou natural mais comuns na região são modelos Ventura ou Junkers com câmara de combustão aberta.",
     "As tubagens de distribuição interior são maioritariamente em cobre de 15 ou 22 mm, com uniões por soldadura ou por acessórios roscados.",
     "Os ralos exteriores em caleiras de betão entopem com facilidade durante o Outono, sobretudo em zonas com sobreiros e azinheiras.",
     "As fossas séticas em aldeias sem rede de saneamento são frequentemente de dois compartimentos e exigem limpeza bienal.",
