@@ -1,0 +1,25 @@
+name: Marcas guard
+# Blocks a pull request that puts unconfirmed material brands back on served pages.
+# Runs the scan on the PR tree, then reruns the active generators twice in a copy and scans again.
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  marcas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Positive witness
+        run: python3 -I .github/scripts/check_marcas_cu.py --witness
+      - name: Served pages
+        run: python3 -I .github/scripts/check_marcas_cu.py .
+      # gen_concelhos_refonte.py needs _governance/20-BUSINESS-FACTS.json, which is not on GitHub:
+      # it is replayed locally by the done-gate and by ~/agents/norte-guards/check_marcas_cu.py --regen.
+      - name: After regeneration of service pages (2 passes)
+        run: python3 -I .github/scripts/check_marcas_cu.py . --regen --only services
