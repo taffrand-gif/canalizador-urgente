@@ -4440,5 +4440,5 @@
       "destination": "/"
     }
   ],
-  "ignoreCommand": "if s=$(git show HEAD:vercel-ignore.sh) && bash -c \"$s\"; then exit 0; else exit 1; fi"
+  "ignoreCommand": "if bash ./vercel-ignore.sh; then exit 0; else exit 1; fi"
 }
