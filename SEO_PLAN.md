@@ -158,7 +158,7 @@
 3. Artisan local identifiable : "fala sempre com a mesma pessoa, não um call center"
 4. Honnêteté / diagnostic transparent
 5. Traçabilité : facture NIF, seguro RC
-6. Équipement EXACT : Ridgid K9-102, ROLeak Aqua 3Plus, FLIR, câmara 30m
+6. Équipement EXACT : Ridgid K9-102, ROLeak Aqua 3Plus, FLIR, câmara 70m
 7. Marques : Grohe, Sanitana (véridiques)
 8. FAQ honnête
 9. Zones d'intervention

@@ -1,6 +1,6 @@
 <!-- BROUILLON — pilote CU services. Réécrit l'URL existante /canalizador-desentupimento-braganca (même URL, index aujourd'hui, 1 impression GSC en 90 j). Non publié.
 Sources : prix = 20-BUSINESS-FACTS.json pricing ; équipement = equipment.plumbing_only (Ridgid K9-102, câmara endoscópica) + high_pressure_scope_2026_11_02 (formulation autorisée, canalisations seulement, jamais fossa) ; climat = ../data/braganca.json (wikitext pt.wikipedia, -17,5 °C IPB fév. 1983) ; freguesias = ../data/braganca.json ; expérience = experience.allowed_wording_pt_pt.
-Retiré de la page actuelle : « fossa sética » (service exclu), « hidrojato » associé, « -10 °C en janvier » (sans source), « câmara de inspeção 30 m » (spec non confirmée), emojis dans title/H1. -->
+Retiré de la page actuelle : « fossa sética » (service exclu), « hidrojato » associé, « -10 °C en janvier » (sans source), « câmara de inspeção 70 m » (spec non confirmée), emojis dans title/H1. -->
 <!-- title : Desentupimentos em Bragança 24h | Preços publicados | Norte Reparos -->
 <!-- meta description : Desentupimentos em Bragança e nas 39 freguesias: sanita, esgoto, lava-loiça, ralo. Máquina Ridgid K9-102 e câmara de inspeção. Deslocação 30 € ou 50 €. -->
 <!-- Sources enrichissement 2026-12-07 : Bragança_(Portugal), pt.wikipedia (wikitext lu le 2026-12-07) : été morne et sec, pluie d'été surtout par trovoadas de fim de tarde ; ville traversée par le rio Fervença (serra de Nogueira -> Sabor, réf. Infopédia). -->
