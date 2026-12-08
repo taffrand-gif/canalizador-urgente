@@ -72,6 +72,12 @@ blog/*.md
 # le dépôt comme trace, jamais servi.
 /DELETE-MANIFEST.json
 
+# 2026-12-08 : scope-manifest.json et scope-manifest-render.json sont des
+# manifestes internes de lots (invariants avant/après, anciennes formulations).
+# Ils répondaient 200 en production. Gardés dans le dépôt comme trace, jamais servis.
+/scope-manifest.json
+/scope-manifest-render.json
+
 # 2026-12-08 : vercel-ignore.sh est le script de l'Ignored Build Step
 # (ignoreCommand dans vercel.json). Il répondait 200 en production avec son
 # code source. Gardé dans le dépôt pour ignoreCommand, jamais servi. Un

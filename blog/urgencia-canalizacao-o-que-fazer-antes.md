@@ -78,7 +78,7 @@ Urgência de canalização requer ação imediata mas CALMA. Este guia explica o
 5. **Contacto:** Telemóvel para SMS confirmação
 
 **Recebe imediatamente:**
-- Tempo estimado chegada (15-90 min)
+- Janela de chegada confirmada por telefone
 - Instruções específicas
 - SMS confirmação
 
@@ -602,7 +602,7 @@ Balde (se urgência extrema).
 ## Perguntas Frequentes
 
 ### 1. Quanto tempo canalizador demora chegar?
-**conforme zona** conforme localização. Bragança: 15-40 min. Zonas afastadas: até 90 min. Tempo exato informado na chamada.
+**conforme zona** conforme localização. A janela de chegada é confirmada por telefone e depende da situação operacional.
 
 ### 2. Posso sair casa enquanto espero?
 **Não recomendado.** Canalizador precisa acesso e aprovação orçamento. Se sair: deixar chaves vizinho e avisar.

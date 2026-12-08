@@ -3,7 +3,7 @@
 """refonte_v2_canalizador.py — WAVE-2 CU : refonte 5 sections data-driven + variantes linguistiques.
 
 Inspiré du pattern EU (commit f6aef43d sur eletricista-urgente).
-Adapté vocabulaire canalização (Ridgid, ROLeak, Câmara 30m — équipement canonique AGENTS.md §12).
+Adapté vocabulaire canalização (Ridgid, ROLeak, Câmara 70m — équipement canonique AGENTS.md §12).
 Sections refondues : info-box (Z + prix), paragraphe intro, services list, FAQ, "Sobre" block.
 
 Stratégie V2 (variation linguistique) :
@@ -15,7 +15,7 @@ Stratégie V2 (variation linguistique) :
 Contraintes (R11/R12/SPEC §1/§5) :
   - Tarif verrouillé : 65€/h canal, Z1=15, Z2=25, Z3=35, Z4=45, Z5=55, Z6=65, majo +50%
   - Pas d'invention : pas de "ferro galvanizado" non vérifié, pas de "construções antigas" non source
-  - Équipement canonique (AGENTS.md §12) : Ridgid K9-102, ROLeak Aqua 3Plus, câmara 30m, Fluke T6-1000
+  - Équipement canonique (AGENTS.md §12) : Ridgid K9-102, ROLeak Aqua 3Plus, câmara 70m, Fluke T6-1000
 
 Usage :
   python3 scripts/p1/refonte_v2_canalizador.py --slug macedo-de-cavaleiros --dry-run
@@ -184,7 +184,7 @@ SERVICOS_TEMPLATES = [
     '''<h2>Serviços de canalizador em {name}</h2>
  <ul>
  <li>Desentupimentos mecânicos com máquina Ridgid K9-102</li>
- <li>Inspecção de tubagem com câmara 30 m</li>
+ <li>Inspecção de tubagem com câmara 70 m</li>
  <li>Deteção acústica de fugas com ROLeak Aqua 3Plus</li>
  <li>Reparação e substituição de autoclismos, torneiras, misturadoras</li>
  <li>Esquentadores, termoacumuladores, caldeiras — diagnóstico e reparação</li>
@@ -239,7 +239,7 @@ FAQ_TEMPLATES = [
  <p style="margin-top:1rem"><strong>Como sei que o orçamento é justo?</strong><br>Publicamos a tabela tarifária no início da página; o orçamento por escrito nunca muda após acordo.</p>
  <p style="margin-top:1rem"><strong>Chegam rápido a {name}?</strong><br>{chegar}</p>
  <p style="margin-top:1rem"><strong>Fazem orçamento antes de trabalhar?</strong><br>Sim — orçamento por escrito antes de qualquer intervenção.</p>
- <p style="margin-top:1rem"><strong>Equipamento profissional em {name}?</strong><br>Ridgid K9-102 (desentupimento mecânico), câmara de inspeção 30 m, ROLeak Aqua 3Plus (deteção acústica de fugas).</p>''',
+ <p style="margin-top:1rem"><strong>Equipamento profissional em {name}?</strong><br>Ridgid K9-102 (desentupimento mecânico), câmara de inspeção 70 m, ROLeak Aqua 3Plus (deteção acústica de fugas).</p>''',
     # V2 — focus pratique
     '''<h2>FAQ Canalizador urgente {name}</h2>
  <p><strong>Quanto vou pagar pela deslocação em {name}?</strong><br>{preco_phrase}</p>
@@ -252,7 +252,7 @@ FAQ_TEMPLATES = [
  <p><strong>Tarifa publicada para {name}?</strong><br>{preco_phrase}</p>
  <p style="margin-top:1rem"><strong>Orçamento sem compromisso?</strong><br>Sim, sem custos nem obrigação. Marcado por telefone antes da deslocação.</p>
  <p style="margin-top:1rem"><strong>Qual é a janela de chegada em {name}?</strong><br>{chegar}</p>
- <p style="margin-top:1rem"><strong>Método sem destruição?</strong><br>Câmara 30 m + ROLeak Aqua 3Plus — diagnóstico sem partir paredes quando possível.</p>
+ <p style="margin-top:1rem"><strong>Método sem destruição?</strong><br>Câmara 70 m + ROLeak Aqua 3Plus — diagnóstico sem partir paredes quando possível.</p>
  <p style="margin-top:1rem"><strong>Cobertura no concelho?</strong><br>{aldeias}</p>''',
 ]
 

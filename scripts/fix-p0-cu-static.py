@@ -40,6 +40,7 @@ LEAK = re.compile(
     r"|nossa base|base operacional|base de trabalho|base em Macedo|km da base|km de Macedo|quil[óo]metros da nossa"
     r'|geoRadius|GeoCircle|GeoCoordinates|"latitude"|"longitude"|41\.538|-6\.961|130000'
     r"|708 freguesias|Deslocação Z\d"
+    r"|dist[âa]ncia ROUTE|em regra entre \d+ (?:minutos|hora)"
     r"|\b\d+(?:[.,]\d+)?\s?km\b",
     re.I,
 )
@@ -62,6 +63,11 @@ TEMPLATES = [
     (re.compile(r"situa-se a " + KM + r" por estrada, no concelho de "), "situa-se no concelho de "),
     # concelhos pages (gen_concelhos.py)
     (re.compile(r"A " + KM + r" de Macedo de Cavaleiros \(tempo médio de viagem ~\d+ min\)\. "), ""),
+    # arrival windows computed from the base (blog guide, replay of #594 commit 01ae3e2c3e)
+    (re.compile(r"O tempo de chegada depende da zona — em seguida os tempos HABITUAIS, confirmados por telefone em cada pedido:</p>\s*<ul>"
+                r"(?:\s*<li>em regra [^<]*</li>)+\s*</ul>\s*<p class=\"muted\">Estas janelas são estimativas [^<]*?"
+                r"O tempo efetivo é sempre confirmado por telefone antes da saída\. "),
+     "A janela de chegada é confirmada nesse contacto, conforme a localização e a situação operacional.</p>\n<p class=\"muted\">"),
     # numeric travel time and distance (desentupimento pages)
     (re.compile(r"Em condições normais, a deslocação na região de Trás-os-Montes é de ~\d+ minutos \(" + KM + r"\)\. "
                 r"Em horário noturno, feriado ou condições atmosféricas adversas, este tempo pode aumentar\. "), ""),
@@ -234,6 +240,8 @@ WITNESS_LEAK = [
     ("x.html", "<p>Os 7.4 km são dado da base.</p>"),
     ("x.html", '"addressLocality":"Macedo de Cavaleiros"'),
     ("x.html", "Válido para seguro e licenciamento."),
+    ("x.html", "Estas janelas são estimativas com base na distância ROUTE real a Macedo de Cavaleiros."),
+    ("x.html", "<li>em regra entre 30 minutos e 1 hora após confirmação</li>"),
 ]
 WITNESS_CLEAN = [
     ("x.html", AREA_SERVED),
@@ -251,6 +259,11 @@ WITNESS_FIX = [
     ("x.html", "<p>Janela confirmada por telefone. Os 7.4 km são dado da base.</p>"),
     ("x.html", '"address":{"@type":"PostalAddress","addressLocality":"Macedo de Cavaleiros","addressRegion":"Bragança"}'),
     ("x.html", "Sim, sempre. Fatura detalhada + orçamento por escrito quando aplicável. Válido para seguro e licenciamento."),
+    ("x.html", "<p>A nossa equipa confirma a deslocação por telefone antes de sair. O tempo de chegada depende da zona — em seguida os tempos "
+               "HABITUAIS, confirmados por telefone em cada pedido:</p>\n<ul>\n<li>em regra a equipa chega rapidamente após confirmação</li>\n"
+               "<li>em regra entre 30 minutos e 1 hora após confirmação</li>\n</ul>\n<p class=\"muted\">Estas janelas são estimativas com base "
+               "na distância ROUTE real a Macedo de Cavaleiros e tráfego habitual — não constituem um compromisso de tempo exato. O tempo "
+               "efetivo é sempre confirmado por telefone antes da saída. Não cobramos taxa de deslocação se a intervenção não avançar por nossa decisão.</p>"),
 ]
 
 

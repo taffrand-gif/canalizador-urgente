@@ -431,7 +431,7 @@ Cano rebentado é **emergência que requer ação imediata**:
 💬 **WhatsApp: [Clique aqui](https://wa.me/351928484451?text=URGÊNCIA%3A%20Cano%20rebentado!%20Preciso%20de%20ajuda%20imediata!)**
 
 ✅ **Disponível Atendemos 24h/7d, 7 dias por semana** 
-✅ **Atendemos 24h/7 dias garantida-45 minutos** 
+✅ **Atendemos 24h/7 dias — janela confirmada por telefone** 
 ✅ **Arranjo imediata** 
 ✅ **Equipamento profissional** 
 ✅ **Minimizamos danos** 
