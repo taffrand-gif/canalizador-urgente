@@ -1744,6 +1744,11 @@
   ],
   "redirects": [
     {
+      "source": "/vercel-ignore.sh",
+      "destination": "/",
+      "statusCode": 404
+    },
+    {
       "source": "/canalizador-casa-do-povo-e-sede-da-junta-de-freguesia",
       "destination": "/",
       "statusCode": 410
