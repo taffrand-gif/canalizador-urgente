@@ -18,6 +18,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'data/freguesias.json')
 CONCELHOS = os.path.join(ROOT, 'data/concelhos.json')
 BASE = 'https://canalizador-urgente.pt'
+# Editorial core (same list as curate_core_noindex.py): pages outside it are noindex.
+CORE = {l.strip().rstrip('/') for l in open(os.path.join(ROOT, 'scripts', 'core-urls-cu.txt'), encoding='utf-8') if l.strip()}
 PHONE = '+351 928 484 451'
 PHONE_HREF = '+351928484451'
 WA = 'https://wa.me/351928484451'
@@ -71,7 +73,7 @@ PAGE = Template('''<!DOCTYPE html>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>$title</title>
 <meta name="description" content="$meta">
-<meta name="robots" content="index,follow">
+<meta name="robots" content="$robots">
 <link rel="canonical" href="$canonical">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_PT">
@@ -289,6 +291,7 @@ def main():
 
         html = PAGE.substitute(
             title=escape(title), h1=escape(h1), meta=escape(meta), canonical=canonical,
+            robots='index,follow' if canonical.rstrip('/') in CORE else 'noindex, follow',
             name=escape(r['name']), concelho=escape(r['concelho']), concelho_slug=r['concelho_slug'],
             district=escape(r['district']), slug=r['slug'], base=BASE, phone=PHONE, phone_href=PHONE_HREF,
             wa=WA, cnr=CNR, km=pt_num(r['km']), area=pt_num(r.get('area_km2')), pop=pt_num(r.get('population_2021'), 0),
@@ -322,6 +325,8 @@ def main():
                  '<ul class="freguesias-grid" style="columns:2;column-gap:28px;list-style:none;padding:0">%s</ul>\n'
                  '<!-- FREGUESIAS:END -->\n' % (escape(c['name']), escape(c['name']), len(fregs), items))
         path = os.path.join(ROOT, 'concelhos', c['slug'] + '.html')
+        if os.path.exists(os.path.join(ROOT, 'data', 'refonte', c['slug'] + '.md')):
+            continue  # page held by gen_concelhos_refonte.py: it carries no freguesias block
         s = open(path, encoding='utf-8').read()
         if '<!-- FREGUESIAS:START -->' in s:
             s2 = re.sub(r'<!-- FREGUESIAS:START -->.*?<!-- FREGUESIAS:END -->\n?', block, s, flags=re.S)
@@ -344,6 +349,8 @@ def main():
             if not r.get('generate'):
                 continue
             loc = '%s/canalizador-%s' % (BASE, r['slug'])
+            if loc not in CORE:
+                continue  # non-core pages are noindex and stay out of the sitemaps
             if '<loc>%s</loc>' % loc in s:
                 continue
             entries.append('<url><loc>%s</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>\n' % loc)

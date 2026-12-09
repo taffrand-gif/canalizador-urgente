@@ -20,6 +20,9 @@ OUT = os.path.join(REPO, "concelhos")
 BASE = "https://canalizador-urgente.pt"
 TEL = "+351 928 484 451"
 TEL_RAW = "928484451"
+# Editorial core (same list as curate_core_noindex.py) and the committed RGPD banner + CTA stack.
+CORE = {l.strip().rstrip("/") for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "core-urls-cu.txt"), encoding="utf-8") if l.strip()}
+TAIL = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "partials", "cu-rgpd-cta-tail.html"), encoding="utf-8").read()
 INVALID_LOCALITY_MARKERS = ("Casa do Povo", "Sede da Junta", "Junta de Freguesia")
 
 def page(c, locs):
@@ -28,6 +31,7 @@ def page(c, locs):
     desloc_night = p["desloc_night"]; hour_night = p["hour_night"]
     is_hub = c.get("hub")
     url = f"{BASE}/concelhos/{slug}"
+    robots = "index, follow, max-image-preview:large, max-snippet:-1" if url in CORE else "noindex, follow"
 
     if is_hub:
         dist_line = "A disponibilidade é confirmada conforme a localização e a situação operacional."
@@ -89,7 +93,7 @@ gtag('consent', 'default', {{
 }});
 </script>
 <!-- /RGPD Consent Mode v2 -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-65XLQV88LM"></script>
+<!-- GA4 gtag.js : chargé seulement après consentement explicite (bandeau RGPD, applyChoice) -->
 <script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){{dataLayer.push(arguments);}}
@@ -103,7 +107,7 @@ window.trackWhatsAppClick = function(source) {{ gtag('event', 'click_whatsapp', 
  <title>🚨 Canalizador Urgente {name} 24h/7d | Norte Reparos</title>
  <meta name="description" content="{desc}">
  <link rel="canonical" href="{url}">
- <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+ <meta name="robots" content="{robots}">
  <meta property="og:title" content="Canalizador Urgente no Concelho de {name}">
  <meta property="og:description" content="{desc}">
  <meta property="og:type" content="article">
@@ -127,6 +131,7 @@ window.trackWhatsAppClick = function(source) {{ gtag('event', 'click_whatsapp', 
  .cta {{ background: #2193b0; color: white; padding: 2rem; border-radius: 8px; margin: 2rem 0; text-align: center; }}
  .cta a {{ color: white; font-weight: bold; }}
  </style>
+<script src="/call-tracking.js" defer></script>
 </head>
 <body role="document">
  <nav role="navigation" style="font-size:.85rem;color:#666;margin-bottom:1rem">
@@ -164,21 +169,21 @@ window.trackWhatsAppClick = function(source) {{ gtag('event', 'click_whatsapp', 
  </div>
 
  <h2>Sobre a Norte Reparos</h2>
- <p>A Norte Reparos é uma equipa de canalizadores ao serviço do concelho de {name} e de toda a região transmontana. Atendimento 24 horas por dia, 7 dias por semana, incluindo fins de semana e feriados. Fatura com NIF e garantia do fabricante nos equipamentos e peças.</p>
+ <p>A Norte Reparos é uma equipa de canalizadores em Trás-os-Montes, ao serviço do concelho de {name} e de toda a região transmontana. Atendimento 24 horas por dia, 7 dias por semana, incluindo fins de semana e feriados. Fatura com NIF e garantia do fabricante nos equipamentos e peças.</p>
 
  <h2>Perguntas frequentes — Canalizador em {name}</h2>
  <p><strong>Quanto tempo demoram a chegar a {name}?</strong><br>{faq_time(c)}</p>
  <p style="margin-top:1rem"><strong>Quanto custa a deslocação?</strong><br>{desloc_day} € em dias úteis (9h–18h) e {desloc_night} € à noite, fins de semana e feriados.</p>
  <p style="margin-top:1rem"><strong>Atendem de noite, fins de semana e feriados?</strong><br>Sim, 24h por dia, 7 dias por semana. Aplica-se a tarifa correspondente ao horário.</p>
- <p style="margin-top:1rem"><strong>Emitem fatura?</strong><br>Sim, fatura detalhada com NIF. Nos equipamentos e peças aplica-se a garantia do fabricante.</p>
+ <p style="margin-top:1rem"><strong>Emitem fatura?</strong><br>Sim, fatura detalhada com NIF e garantia do fabricante nos equipamentos e peças.</p>
 
  <div class="cta">
  <h2 style="color:#fff">Precisa de canalizador em {name}?</h2>
- <p>📞 <a href="tel:{TEL_RAW}">{TEL}</a></p>
+ <p>📞 <a href="tel:+351{TEL_RAW}">{TEL}</a></p>
  <p>💬 <a href="https://wa.me/351{TEL_RAW}">WhatsApp</a></p>
  <p><a href="/zonas-deslocacao.html">Zonas de deslocação</a> · <a href="/calculadora-de-preco.html">Calculadora de preço</a></p>
  </div>
-</body>
+{TAIL}</body>
 </html>
 """
 
