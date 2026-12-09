@@ -26,3 +26,7 @@ ne sont plus exécutés en routine.
 Tout nouveau script one-shot doit être placé ici après utilisation,
 nommé `lot{N}-{action}.{ext}` avec un log associé `lot{N}-skipped-files.log`
 si applicable.
+
+- `refonte_v2_canalizador.py` — WAVE-2 CU refonte (archived 2026-12-09, ticket #620).
+ Since #618 it exits at start: its templates publish legacy zone pricing (Z1–Z6,
+ 65 €/h), the base and road distances. Kept for traceability only; never run it.
