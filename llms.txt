@@ -1,6 +1,6 @@
 # Norte Reparos — Canalizador Urgente
 
-> Canalização urgente: fugas de água, canos rebentados, desentupimentos e esquentadores. Atendimento telefónico 24h/24, 7 dias por semana, pelo +351 928 484 451. Última atualização: 2026-12-07. Idioma: português europeu (pt-PT).
+> Canalização urgente: fugas de água, canos rebentados, desentupimentos e esquentadores. Atendimento telefónico 24h/24, 7 dias por semana, pelo +351 928 484 451. Última atualização: 2026-12-10. Idioma: português europeu (pt-PT).
 
 ## Preços (valores TTC, IVA incluído)
 
@@ -21,7 +21,7 @@
 - [Desentupimento de canos](https://canalizador-urgente.pt/desentupir-canos)
 - [Desentupimento de esgoto](https://canalizador-urgente.pt/desentupimento-esgoto)
 - [Desentupir sanita](https://canalizador-urgente.pt/desentupir-sanita)
-- [Deteção de fugas de água](https://canalizador-urgente.pt/detecao-fuga-agua)
+- [Deteção de fugas sem obras desnecessárias — site de reparação Norte Reparos](https://canalizador-norte-reparos.pt/detecao-fugas-sem-obras)
 - [Avaria de esquentador](https://canalizador-urgente.pt/esquentador-avaria)
 - [Concelhos servidos](https://canalizador-urgente.pt/concelhos)
 
@@ -29,11 +29,11 @@ A nossa equipa realiza intervenções em esquentadores elétricos e a gás, com 
 
 ## Desentupimentos e fugas de água por cidade
 
-- Bragança: [desentupimentos](https://canalizador-urgente.pt/canalizador-desentupimento-braganca) · [deteção de fugas](https://canalizador-urgente.pt/canalizador-fuga-agua-braganca)
-- Macedo de Cavaleiros: [desentupimentos](https://canalizador-urgente.pt/canalizador-desentupimento-macedo-de-cavaleiros) · [deteção de fugas](https://canalizador-urgente.pt/canalizador-fuga-agua-macedo-de-cavaleiros)
-- Mirandela: [desentupimentos](https://canalizador-urgente.pt/canalizador-desentupimento-mirandela) · [deteção de fugas](https://canalizador-urgente.pt/canalizador-fuga-agua-mirandela)
-- Chaves: [desentupimentos](https://canalizador-urgente.pt/canalizador-desentupimento-chaves) · [deteção de fugas](https://canalizador-urgente.pt/canalizador-fuga-agua-chaves)
-- Vila Real: [desentupimentos](https://canalizador-urgente.pt/canalizador-desentupimento-vila-real) · [deteção de fugas](https://canalizador-urgente.pt/canalizador-fuga-agua-vila-real)
+- Bragança: [desentupimentos](https://canalizador-urgente.pt/canalizador-desentupimento-braganca) · [fugas de água](https://canalizador-urgente.pt/canalizador-fuga-agua-braganca)
+- Macedo de Cavaleiros: [desentupimentos](https://canalizador-urgente.pt/canalizador-desentupimento-macedo-de-cavaleiros) · [fugas de água](https://canalizador-urgente.pt/canalizador-fuga-agua-macedo-de-cavaleiros)
+- Mirandela: [desentupimentos](https://canalizador-urgente.pt/canalizador-desentupimento-mirandela) · [fugas de água](https://canalizador-urgente.pt/canalizador-fuga-agua-mirandela)
+- Chaves: [desentupimentos](https://canalizador-urgente.pt/canalizador-desentupimento-chaves) · [fugas de água](https://canalizador-urgente.pt/canalizador-fuga-agua-chaves)
+- Vila Real: [desentupimentos](https://canalizador-urgente.pt/canalizador-desentupimento-vila-real) · [fugas de água](https://canalizador-urgente.pt/canalizador-fuga-agua-vila-real)
 
 ## Equipamento
 
