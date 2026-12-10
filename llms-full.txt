@@ -1,7 +1,7 @@
 # Norte Reparos — Canalizador Urgente (documento completo)
 
 > Informação estruturada sobre o serviço de canalização urgente publicado em canalizador-urgente.pt.
-> Última atualização: 2026-12-07 · Idioma: português europeu (pt-PT)
+> Última atualização: 2026-12-10 · Idioma: português europeu (pt-PT)
 
 Site: https://canalizador-urgente.pt
 Telefone e WhatsApp: +351 928 484 451
@@ -35,7 +35,7 @@ A janela de chegada é confirmada por telefone e depende da situação operacion
 ### Urgências 24h/7d
 - Fuga de água (deteção e reparação)
 - Cano rebentado (reparação ou substituição)
-- Entupimento (sanita, lava-loiça, esgoto, fossa séptica)
+- Entupimento (sanita, lava-loiça, esgoto)
 - Esquentador / termoacumulador avariado
 - Autoclismo ou torneira sem paragem
 
