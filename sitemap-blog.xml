@@ -2,7 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <!-- canalizador-urgente.pt sitemap-blog.xml | active=29 (PR #187 diff origin/main..origin/fix/sitemap-villages-curation) | post-merge=24 (open DRAFT/OPEN PRs) | updated 2026-08-04 -->
 
-<!-- canalizador-urgente.pt sitemap-blog.xml | active=29 (PR #187 diff origin/main..origin/fix/sitemap-villages-curation) | post-merge=25 (open DRAFT/OPEN PRs) | generated 2026-07-19 --><url><loc>https://canalizador-urgente.pt/blog/pressao-agua-zero-urgencia</loc><lastmod>2026-07-19</lastmod><priority>0.5</priority></url>
+<!-- canalizador-urgente.pt sitemap-blog.xml | active=29 (PR #187 diff origin/main..origin/fix/sitemap-villages-curation) | post-merge=25 (open DRAFT/OPEN PRs) | generated 2026-07-19 --><url><loc>https://canalizador-urgente.pt/blog</loc><lastmod>2026-12-10</lastmod><priority>0.6</priority></url>
+<url><loc>https://canalizador-urgente.pt/blog/pressao-agua-zero-urgencia</loc><lastmod>2026-07-19</lastmod><priority>0.5</priority></url>
 <url><loc>https://canalizador-urgente.pt/blog/cano-congelado-rebentou</loc><lastmod>2026-07-19</lastmod><priority>0.5</priority></url>
 <url><loc>https://canalizador-urgente.pt/blog/entupimento-caixa-esgoto</loc><lastmod>2026-07-19</lastmod><priority>0.5</priority></url>
 <url><loc>https://canalizador-urgente.pt/blog/sanita-a-transbordar-urgente</loc><lastmod>2026-07-19</lastmod><priority>0.5</priority></url>
