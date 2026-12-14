@@ -3,13 +3,13 @@
 GEO-NEUTRALISATION V2 — applique les 4 règles du CEO sur tous les .html d'un repo.
 
 Règles (ordonnées: plus spécifique d'abord):
-  R1. (Raio de )?<N> km de Macedo[s]?[ de Cavaleiros]?
+  R1. (Raio de )?<N> km de «Macedo»[s]?[ de Cavaleiros]?
         → "cobertura em toda a região de Trás-os-Montes"
-  R2. sede em Macedo[ de Cavaleiros]? | base em Macedo[ de Cavaleiros]?
-        → "sede na região de Trás-os-Montes"  / "base na região de Trás-os-Montes"
-  R3. desde Macedo[ de Cavaleiros]?  (inclut "a vinda desde Macedo...")
+  R2. sede em «Macedo»[ de Cavaleiros]? | base em «Macedo»[ de Cavaleiros]?
+        → "sede na região de Trás-os-Montes"  / "base" + " na região de Trás-os-Montes"
+  R3. desde «Macedo»[ de Cavaleiros]?  (inclut "a vinda desde «Macedo»...")
         → "na região de Trás-os-Montes"
-  R4. a vinda desde Macedo de Cavaleiros
+  R4. a vinda desde «Macedo de Cavaleiros»
         → "a vinda na região de Trás-os-Montes"  (réécriture naturelle)
 
 NB: "em Macedo de Cavaleiros" FACTUEL localité → INTACT.
@@ -32,7 +32,7 @@ RX_DESDE = re.compile(
     r'\bdesde\s+Macedo(?:\s+de\s+Cavaleiros)?\b',
     re.IGNORECASE,
 )
-# Variante explicite "a vinda desde Macedo de Cavaleiros" (CEO demande un wording)
+# Variante explicite "a vinda desde «Macedo de Cavaleiros»" (CEO demande un wording)
 RX_A_VINDA = re.compile(
     r'\ba\s+vinda\s+desde\s+Macedo(?:\s+de\s+Cavaleiros)?\b',
     re.IGNORECASE,
@@ -47,14 +47,14 @@ def transform(text: str) -> tuple[str, int]:
     text, n = RX_KM.subn("cobertura em toda a região de Trás-os-Montes", text)
     total += n
 
-    # R2: sede/base em Macedo (avant desde, pour éviter collision)
+    # R2: sede/base em «Macedo» (avant desde, pour éviter collision)
     def r2_sub(m: re.Match) -> str:
         word = m.group(1).lower()
         return f"{word} na região de Trás-os-Montes"
     text, n = RX_SEDE_BASE.subn(r2_sub, text)
     total += n
 
-    # R3-bis (phrase entière "a vinda desde Macedo"): wording naturel
+    # R3-bis (phrase entière "a vinda desde «Macedo»"): wording naturel
     def r3b_sub(m: re.Match) -> str:
         return "a deslocação na região de Trás-os-Montes"
     text, n = RX_A_VINDA.subn(r3b_sub, text)

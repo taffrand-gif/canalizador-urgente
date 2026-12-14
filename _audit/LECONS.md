@@ -182,7 +182,7 @@ ls -la robots.txt public/robots.txt 2>/dev/null
 
 ## Leçon #411b (16/07 2026) — `apply_section()` double-anchor bug
 
-**Contexte** : script `p1_hub_render_v2.py` (Wave-2 refonte V2). Pendant les tests sur Chaves, l'application de l'infobox faisait disparaître le paragraphe intro `A 75 km de Macedo de Cavaleiros...`.
+**Contexte** : script `p1_hub_render_v2.py` (Wave-2 refonte V2). Pendant les tests sur Chaves, l'application de l'infobox faisait disparaître le paragraphe intro `A 75 km de «Macedo de Cavaleiros»...`.
 
 **Cause** : `apply_section(html, replacement, anchor_open_re, anchor_close_re)` doublait `</div>` quand le pattern open_re incluait déjà `.*?</div>` :
 ```python
@@ -519,7 +519,7 @@ ls -la robots.txt public/robots.txt 2>/dev/null
 
 ## Leçon #411b (16/07 2026) — `apply_section()` double-anchor bug
 
-**Contexte** : script `p1_hub_render_v2.py` (Wave-2 refonte V2). Pendant les tests sur Chaves, l'application de l'infobox faisait disparaître le paragraphe intro `A 75 km de Macedo de Cavaleiros...`.
+**Contexte** : script `p1_hub_render_v2.py` (Wave-2 refonte V2). Pendant les tests sur Chaves, l'application de l'infobox faisait disparaître le paragraphe intro `A 75 km de «Macedo de Cavaleiros»...`.
 
 **Cause** : `apply_section(html, replacement, anchor_open_re, anchor_close_re)` doublait `</div>` quand le pattern open_re incluait déjà `.*?</div>` :
 ```python

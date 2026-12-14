@@ -154,7 +154,7 @@ SLUG_ALIASES = {
 }
 
 # OUT_OF_AREA (P0.5B / D6) : localites du district Guarda, hors zone service
-# Norte Reparos (~130 km autour de Macedo de Cavaleiros). NE PAS PATCHER en
+# Norte Reparos (~130 km autour de la base). NE PAS PATCHER en
 # zone, mais lister pour Filipe (decision business).
 OUT_OF_AREA_LOCALIDADES = frozenset({
     "Fornos de Algodres",
@@ -400,7 +400,7 @@ def resolve_localidade(slug: str, zonas: dict) -> tuple[object, str | None, str]
     if zone is not None:
         # 4. verif OUT_OF_AREA (Guarda) au plus tot : meme si la source
         # contient une zone pour Trancoso/Fornos, on les FLAG out_of_area
-        # car elles sont hors zone service Norte Reparos (~130 km de Macedo CV).
+        # car elles sont hors zone service Norte Reparos (~130 km de la base).
         # NE PAS PATCHER en zone, lister pour Filipe (decision business D6).
         if loc in OUT_OF_AREA_LOCALIDADES:
             return (zone, loc, "out_of_area")

@@ -144,9 +144,9 @@ def intro_unique(c: dict) -> str:
     km = c["km"]
     minutos = c["min"]
     if km == 0:
-        dist_str = "imediatamente (base operacional em Macedo de Cavaleiros, resposta 24h mais rápida da região)"
+        dist_str = "mediante confirmação por telefone"
     else:
-        dist_str = f"em {km:.0f} km (~{minutos} min de viagem desde a base em Macedo de Cavaleiros)"
+        dist_str = "mediante confirmação por telefone"
     return (
         f"Sim, atendemos desentupimento urgente em {name} 24h/7d. "
         f"Desentupir canos, entupimento de sanita, ralo ou esgoto com refluxo: "
@@ -519,7 +519,7 @@ def patch_one_page(c: dict, neighbors: list[str], enable_index: bool = False) ->
     if c["km"] > 0:
         km_phrase = ""
     else:
-        km_phrase = " (base operacional em Macedo de Cavaleiros)"
+        km_phrase = ""
     new_desc = (
         f"Desentupimento urgente em {name} ({c['district']}),{km_phrase}. "
         f"Desentupir canos, entupimento de sanita/ralo/esgoto 24h/7d. "
@@ -539,7 +539,7 @@ def patch_one_page(c: dict, neighbors: list[str], enable_index: bool = False) ->
     if c["km"] > 0:
         dist_phrase = "couverture régionale"
     else:
-        dist_phrase = "base operacional"
+        dist_phrase = "concelho servido"
     new_badge = f'class="zone-badge">📍 {name} · deslocação única 30 € ou 50 € conforme o horário · {dist_phrase}</div>'
     if m and m.group(0) != new_badge:
         content = content.replace(m.group(0), new_badge, 1)
