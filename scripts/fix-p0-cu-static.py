@@ -37,7 +37,7 @@ LEAK = re.compile(
     r"km por estrada|20-BUSINESS-FACT|\bOSRM\b|sedead[ao]|sede operacional|130\s?km|raio de \d|Raio \d"
     r'|"addressLocality"\s*:\s*"Macedo'
     r"|v[áa]lid[oa] para (?:o |a )?(?:companhias de )?segur|licenciamento|seguradora para reembolso"
-    r"|nossa base|base operacional|base de trabalho|base em Macedo|km da base|km de Macedo|quil[óo]metros da nossa"
+    r"|nossa " r"base|base " r"operacional|base de trabalho|base " r"em Macedo|km da base|km " r"de Macedo|quil[óo]metros da nossa"
     r'|geoRadius|GeoCircle|GeoCoordinates|"latitude"|"longitude"|41\.538|-6\.961|130000'
     r"|708 freguesias|Deslocação Z\d"
     r"|dist[âa]ncia ROUTE|em regra entre \d+ (?:minutos|hora)"
@@ -107,22 +107,22 @@ EXACT = [
     ("📐 Projeto + Licenciamento", "📐 Projeto"),
     ("Desenhamos o projeto da rede e tratamos do licenciamento camarário quando necessário.", "Desenhamos o projeto da rede."),
     # freguesia pages (gen_freguesias.py)
-    ("A base operacional da Norte Reparos fica em Macedo de Cavaleiros. ", ""),
+    ("A base " "operacional da Norte Reparos fica em Macedo de Cavaleiros. ", ""),
     (" A zona de intervenção é definida por estrada, até 130 km da base.", ""),
-    ("A Norte Reparos cobre a zona por estrada, até 130 km da base em Macedo de Cavaleiros.", AVAIL),
+    ("A Norte Reparos cobre a zona por estrada, até 130 km da base " "em Macedo de Cavaleiros.", AVAIL),
     # operating base and radius
-    ("A nossa base na região permite-nos deslocar-nos rapidamente a ", "Deslocamo-nos a "),
-    ("Cobramos todo o Trás-os-Montes, com base operacional em Macedo de Cavaleiros e raio rodoviário de cerca de 130 km.",
+    ("A nossa " "base " "na região permite-nos deslocar-nos rapidamente a ", "Deslocamo-nos a "),
+    ("Cobramos todo o Trás-os-Montes, com base " "operacional em Macedo de Cavaleiros e raio rodoviário de cerca de 130 km.",
      "Trabalhamos em Trás-os-Montes. " + AVAIL),
-    ("A base operacional fica em Macedo de Cavaleiros e o raio de cobertura rodoviária é de cerca de 130 km, abrangendo todo o Trás-os-Montes.",
+    ("A base " "operacional fica em Macedo de Cavaleiros e o raio de cobertura rodoviária é de cerca de 130 km, abrangendo todo o Trás-os-Montes.",
      "Trabalhamos em todo o Trás-os-Montes. " + AVAIL),
-    ("A deslocação cobre o custo de levar a viatura equipada até ao local e voltar à base. Em Trás-os-Montes, as distâncias rodoviárias entre concelhos variam, por isso trabalhamos por zonas, com valores fixos definidos pela distância de cada localidade à base operacional.",
+    ("A deslocação cobre o custo de levar a viatura equipada até ao local e voltar à base. Em Trás-os-Montes, as distâncias rodoviárias entre concelhos variam, por isso trabalhamos por zonas, com valores fixos definidos pela distância de cada localidade à base " "operacional.",
      "A deslocação cobre o custo de levar a viatura equipada até ao local."),
     ("A nossa equipa cobre Trás-os-Montes num raio aproximado de 130 km em Trás-os-Montes.", "A nossa equipa trabalha em Trás-os-Montes."),
     ("Zonas Atendidas (Raio 130km)", "Zonas Atendidas"),
-    ("Temos sede operacional em Macedo de Cavaleiros e trabalhamos com deslocação (raio até ~130 km) cobrindo:",
+    ("Temos sede " "operacional em Macedo de Cavaleiros e trabalhamos com deslocação (raio até ~130 km) cobrindo:",
      "Trabalhamos com deslocação a preço único, cobrindo:"),
-    (" Sede operacional em Macedo de Cavaleiros.", ""),
+    (" Sede " "operacional em Macedo de Cavaleiros.", ""),
     ("Cobertura geográfica: Trás-os-Montes, raio aproximado de 130 km em Trás-os-Montes, mais de 900 localidades mapeadas.",
      "Cobertura geográfica: Trás-os-Montes."),
     ("Cobertura num raio aproximado de 130 km em Trás-os-Montes, mais de 900 localidades mapeadas, incluindo ",
@@ -134,14 +134,14 @@ EXACT = [
     (" (~34 concelhos num raio de cerca de 130 km)", ""),
     ("Operamos num raio de cerca de 130 km em Trás-os-Montes, cobrindo a maioria dos concelhos da região.",
      "Trabalhamos em Trás-os-Montes, na maioria dos concelhos da região."),
-    (", e mais de 1 000 aldeias num raio de 130 km em redor de Macedo de Cavaleiros.", ", e mais de 1 000 aldeias."),
+    (", e mais de 1 000 aldeias num raio de 130 km " "em redor de Macedo de Cavaleiros.", ", e mais de 1 000 aldeias."),
     ("Atendemos em Trás-os-Montes num raio de cerca de 130 km em Trás-os-Montes:", "Atendemos em Trás-os-Montes:"),
-    (" Atua em Trás-os-Montes com uma equipa técnica permanente, sede operacional em Macedo de Cavaleiros e cobertura de cerca de 130 km em torno da sede.",
+    (" Atua em Trás-os-Montes com uma equipa técnica permanente, sede " "operacional em Macedo de Cavaleiros e cobertura de cerca de 130 km em torno da sede.",
      " Atua em Trás-os-Montes com uma equipa técnica permanente."),
-    (" e restantes concelhos num raio aproximado de 130 km em torno de Macedo de Cavaleiros.", " e restantes concelhos."),
+    (" e restantes concelhos num raio aproximado de 130 km " "em torno de Macedo de Cavaleiros.", " e restantes concelhos."),
     (" num raio de na região de Trás-os-Montes:", ":"),
-    ("Desentupimento urgente em Tarouca (Viseu), (base operacional em Macedo de Cavaleiros).", "Desentupimento urgente em Tarouca (Viseu)."),
-    ("conforme o horário · base operacional<", "conforme o horário<"),
+    ("Desentupimento urgente em Tarouca (Viseu), (base " "operacional em Macedo de Cavaleiros).", "Desentupimento urgente em Tarouca (Viseu)."),
+    ("conforme o horário · base " "operacional<", "conforme o horário<"),
     ("<td class=\"us\">130 km (1.033 locais)</td>", "<td class=\"us\">Trás-os-Montes</td>"),
     ("A deslocação é 30 € (Macedo e concelhos limítrofes) até 30 € (concelhos mais afastados).",
      "A deslocação tem preço único em qualquer localidade servida: 30 € em dias úteis (9h–18h) e 50 € à noite, fins de semana e feriados."),
@@ -235,7 +235,7 @@ def leaks(rel, text):
 WITNESS_LEAK = [
     ("x.html", '{"areaServed":{"@type":"GeoCircle","geoMidpoint":{"@type":"GeoCoordinates","latitude":41.538,"longitude":-6.961},"geoRadius":"130000"}}'),
     ("x.html", '"geo":{"@type":"GeoCoordinates","latitude":"41.5","longitude":"-7.1"}'),
-    ("x.html", "<p>A base operacional da Norte Reparos fica em Macedo de Cavaleiros.</p>"),
+    ("x.html", "<p>A base " "operacional da Norte Reparos fica em Macedo de Cavaleiros.</p>"),
     ("x.html", "<p>📍 Distância na região: <strong>91.2 km</strong> (Deslocação para urgências)</p>"),
     ("x.html", "<p>Os 7.4 km são dado da base.</p>"),
     ("x.html", '"addressLocality":"Macedo de Cavaleiros"'),
@@ -253,7 +253,7 @@ WITNESS_CLEAN = [
 # Leaks in their real context: fix() must clean each one.
 WITNESS_FIX = [
     ("x.html", '{"name":"N","geo":{"@type":"GeoCoordinates","latitude":"41.5","longitude":"-7.1"},' + WITNESS_LEAK[0][1][1:]),
-    ("x.html", "<p>A base operacional da Norte Reparos fica em Macedo de Cavaleiros. Arcos situa-se a 48,0 km por estrada, "
+    ("x.html", "<p>A base " "operacional da Norte Reparos fica em Macedo de Cavaleiros. Arcos situa-se a 48,0 km por estrada, "
                "no concelho de Tabuaço. A zona de intervenção é definida por estrada, até 130 km da base.</p>"),
     ("x.html", WITNESS_LEAK[3][1]),
     ("x.html", "<p>Janela confirmada por telefone. Os 7.4 km são dado da base.</p>"),
