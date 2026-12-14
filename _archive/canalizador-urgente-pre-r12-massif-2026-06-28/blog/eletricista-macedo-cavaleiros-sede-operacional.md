@@ -1,20 +1,20 @@
 ---
-title: "Eletricista Macedo de Cavaleiros — Sede Norte Reparos"
+title: "Eletricista Macedo de Cavaleiros — Norte Reparos"
 date: 2026-06-05
 category: local
 city: "Macedo de Cavaleiros"
-summary: "A nossa base. Resposta em minutos, não em horas. Para qualquer problema elétrico em Macedo e arredores."
+summary: "Resposta mediante confirmação por telefone. Para qualquer problema elétrico em Macedo e arredores."
 ---
 
-# Eletricista Macedo de Cavaleiros — Sede Norte Reparos
+# Eletricista Macedo de Cavaleiros — Norte Reparos
 
-A nossa base. Resposta em minutos, não em horas. Para qualquer problema elétrico em Macedo e arredores.
+Resposta mediante confirmação por telefone. Para qualquer problema elétrico em Macedo e arredores.
 
-## Sede operacional — resposta imediata
+## resposta imediata
 
-Macedo de Cavaleiros é onde temos a base. Isto significa que para qualquer emergência elétrica em Macedo — curto-circuito, disjuntor que dispara, tomada em chamas — estamos a 5-15 minutos do local. Não há 'tempo de espera para chegar' porque já estamos cá.
+Em Macedo de Cavaleiros, a janela de chegada é confirmada por telefone conforme a disponibilidade.
 
-## Zona servida a partir de Macedo
+## Zona servida
 
 Toda a região em redor de Macedo está coberta com tempos de resposta curtos. Macedo, Bornes, Podence, Vilar do Monte, Sesulfe, Castelãos, Amendoeira, Carrapatas, e todas as aldeias num raio de 30 km. Para emergências, podemos estar no local em 15-25 minutos.
 

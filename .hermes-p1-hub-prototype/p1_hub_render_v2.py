@@ -89,9 +89,9 @@ def render_p1_v3(c, village_links):
     )
 
     if route_km is None or route_km == 0:
-        context_phrase = f"a base operacional fica no próprio centro de {name} (distância 0 km) e cobre as {village_count} localidades listadas na base atual"
+        context_phrase = f"a Norte Reparos cobre as {village_count} localidades listadas na lista atual"
     else:
-        context_phrase = f"a base operacional fica a {route_km_str} do centro de {name} e cobre as {village_count} localidades listadas na base atual"
+        context_phrase = f"a Norte Reparos cobre as {village_count} localidades listadas na lista atual"
 
     villages_listed = ', '.join(village_names[:15])
     last_villages = ', '.join(village_names[15:30]) if len(village_names) > 15 else ''
