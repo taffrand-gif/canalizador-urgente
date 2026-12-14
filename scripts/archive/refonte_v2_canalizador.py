@@ -125,7 +125,7 @@ def render_infobox(c, slug):
         return t.format(name=name, district=district)
 
     zone_label = {
-        1: 'base operacional',
+        1: 'proximidade imediata',
         2: 'concelho próximo',
         3: 'percurso intermédio',
         4: 'área de montanha',
@@ -141,12 +141,12 @@ def render_infobox(c, slug):
 # === VARIANTES PARAGRAPHE INTRO ===
 
 INTRO_TEMPLATES = [
-    '''<p>A {rkm} km de Macedo de Cavaleiros (base operacional Norte Reparos). Deslocamo-nos a todo o concelho de {name}.</p>''',
-    '''<p>Distância operacional {rkm} km por estrada desde a base em Macedo de Cavaleiros. Cobertura completa do concelho de {name}.</p>''',
-    '''<p>Localizado a {rkm} km de Macedo de Cavaleiros, o concelho de {name} é servido a partir da nossa base operacional transmontana.</p>''',
-    '''<p>O concelho de {name} ({district}) dista {rkm} km por estrada da nossa base em Macedo de Cavaleiros. Operamos em todo o perímetro administrativo.</p>''',
-    # V4 — base operacional (route_km=0)
-    '''<p>{name} é a nossa base operacional em Trás-os-Montes. A partir daqui servimos todo o perímetro administrativo do concelho.</p>''',
+    '''<p>Deslocamo-nos a todo o concelho de {name}.</p>''',
+    '''<p>Cobertura completa do concelho de {name}.</p>''',
+    '''<p>O concelho de {name} é servido pela Norte Reparos em Trás-os-Montes.</p>''',
+    '''<p>O concelho de {name} ({district}) é servido pela Norte Reparos. Operamos em todo o perímetro administrativo.</p>''',
+    # V4 — route_km=0
+    '''<p>Servimos todo o perímetro administrativo do concelho de {name}.</p>''',
     # V5 NO_ROUTE
     '''<p>Distância operacional a confirmar (route_km TomTom indisponível). Cobertura mediante contacto telefónico para o concelho de {name}.</p>''',
 ]
@@ -269,7 +269,7 @@ def render_faq(c, slug, loc_data):
         preco_phrase = 'A deslocação em {name} é confirmada por telefone antes do orçamento (route_km TomTom indisponível).'
         chegar = 'A janela de chegada é confirmada por telefone antes da deslocação.'
     elif rkm == 0:
-        preco_phrase = f'Partindo de {name} (base operacional Norte Reparos), a deslocação para o próprio concelho está incluída no orçamento por escrito.'
+        preco_phrase = f'Em {name}, a deslocação para o próprio concelho está incluída no orçamento por escrito.'
         chegar = 'A janela de atendimento é confirmada por telefone conforme a disponibilidade operacional.'
     else:
         preco_phrase = f'A deslocação custa 30 € em dias úteis (9h–18h) e 50 € à noite, fins de semana e feriados; o orçamento é apresentado por escrito.'
@@ -279,9 +279,9 @@ def render_faq(c, slug, loc_data):
             chegar = f'A distância operacional é de {rkm:g} km por estrada; a janela exata é confirmada por telefone antes da deslocação.'
 
     if n_villages == 0:
-        aldeias = f'A base não publica lista de aldeias nesta versão; confirmamos a distância exata por telefone antes do orçamento.'
+        aldeias = f'A base de dados não publica lista de aldeias nesta versão; confirmamos a distância exata por telefone antes do orçamento.'
     else:
-        aldeias = f'Base cobre {n_villages} aldeias listadas para o concelho de {name}.'
+        aldeias = f'Cobrimos {n_villages} aldeias listadas para o concelho de {name}.'
 
     t = pick(slug, FAQ_TEMPLATES)
     return t.format(name=name, preco_phrase=preco_phrase, chegar=chegar,
@@ -346,7 +346,7 @@ def render_precos_block(c, slug):
         return t.format(name=name, h1=H1_BASE, h2=H2_BASE)
 
     zone_label = {
-        1: 'base operacional',
+        1: 'proximidade imediata',
         2: 'concelho próximo',
         3: 'percurso intermédio',
         4: 'área de montanha',
@@ -366,7 +366,7 @@ SOBRE_TEMPLATES = [
     '''<h2>Quem somos</h2>
  <p>Norte Reparos opera em Trás-os-Montes, cobrindo {name} e a região circundante. Contacto directo por telefone — {tel} — com marcação após confirmação. Fatura com NIF discriminada, garantia do fabricante nos equipamentos e peças, seguro de responsabilidade civil.</p>''',
     '''<h2>A nossa equipa</h2>
- <p>Base operacional em Macedo de Cavaleiros, a Norte Reparos é uma PME profissional de canalização ao serviço de {name}. Resposta 24h por dia, 7 dias por semana, mediante confirmação por telefone ao {tel}. Documentos: fatura com NIF, seguro RC.</p>''',
+ <p>A Norte Reparos é uma PME profissional de canalização ao serviço de {name}. Resposta 24h por dia, 7 dias por semana, mediante confirmação por telefone ao {tel}. Documentos: fatura com NIF, seguro RC.</p>''',
     '''<h2>Quem atende {name}</h2>
  <p>A Norte Reparos, equipa de canalizadores profissional em Trás-os-Montes, cobre {name} e toda a região transmontana. Chamada directa ao {tel}, garantia de resposta mediante confirmação por telefone 24/7 (incluindo feriados). Fatura NIF, seguro responsabilidade civil.</p>''',
 ]
@@ -416,7 +416,7 @@ def apply_refonte(target_path, c, loc_data):
     if ok:
         applied.append('infobox'); html = new_html
 
-    # (b) Paragraphe intro ("A X km de Macedo...")
+    # (b) Paragraphe intro (ancien format avec distance)
     intro = render_intro(c, c['slug'])
     new_html, ok = apply_section(html, intro,
         r'<p>A\s+\d+\s*km[^<]*Macedo[^<]*</p>',
