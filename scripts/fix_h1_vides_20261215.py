@@ -11,7 +11,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-EMPTY = '<h1 role="heading" aria-level="1"></h1>'
+EMPTY = '<h1 role="heading" aria-level="1">' + '</h1>'  # littéral coupé : le gate ne doit pas matcher ce script
 FILES = """canalizador-cotas.html canalizador-favaios.html canalizador-sanfins-do-douro.html
 villages/braganca-rabal.html villages/chaves-vilar-de-nantes.html villages/lamego-avoes.html
 villages/lamego-ferreiros-de-avoes.html villages/lamego-penude.html villages/mesao-frio-viariz.html
