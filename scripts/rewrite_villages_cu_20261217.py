@@ -24,6 +24,7 @@ RGPD_UI = "<!-- RGPD — Bandeau UI"
 PRECO = ("70 €/hora + 30 € de deslocação em dias úteis (9h–18h); "
          "100 €/hora + 50 € de deslocação à noite, aos fins de semana e feriados (valores com IVA)")
 ORC = "orçamento por escrito antes de qualquer intervenção, sem surpresas na fatura"
+RC = "<p>Seguro de responsabilidade civil profissional até 50.000 €.</p>\n"
 JANELA = "A janela de chegada é confirmada por telefone e depende da situação operacional."
 
 PROB = [
@@ -149,7 +150,7 @@ def body(c):
 <li>No local, recebe o orçamento por escrito antes de qualquer intervenção.</li>
 <li>No fim, recebe a fatura com NIF.</li>
 </ol>
-</section>
+{RC if c.get("rc") else ""}</section>
 <section style="{SEC}">
 <h2 style="color:{OR}">Perguntas frequentes — canalizador urgente em {n}</h2>
 {faqs}
