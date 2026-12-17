@@ -1,0 +1,1285 @@
+{
+ "canalizador-abacas": {
+  "name": "Abaças",
+  "page": "/canalizador-abacas",
+  "cname": "Vila Real",
+  "concelho": "/concelhos/vila-real",
+  "freg": [
+   [
+    "/canalizador-justes",
+    "Justes"
+   ],
+   [
+    "/canalizador-moucos",
+    "Mouçós"
+   ]
+  ]
+ },
+ "canalizador-adorigo": {
+  "name": "Adorigo",
+  "page": "/canalizador-adorigo",
+  "cname": "Tabuaço",
+  "concelho": "/concelhos/tabuaco",
+  "freg": [
+   [
+    "/canalizador-longa",
+    "Longa"
+   ]
+  ]
+ },
+ "canalizador-agrobom": {
+  "name": "Agrobom",
+  "page": "/canalizador-agrobom",
+  "cname": "Alfândega da Fé",
+  "concelho": "/concelhos/alfandega-da-fe",
+  "freg": [
+   [
+    "/canalizador-gouveia",
+    "Gouveia"
+   ],
+   [
+    "/canalizador-vale-pereiro",
+    "Vale Pereiro"
+   ]
+  ]
+ },
+ "canalizador-barqueiros": {
+  "name": "Barqueiros",
+  "page": "/canalizador-barqueiros",
+  "cname": "Mesão Frio",
+  "concelho": "/concelhos/mesao-frio",
+  "freg": []
+ },
+ "canalizador-bigorne": {
+  "name": "Bigorne",
+  "page": "/canalizador-bigorne",
+  "cname": "Lamego",
+  "concelho": "/concelhos/lamego",
+  "freg": [
+   [
+    "/canalizador-penude",
+    "Penude"
+   ],
+   [
+    "/canalizador-samodaes",
+    "Samodães"
+   ],
+   [
+    "/canalizador-sande",
+    "Sande"
+   ]
+  ]
+ },
+ "canalizador-bornes-de-aguiar": {
+  "name": "Bornes de Aguiar",
+  "page": "/canalizador-bornes-de-aguiar",
+  "cname": "Vila Pouca de Aguiar",
+  "concelho": "/concelhos/vila-pouca-de-aguiar",
+  "freg": [
+   [
+    "/canalizador-bragado",
+    "Bragado"
+   ],
+   [
+    "/canalizador-parada-de-monteiros",
+    "Parada de Monteiros"
+   ],
+   [
+    "/canalizador-soutelo-de-aguiar",
+    "Soutelo de Aguiar"
+   ],
+   [
+    "/canalizador-vreia-de-jales",
+    "Vreia de Jales"
+   ]
+  ]
+ },
+ "canalizador-boucoaes": {
+  "name": "Bouçoães",
+  "page": "/canalizador-boucoaes",
+  "cname": "Valpaços",
+  "concelho": "/concelhos/valpacos",
+  "freg": [
+   [
+    "/canalizador-ervoes",
+    "Ervões"
+   ],
+   [
+    "/canalizador-rio-torto",
+    "Rio Torto"
+   ],
+   [
+    "/canalizador-santiago-da-ribeira-de-alhariz",
+    "Santiago da Ribeira de Alhariz"
+   ]
+  ]
+ },
+ "canalizador-bragado": {
+  "name": "Bragado",
+  "page": "/canalizador-bragado",
+  "cname": "Vila Pouca de Aguiar",
+  "concelho": "/concelhos/vila-pouca-de-aguiar",
+  "freg": [
+   [
+    "/canalizador-bornes-de-aguiar",
+    "Bornes de Aguiar"
+   ],
+   [
+    "/canalizador-parada-de-monteiros",
+    "Parada de Monteiros"
+   ],
+   [
+    "/canalizador-soutelo-de-aguiar",
+    "Soutelo de Aguiar"
+   ],
+   [
+    "/canalizador-vreia-de-jales",
+    "Vreia de Jales"
+   ]
+  ]
+ },
+ "canalizador-caravelas": {
+  "name": "Caravelas",
+  "page": "/canalizador-caravelas",
+  "cname": "Mirandela",
+  "concelho": "/concelhos/mirandela",
+  "freg": [
+   [
+    "/canalizador-vale-de-gouvinhas",
+    "Vale de Gouvinhas"
+   ]
+  ]
+ },
+ "canalizador-carragosa": {
+  "name": "Carragosa",
+  "page": "/canalizador-carragosa",
+  "cname": "Bragança",
+  "concelho": "/concelhos/braganca",
+  "freg": [
+   [
+    "/canalizador-donai",
+    "Donai"
+   ],
+   [
+    "/canalizador-rabal",
+    "Rabal"
+   ]
+  ]
+ },
+ "canalizador-castanheiro-do-norte": {
+  "name": "Castanheiro do Norte",
+  "page": "/canalizador-castanheiro-do-norte",
+  "cname": "Carrazeda de Ansiães",
+  "concelho": "/concelhos/carrazeda-de-ansiaes",
+  "freg": []
+ },
+ "canalizador-castelo-branco": {
+  "name": "Castelo Branco",
+  "page": "/canalizador-castelo-branco",
+  "cname": "Mogadouro",
+  "concelho": "/concelhos/mogadouro",
+  "freg": [
+   [
+    "/canalizador-castro-vicente",
+    "Castro Vicente"
+   ],
+   [
+    "/canalizador-penas-roias",
+    "Penas Roias"
+   ]
+  ]
+ },
+ "canalizador-castro-vicente": {
+  "name": "Castro Vicente",
+  "page": "/canalizador-castro-vicente",
+  "cname": "Mogadouro",
+  "concelho": "/concelhos/mogadouro",
+  "freg": [
+   [
+    "/canalizador-castelo-branco",
+    "Castelo Branco"
+   ],
+   [
+    "/canalizador-penas-roias",
+    "Penas Roias"
+   ]
+  ]
+ },
+ "canalizador-cela": {
+  "name": "Cela",
+  "page": "/canalizador-cela",
+  "cname": "Chaves",
+  "concelho": "/concelhos/chaves",
+  "freg": [
+   [
+    "/canalizador-outeiro-seco",
+    "Outeiro Seco"
+   ],
+   [
+    "/canalizador-vilela-do-tamega",
+    "Vilela do Tâmega"
+   ]
+  ]
+ },
+ "canalizador-coriscada": {
+  "name": "Coriscada",
+  "page": "/canalizador-coriscada",
+  "cname": "Mêda",
+  "concelho": "/concelhos/meda",
+  "freg": [
+   [
+    "/canalizador-pai-penela",
+    "Pai Penela"
+   ]
+  ]
+ },
+ "canalizador-corujas": {
+  "name": "Corujas",
+  "page": "/canalizador-corujas",
+  "cname": null,
+  "concelho": null,
+  "freg": []
+ },
+ "canalizador-cotas": {
+  "name": "Cotas",
+  "page": "/canalizador-cotas",
+  "cname": "Alijó",
+  "concelho": "/concelhos/alijo",
+  "freg": [
+   [
+    "/canalizador-favaios",
+    "Favaios"
+   ],
+   [
+    "/canalizador-pinhao",
+    "Pinhão"
+   ],
+   [
+    "/canalizador-sanfins-do-douro",
+    "Sanfins do Douro"
+   ]
+  ]
+ },
+ "canalizador-custoias": {
+  "name": "Custóias",
+  "page": "/canalizador-custoias",
+  "cname": "Vila Nova de Foz Côa",
+  "concelho": "/concelhos/vila-nova-de-foz-coa",
+  "freg": [
+   [
+    "/canalizador-sebadelhe",
+    "Sebadelhe"
+   ],
+   [
+    "/canalizador-touca",
+    "Touça"
+   ]
+  ]
+ },
+ "canalizador-donai": {
+  "name": "Donai",
+  "page": "/canalizador-donai",
+  "cname": "Bragança",
+  "concelho": "/concelhos/braganca",
+  "freg": [
+   [
+    "/canalizador-carragosa",
+    "Carragosa"
+   ],
+   [
+    "/canalizador-rabal",
+    "Rabal"
+   ]
+  ]
+ },
+ "canalizador-edral": {
+  "name": "Edral",
+  "page": "/canalizador-edral",
+  "cname": "Vinhais",
+  "concelho": "/concelhos/vinhais",
+  "freg": [
+   [
+    "/canalizador-edrosa",
+    "Edrosa"
+   ],
+   [
+    "/canalizador-mofreita",
+    "Mofreita"
+   ],
+   [
+    "/canalizador-montouto",
+    "Montouto"
+   ],
+   [
+    "/canalizador-penhas-juntas",
+    "Penhas Juntas"
+   ],
+   [
+    "/canalizador-pinheiro-novo",
+    "Pinheiro Novo"
+   ],
+   [
+    "/canalizador-vilar-seco-de-lomba",
+    "Vilar Seco de Lomba"
+   ]
+  ]
+ },
+ "canalizador-edrosa": {
+  "name": "Edrosa",
+  "page": "/canalizador-edrosa",
+  "cname": "Vinhais",
+  "concelho": "/concelhos/vinhais",
+  "freg": [
+   [
+    "/canalizador-edral",
+    "Edral"
+   ],
+   [
+    "/canalizador-mofreita",
+    "Mofreita"
+   ],
+   [
+    "/canalizador-montouto",
+    "Montouto"
+   ],
+   [
+    "/canalizador-penhas-juntas",
+    "Penhas Juntas"
+   ],
+   [
+    "/canalizador-pinheiro-novo",
+    "Pinheiro Novo"
+   ],
+   [
+    "/canalizador-vilar-seco-de-lomba",
+    "Vilar Seco de Lomba"
+   ]
+  ]
+ },
+ "canalizador-ervoes": {
+  "name": "Ervões",
+  "page": "/canalizador-ervoes",
+  "cname": "Valpaços",
+  "concelho": "/concelhos/valpacos",
+  "freg": [
+   [
+    "/canalizador-boucoaes",
+    "Bouçoães"
+   ],
+   [
+    "/canalizador-rio-torto",
+    "Rio Torto"
+   ],
+   [
+    "/canalizador-santiago-da-ribeira-de-alhariz",
+    "Santiago da Ribeira de Alhariz"
+   ]
+  ]
+ },
+ "canalizador-favaios": {
+  "name": "Favaios",
+  "page": "/canalizador-favaios",
+  "cname": "Alijó",
+  "concelho": "/concelhos/alijo",
+  "freg": [
+   [
+    "/canalizador-cotas",
+    "Cotas"
+   ],
+   [
+    "/canalizador-pinhao",
+    "Pinhão"
+   ],
+   [
+    "/canalizador-sanfins-do-douro",
+    "Sanfins do Douro"
+   ]
+  ]
+ },
+ "canalizador-felgueiras": {
+  "name": "Felgueiras",
+  "page": "/canalizador-felgueiras",
+  "cname": "Torre de Moncorvo",
+  "concelho": "/concelhos/torre-de-moncorvo",
+  "freg": [
+   [
+    "/canalizador-horta-da-vilarica",
+    "Horta da Vilariça"
+   ],
+   [
+    "/canalizador-lousa",
+    "Lousa"
+   ],
+   [
+    "/canalizador-macores",
+    "Maçores"
+   ]
+  ]
+ },
+ "canalizador-godim": {
+  "name": "Godim",
+  "page": "/canalizador-godim",
+  "cname": "Peso da Régua",
+  "concelho": "/concelhos/peso-da-regua",
+  "freg": []
+ },
+ "canalizador-gouvaes-do-douro": {
+  "name": "Gouvães do Douro",
+  "page": "/canalizador-gouvaes-do-douro",
+  "cname": "Sabrosa",
+  "concelho": "/concelhos/sabrosa",
+  "freg": [
+   [
+    "/canalizador-gouvinhas",
+    "Gouvinhas"
+   ]
+  ]
+ },
+ "canalizador-gouveia": {
+  "name": "Gouveia",
+  "page": "/canalizador-gouveia",
+  "cname": "Alfândega da Fé",
+  "concelho": "/concelhos/alfandega-da-fe",
+  "freg": [
+   [
+    "/canalizador-agrobom",
+    "Agrobom"
+   ],
+   [
+    "/canalizador-vale-pereiro",
+    "Vale Pereiro"
+   ]
+  ]
+ },
+ "canalizador-gouviaes": {
+  "name": "Gouviães",
+  "page": "/canalizador-gouviaes",
+  "cname": "Tarouca",
+  "concelho": "/concelhos/tarouca",
+  "freg": [
+   [
+    "/canalizador-sao-joao-de-tarouca",
+    "São João de Tarouca"
+   ]
+  ]
+ },
+ "canalizador-gouvinhas": {
+  "name": "Gouvinhas",
+  "page": "/canalizador-gouvinhas",
+  "cname": "Sabrosa",
+  "concelho": "/concelhos/sabrosa",
+  "freg": [
+   [
+    "/canalizador-gouvaes-do-douro",
+    "Gouvães do Douro"
+   ]
+  ]
+ },
+ "canalizador-grijo": {
+  "name": "Grijó",
+  "page": "/canalizador-grijo",
+  "cname": null,
+  "concelho": null,
+  "freg": []
+ },
+ "canalizador-horta-da-vilarica": {
+  "name": "Horta da Vilariça",
+  "page": "/canalizador-horta-da-vilarica",
+  "cname": "Torre de Moncorvo",
+  "concelho": "/concelhos/torre-de-moncorvo",
+  "freg": [
+   [
+    "/canalizador-felgueiras",
+    "Felgueiras"
+   ],
+   [
+    "/canalizador-lousa",
+    "Lousa"
+   ],
+   [
+    "/canalizador-macores",
+    "Maçores"
+   ]
+  ]
+ },
+ "canalizador-jazente": {
+  "name": "Jazente",
+  "page": "/canalizador-jazente",
+  "cname": "Amarante",
+  "concelho": "/concelhos/amarante",
+  "freg": [
+   [
+    "/canalizador-lufrei",
+    "Lufrei"
+   ]
+  ]
+ },
+ "canalizador-justes": {
+  "name": "Justes",
+  "page": "/canalizador-justes",
+  "cname": "Vila Real",
+  "concelho": "/concelhos/vila-real",
+  "freg": [
+   [
+    "/canalizador-abacas",
+    "Abaças"
+   ],
+   [
+    "/canalizador-moucos",
+    "Mouçós"
+   ]
+  ]
+ },
+ "canalizador-lagoaca": {
+  "name": "Lagoaça",
+  "page": "/canalizador-lagoaca",
+  "cname": "Freixo de Espada à Cinta",
+  "concelho": "/concelhos/freixo-de-espada-a-cinta",
+  "freg": [
+   [
+    "/canalizador-ligares",
+    "Ligares"
+   ]
+  ]
+ },
+ "canalizador-lamas": {
+  "name": "Lamas",
+  "page": "/canalizador-lamas",
+  "cname": null,
+  "concelho": null,
+  "freg": []
+ },
+ "canalizador-ligares": {
+  "name": "Ligares",
+  "page": "/canalizador-ligares",
+  "cname": "Freixo de Espada à Cinta",
+  "concelho": "/concelhos/freixo-de-espada-a-cinta",
+  "freg": [
+   [
+    "/canalizador-lagoaca",
+    "Lagoaça"
+   ]
+  ]
+ },
+ "canalizador-longa": {
+  "name": "Longa",
+  "page": "/canalizador-longa",
+  "cname": "Tabuaço",
+  "concelho": "/concelhos/tabuaco",
+  "freg": [
+   [
+    "/canalizador-adorigo",
+    "Adorigo"
+   ]
+  ]
+ },
+ "canalizador-lousa": {
+  "name": "Lousa",
+  "page": "/canalizador-lousa",
+  "cname": "Torre de Moncorvo",
+  "concelho": "/concelhos/torre-de-moncorvo",
+  "freg": [
+   [
+    "/canalizador-felgueiras",
+    "Felgueiras"
+   ],
+   [
+    "/canalizador-horta-da-vilarica",
+    "Horta da Vilariça"
+   ],
+   [
+    "/canalizador-macores",
+    "Maçores"
+   ]
+  ]
+ },
+ "canalizador-lufrei": {
+  "name": "Lufrei",
+  "page": "/canalizador-lufrei",
+  "cname": "Amarante",
+  "concelho": "/concelhos/amarante",
+  "freg": [
+   [
+    "/canalizador-jazente",
+    "Jazente"
+   ]
+  ]
+ },
+ "canalizador-macores": {
+  "name": "Maçores",
+  "page": "/canalizador-macores",
+  "cname": "Torre de Moncorvo",
+  "concelho": "/concelhos/torre-de-moncorvo",
+  "freg": [
+   [
+    "/canalizador-felgueiras",
+    "Felgueiras"
+   ],
+   [
+    "/canalizador-horta-da-vilarica",
+    "Horta da Vilariça"
+   ],
+   [
+    "/canalizador-lousa",
+    "Lousa"
+   ]
+  ]
+ },
+ "canalizador-mofreita": {
+  "name": "Mofreita",
+  "page": "/canalizador-mofreita",
+  "cname": "Vinhais",
+  "concelho": "/concelhos/vinhais",
+  "freg": [
+   [
+    "/canalizador-edral",
+    "Edral"
+   ],
+   [
+    "/canalizador-edrosa",
+    "Edrosa"
+   ],
+   [
+    "/canalizador-montouto",
+    "Montouto"
+   ],
+   [
+    "/canalizador-penhas-juntas",
+    "Penhas Juntas"
+   ],
+   [
+    "/canalizador-pinheiro-novo",
+    "Pinheiro Novo"
+   ],
+   [
+    "/canalizador-vilar-seco-de-lomba",
+    "Vilar Seco de Lomba"
+   ]
+  ]
+ },
+ "canalizador-montouto": {
+  "name": "Montouto",
+  "page": "/canalizador-montouto",
+  "cname": "Vinhais",
+  "concelho": "/concelhos/vinhais",
+  "freg": [
+   [
+    "/canalizador-edral",
+    "Edral"
+   ],
+   [
+    "/canalizador-edrosa",
+    "Edrosa"
+   ],
+   [
+    "/canalizador-mofreita",
+    "Mofreita"
+   ],
+   [
+    "/canalizador-penhas-juntas",
+    "Penhas Juntas"
+   ],
+   [
+    "/canalizador-pinheiro-novo",
+    "Pinheiro Novo"
+   ],
+   [
+    "/canalizador-vilar-seco-de-lomba",
+    "Vilar Seco de Lomba"
+   ]
+  ]
+ },
+ "canalizador-moucos": {
+  "name": "Mouçós",
+  "page": "/canalizador-moucos",
+  "cname": "Vila Real",
+  "concelho": "/concelhos/vila-real",
+  "freg": [
+   [
+    "/canalizador-abacas",
+    "Abaças"
+   ],
+   [
+    "/canalizador-justes",
+    "Justes"
+   ]
+  ]
+ },
+ "canalizador-outeiro-seco": {
+  "name": "Outeiro Seco",
+  "page": "/canalizador-outeiro-seco",
+  "cname": "Chaves",
+  "concelho": "/concelhos/chaves",
+  "freg": [
+   [
+    "/canalizador-cela",
+    "Cela"
+   ],
+   [
+    "/canalizador-vilela-do-tamega",
+    "Vilela do Tâmega"
+   ]
+  ]
+ },
+ "canalizador-pai-penela": {
+  "name": "Pai Penela",
+  "page": "/canalizador-pai-penela",
+  "cname": "Mêda",
+  "concelho": "/concelhos/meda",
+  "freg": [
+   [
+    "/canalizador-coriscada",
+    "Coriscada"
+   ]
+  ]
+ },
+ "canalizador-palacoulo": {
+  "name": "Palaçoulo",
+  "page": "/canalizador-palacoulo",
+  "cname": "Miranda do Douro",
+  "concelho": "/concelhos/miranda-do-douro",
+  "freg": [
+   [
+    "/canalizador-picote",
+    "Picote"
+   ],
+   [
+    "/canalizador-vila-cha-de-braciosa",
+    "Vila Chã de Braciosa"
+   ]
+  ]
+ },
+ "canalizador-parada-de-monteiros": {
+  "name": "Parada de Monteiros",
+  "page": "/canalizador-parada-de-monteiros",
+  "cname": "Vila Pouca de Aguiar",
+  "concelho": "/concelhos/vila-pouca-de-aguiar",
+  "freg": [
+   [
+    "/canalizador-bornes-de-aguiar",
+    "Bornes de Aguiar"
+   ],
+   [
+    "/canalizador-bragado",
+    "Bragado"
+   ],
+   [
+    "/canalizador-soutelo-de-aguiar",
+    "Soutelo de Aguiar"
+   ],
+   [
+    "/canalizador-vreia-de-jales",
+    "Vreia de Jales"
+   ]
+  ]
+ },
+ "canalizador-penas-roias": {
+  "name": "Penas Roias",
+  "page": "/canalizador-penas-roias",
+  "cname": "Mogadouro",
+  "concelho": "/concelhos/mogadouro",
+  "freg": [
+   [
+    "/canalizador-castelo-branco",
+    "Castelo Branco"
+   ],
+   [
+    "/canalizador-castro-vicente",
+    "Castro Vicente"
+   ]
+  ]
+ },
+ "canalizador-penhas-juntas": {
+  "name": "Penhas Juntas",
+  "page": "/canalizador-penhas-juntas",
+  "cname": "Vinhais",
+  "concelho": "/concelhos/vinhais",
+  "freg": [
+   [
+    "/canalizador-edral",
+    "Edral"
+   ],
+   [
+    "/canalizador-edrosa",
+    "Edrosa"
+   ],
+   [
+    "/canalizador-mofreita",
+    "Mofreita"
+   ],
+   [
+    "/canalizador-montouto",
+    "Montouto"
+   ],
+   [
+    "/canalizador-pinheiro-novo",
+    "Pinheiro Novo"
+   ],
+   [
+    "/canalizador-vilar-seco-de-lomba",
+    "Vilar Seco de Lomba"
+   ]
+  ]
+ },
+ "canalizador-penude": {
+  "name": "Penude",
+  "page": "/canalizador-penude",
+  "cname": "Lamego",
+  "concelho": "/concelhos/lamego",
+  "freg": [
+   [
+    "/canalizador-bigorne",
+    "Bigorne"
+   ],
+   [
+    "/canalizador-samodaes",
+    "Samodães"
+   ],
+   [
+    "/canalizador-sande",
+    "Sande"
+   ]
+  ]
+ },
+ "canalizador-picote": {
+  "name": "Picote",
+  "page": "/canalizador-picote",
+  "cname": "Miranda do Douro",
+  "concelho": "/concelhos/miranda-do-douro",
+  "freg": [
+   [
+    "/canalizador-palacoulo",
+    "Palaçoulo"
+   ],
+   [
+    "/canalizador-vila-cha-de-braciosa",
+    "Vila Chã de Braciosa"
+   ]
+  ]
+ },
+ "canalizador-pinhao": {
+  "name": "Pinhão",
+  "page": "/canalizador-pinhao",
+  "cname": "Alijó",
+  "concelho": "/concelhos/alijo",
+  "freg": [
+   [
+    "/canalizador-cotas",
+    "Cotas"
+   ],
+   [
+    "/canalizador-favaios",
+    "Favaios"
+   ],
+   [
+    "/canalizador-sanfins-do-douro",
+    "Sanfins do Douro"
+   ]
+  ]
+ },
+ "canalizador-pinheiro-novo": {
+  "name": "Pinheiro Novo",
+  "page": "/canalizador-pinheiro-novo",
+  "cname": "Vinhais",
+  "concelho": "/concelhos/vinhais",
+  "freg": [
+   [
+    "/canalizador-edral",
+    "Edral"
+   ],
+   [
+    "/canalizador-edrosa",
+    "Edrosa"
+   ],
+   [
+    "/canalizador-mofreita",
+    "Mofreita"
+   ],
+   [
+    "/canalizador-montouto",
+    "Montouto"
+   ],
+   [
+    "/canalizador-penhas-juntas",
+    "Penhas Juntas"
+   ],
+   [
+    "/canalizador-vilar-seco-de-lomba",
+    "Vilar Seco de Lomba"
+   ]
+  ]
+ },
+ "canalizador-rabal": {
+  "name": "Rabal",
+  "page": "/canalizador-rabal",
+  "cname": "Bragança",
+  "concelho": "/concelhos/braganca",
+  "freg": [
+   [
+    "/canalizador-carragosa",
+    "Carragosa"
+   ],
+   [
+    "/canalizador-donai",
+    "Donai"
+   ]
+  ]
+ },
+ "canalizador-rio-torto": {
+  "name": "Rio Torto",
+  "page": "/canalizador-rio-torto",
+  "cname": "Valpaços",
+  "concelho": "/concelhos/valpacos",
+  "freg": [
+   [
+    "/canalizador-boucoaes",
+    "Bouçoães"
+   ],
+   [
+    "/canalizador-ervoes",
+    "Ervões"
+   ],
+   [
+    "/canalizador-santiago-da-ribeira-de-alhariz",
+    "Santiago da Ribeira de Alhariz"
+   ]
+  ]
+ },
+ "canalizador-salselas": {
+  "name": "Salselas",
+  "page": "/canalizador-salselas",
+  "cname": null,
+  "concelho": null,
+  "freg": []
+ },
+ "canalizador-samodaes": {
+  "name": "Samodães",
+  "page": "/canalizador-samodaes",
+  "cname": "Lamego",
+  "concelho": "/concelhos/lamego",
+  "freg": [
+   [
+    "/canalizador-bigorne",
+    "Bigorne"
+   ],
+   [
+    "/canalizador-penude",
+    "Penude"
+   ],
+   [
+    "/canalizador-sande",
+    "Sande"
+   ]
+  ]
+ },
+ "canalizador-sande": {
+  "name": "Sande",
+  "page": "/canalizador-sande",
+  "cname": "Lamego",
+  "concelho": "/concelhos/lamego",
+  "freg": [
+   [
+    "/canalizador-bigorne",
+    "Bigorne"
+   ],
+   [
+    "/canalizador-penude",
+    "Penude"
+   ],
+   [
+    "/canalizador-samodaes",
+    "Samodães"
+   ]
+  ]
+ },
+ "canalizador-sanfins-do-douro": {
+  "name": "Sanfins do Douro",
+  "page": "/canalizador-sanfins-do-douro",
+  "cname": "Alijó",
+  "concelho": "/concelhos/alijo",
+  "freg": [
+   [
+    "/canalizador-cotas",
+    "Cotas"
+   ],
+   [
+    "/canalizador-favaios",
+    "Favaios"
+   ],
+   [
+    "/canalizador-pinhao",
+    "Pinhão"
+   ]
+  ]
+ },
+ "canalizador-santiago-da-ribeira-de-alhariz": {
+  "name": "Santiago da Ribeira de Alhariz",
+  "page": "/canalizador-santiago-da-ribeira-de-alhariz",
+  "cname": "Valpaços",
+  "concelho": "/concelhos/valpacos",
+  "freg": [
+   [
+    "/canalizador-boucoaes",
+    "Bouçoães"
+   ],
+   [
+    "/canalizador-ervoes",
+    "Ervões"
+   ],
+   [
+    "/canalizador-rio-torto",
+    "Rio Torto"
+   ]
+  ]
+ },
+ "canalizador-sao-joao-de-tarouca": {
+  "name": "São João de Tarouca",
+  "page": "/canalizador-sao-joao-de-tarouca",
+  "cname": "Tarouca",
+  "concelho": "/concelhos/tarouca",
+  "freg": [
+   [
+    "/canalizador-gouviaes",
+    "Gouviães"
+   ]
+  ]
+ },
+ "canalizador-sao-martinho-das-chas": {
+  "name": "São Martinho das Chãs",
+  "page": "/canalizador-sao-martinho-das-chas",
+  "cname": "Armamar",
+  "concelho": "/concelhos/armamar",
+  "freg": []
+ },
+ "canalizador-sarraquinhos": {
+  "name": "Sarraquinhos",
+  "page": "/canalizador-sarraquinhos",
+  "cname": "Montalegre",
+  "concelho": "/concelhos/montalegre",
+  "freg": [
+   [
+    "/canalizador-solveira",
+    "Solveira"
+   ]
+  ]
+ },
+ "canalizador-sebadelhe": {
+  "name": "Sebadelhe",
+  "page": "/canalizador-sebadelhe",
+  "cname": "Vila Nova de Foz Côa",
+  "concelho": "/concelhos/vila-nova-de-foz-coa",
+  "freg": [
+   [
+    "/canalizador-custoias",
+    "Custóias"
+   ],
+   [
+    "/canalizador-touca",
+    "Touça"
+   ]
+  ]
+ },
+ "canalizador-sezulfe": {
+  "name": "Sezulfe",
+  "page": "/canalizador-sezulfe",
+  "cname": null,
+  "concelho": null,
+  "freg": []
+ },
+ "canalizador-solveira": {
+  "name": "Solveira",
+  "page": "/canalizador-solveira",
+  "cname": "Montalegre",
+  "concelho": "/concelhos/montalegre",
+  "freg": [
+   [
+    "/canalizador-sarraquinhos",
+    "Sarraquinhos"
+   ]
+  ]
+ },
+ "canalizador-soutelo-de-aguiar": {
+  "name": "Soutelo de Aguiar",
+  "page": "/canalizador-soutelo-de-aguiar",
+  "cname": "Vila Pouca de Aguiar",
+  "concelho": "/concelhos/vila-pouca-de-aguiar",
+  "freg": [
+   [
+    "/canalizador-bornes-de-aguiar",
+    "Bornes de Aguiar"
+   ],
+   [
+    "/canalizador-bragado",
+    "Bragado"
+   ],
+   [
+    "/canalizador-parada-de-monteiros",
+    "Parada de Monteiros"
+   ],
+   [
+    "/canalizador-vreia-de-jales",
+    "Vreia de Jales"
+   ]
+  ]
+ },
+ "canalizador-touca": {
+  "name": "Touça",
+  "page": "/canalizador-touca",
+  "cname": "Vila Nova de Foz Côa",
+  "concelho": "/concelhos/vila-nova-de-foz-coa",
+  "freg": [
+   [
+    "/canalizador-custoias",
+    "Custóias"
+   ],
+   [
+    "/canalizador-sebadelhe",
+    "Sebadelhe"
+   ]
+  ]
+ },
+ "canalizador-vale-de-gouvinhas": {
+  "name": "Vale de Gouvinhas",
+  "page": "/canalizador-vale-de-gouvinhas",
+  "cname": "Mirandela",
+  "concelho": "/concelhos/mirandela",
+  "freg": [
+   [
+    "/canalizador-caravelas",
+    "Caravelas"
+   ]
+  ]
+ },
+ "canalizador-vale-de-prados": {
+  "name": "Vale de Prados",
+  "page": "/canalizador-vale-de-prados",
+  "cname": null,
+  "concelho": null,
+  "freg": []
+ },
+ "canalizador-vale-pereiro": {
+  "name": "Vale Pereiro",
+  "page": "/canalizador-vale-pereiro",
+  "cname": "Alfândega da Fé",
+  "concelho": "/concelhos/alfandega-da-fe",
+  "freg": [
+   [
+    "/canalizador-agrobom",
+    "Agrobom"
+   ],
+   [
+    "/canalizador-gouveia",
+    "Gouveia"
+   ]
+  ]
+ },
+ "canalizador-valongo-de-milhais": {
+  "name": "Valongo de Milhais",
+  "page": "/canalizador-valongo-de-milhais",
+  "cname": "Murça",
+  "concelho": "/concelhos/murca",
+  "freg": []
+ },
+ "canalizador-valongo-dos-azeites": {
+  "name": "Valongo dos Azeites",
+  "page": "/canalizador-valongo-dos-azeites",
+  "cname": "São João da Pesqueira",
+  "concelho": "/concelhos/sao-joao-da-pesqueira",
+  "freg": []
+ },
+ "canalizador-vila-cha-de-braciosa": {
+  "name": "Vila Chã de Braciosa",
+  "page": "/canalizador-vila-cha-de-braciosa",
+  "cname": "Miranda do Douro",
+  "concelho": "/concelhos/miranda-do-douro",
+  "freg": [
+   [
+    "/canalizador-palacoulo",
+    "Palaçoulo"
+   ],
+   [
+    "/canalizador-picote",
+    "Picote"
+   ]
+  ]
+ },
+ "canalizador-vilar-seco-de-lomba": {
+  "name": "Vilar Seco de Lomba",
+  "page": "/canalizador-vilar-seco-de-lomba",
+  "cname": "Vinhais",
+  "concelho": "/concelhos/vinhais",
+  "freg": [
+   [
+    "/canalizador-edral",
+    "Edral"
+   ],
+   [
+    "/canalizador-edrosa",
+    "Edrosa"
+   ],
+   [
+    "/canalizador-mofreita",
+    "Mofreita"
+   ],
+   [
+    "/canalizador-montouto",
+    "Montouto"
+   ],
+   [
+    "/canalizador-penhas-juntas",
+    "Penhas Juntas"
+   ],
+   [
+    "/canalizador-pinheiro-novo",
+    "Pinheiro Novo"
+   ]
+  ]
+ },
+ "canalizador-vilar-seco": {
+  "name": "Vilar Seco",
+  "page": "/canalizador-vilar-seco",
+  "cname": "Vimioso",
+  "concelho": "/concelhos/vimioso",
+  "freg": []
+ },
+ "canalizador-vilela-do-tamega": {
+  "name": "Vilela do Tâmega",
+  "page": "/canalizador-vilela-do-tamega",
+  "cname": "Chaves",
+  "concelho": "/concelhos/chaves",
+  "freg": [
+   [
+    "/canalizador-cela",
+    "Cela"
+   ],
+   [
+    "/canalizador-outeiro-seco",
+    "Outeiro Seco"
+   ]
+  ]
+ },
+ "canalizador-vreia-de-jales": {
+  "name": "Vreia de Jales",
+  "page": "/canalizador-vreia-de-jales",
+  "cname": "Vila Pouca de Aguiar",
+  "concelho": "/concelhos/vila-pouca-de-aguiar",
+  "freg": [
+   [
+    "/canalizador-bornes-de-aguiar",
+    "Bornes de Aguiar"
+   ],
+   [
+    "/canalizador-bragado",
+    "Bragado"
+   ],
+   [
+    "/canalizador-parada-de-monteiros",
+    "Parada de Monteiros"
+   ],
+   [
+    "/canalizador-soutelo-de-aguiar",
+    "Soutelo de Aguiar"
+   ]
+  ]
+ }
+}
