@@ -1,0 +1,2794 @@
+{
+ "canalizador-autoclismo-lamego": {
+  "name": "Lamego",
+  "page": "/canalizador-autoclismo-lamego",
+  "svc": "autoclismo",
+  "place": "lamego",
+  "cslug": "lamego",
+  "cname": null,
+  "conc_name": "Lamego",
+  "concelho": "/concelhos/lamego",
+  "freg": [
+   [
+    "/canalizador-bigorne",
+    "Bigorne"
+   ],
+   [
+    "/canalizador-penude",
+    "Penude"
+   ],
+   [
+    "/canalizador-samodaes",
+    "Samodães"
+   ],
+   [
+    "/canalizador-sande",
+    "Sande"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-autoclismo-lamego",
+    "autoclismo"
+   ],
+   [
+    "/canalizador-fuga-agua-lamego",
+    "fuga-agua"
+   ]
+  ]
+ },
+ "canalizador-autoclismo-mirandela": {
+  "name": "Mirandela",
+  "page": "/canalizador-autoclismo-mirandela",
+  "svc": "autoclismo",
+  "place": "mirandela",
+  "cslug": "mirandela",
+  "cname": null,
+  "conc_name": "Mirandela",
+  "concelho": "/concelhos/mirandela",
+  "freg": [
+   [
+    "/canalizador-urgente-lamas-de-orelhao",
+    "Lamas de Orelhão"
+   ],
+   [
+    "/canalizador-urgente-mirandela",
+    "Mirandela"
+   ],
+   [
+    "/canalizador-urgente-sao-salvador",
+    "São Salvador"
+   ],
+   [
+    "/canalizador-vale-de-gouvinhas",
+    "Vale de Gouvinhas"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-autoclismo-mirandela",
+    "autoclismo"
+   ],
+   [
+    "/canalizador-canalizacao-nova-mirandela",
+    "canalizacao-nova"
+   ],
+   [
+    "/canalizador-desentupimento-mirandela",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-esquentador-mirandela",
+    "esquentador"
+   ],
+   [
+    "/canalizador-fuga-agua-mirandela",
+    "fuga-agua"
+   ],
+   [
+    "/canalizador-pressao-agua-mirandela",
+    "pressao-agua"
+   ],
+   [
+    "/canalizador-urgente-mirandela",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-autoclismo-torre-de-moncorvo": {
+  "name": "Torre de Moncorvo",
+  "page": "/canalizador-autoclismo-torre-de-moncorvo",
+  "svc": "autoclismo",
+  "place": "torre-de-moncorvo",
+  "cslug": "torre-de-moncorvo",
+  "cname": null,
+  "conc_name": "Torre de Moncorvo",
+  "concelho": "/concelhos/torre-de-moncorvo",
+  "freg": [
+   [
+    "/canalizador-felgueiras",
+    "Felgueiras"
+   ],
+   [
+    "/canalizador-horta-da-vilarica",
+    "Horta da Vilariça"
+   ],
+   [
+    "/canalizador-lousa",
+    "Lousa"
+   ],
+   [
+    "/canalizador-macores",
+    "Maçores"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-autoclismo-torre-de-moncorvo",
+    "autoclismo"
+   ]
+  ]
+ },
+ "canalizador-autoclismo-vila-pouca-de-aguiar": {
+  "name": "Vila Pouca de Aguiar",
+  "page": "/canalizador-autoclismo-vila-pouca-de-aguiar",
+  "svc": "autoclismo",
+  "place": "vila-pouca-de-aguiar",
+  "cslug": "vila-pouca-de-aguiar",
+  "cname": null,
+  "conc_name": "Vila Pouca de Aguiar",
+  "concelho": "/concelhos/vila-pouca-de-aguiar",
+  "freg": [
+   [
+    "/canalizador-bornes-de-aguiar",
+    "Bornes de Aguiar"
+   ],
+   [
+    "/canalizador-bragado",
+    "Bragado"
+   ],
+   [
+    "/canalizador-parada-de-monteiros",
+    "Parada de Monteiros"
+   ],
+   [
+    "/canalizador-soutelo-de-aguiar",
+    "Soutelo de Aguiar"
+   ],
+   [
+    "/canalizador-vreia-de-jales",
+    "Vreia de Jales"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-autoclismo-vila-pouca-de-aguiar",
+    "autoclismo"
+   ],
+   [
+    "/canalizador-desentupimento-vila-pouca-de-aguiar",
+    "desentupimento"
+   ]
+  ]
+ },
+ "canalizador-autoclismo-vila-real": {
+  "name": "Vila Real",
+  "page": "/canalizador-autoclismo-vila-real",
+  "svc": "autoclismo",
+  "place": "vila-real",
+  "cslug": "vila-real",
+  "cname": null,
+  "conc_name": "Vila Real",
+  "concelho": "/concelhos/vila-real",
+  "freg": [
+   [
+    "/canalizador-abacas",
+    "Abaças"
+   ],
+   [
+    "/canalizador-urgente-andraes",
+    "Andrães"
+   ],
+   [
+    "/canalizador-justes",
+    "Justes"
+   ],
+   [
+    "/canalizador-moucos",
+    "Mouçós"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-autoclismo-vila-real",
+    "autoclismo"
+   ],
+   [
+    "/canalizador-canalizacao-nova-vila-real",
+    "canalizacao-nova"
+   ],
+   [
+    "/canalizador-desentupimento-vila-real",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-fuga-agua-vila-real",
+    "fuga-agua"
+   ]
+  ]
+ },
+ "canalizador-canalizacao-nova-braganca": {
+  "name": "Bragança",
+  "page": "/canalizador-canalizacao-nova-braganca",
+  "svc": "canalizacao-nova",
+  "place": "braganca",
+  "cslug": "braganca",
+  "cname": null,
+  "conc_name": "Bragança",
+  "concelho": "/concelhos/braganca",
+  "freg": [
+   [
+    "/canalizador-carragosa",
+    "Carragosa"
+   ],
+   [
+    "/canalizador-donai",
+    "Donai"
+   ],
+   [
+    "/canalizador-urgente-franca",
+    "França"
+   ],
+   [
+    "/canalizador-urgente-grijo-de-parada",
+    "Grijó de Parada"
+   ],
+   [
+    "/canalizador-rabal",
+    "Rabal"
+   ],
+   [
+    "/canalizador-urgente-rebordaos",
+    "Rebordãos"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-canalizacao-nova-braganca",
+    "canalizacao-nova"
+   ],
+   [
+    "/canalizador-desentupimento-braganca",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-esquentador-braganca",
+    "esquentador"
+   ],
+   [
+    "/canalizador-fuga-agua-braganca",
+    "fuga-agua"
+   ]
+  ]
+ },
+ "canalizador-canalizacao-nova-carrazeda-de-ansiaes": {
+  "name": "Carrazeda de Ansiães",
+  "page": "/canalizador-canalizacao-nova-carrazeda-de-ansiaes",
+  "svc": "canalizacao-nova",
+  "place": "carrazeda-de-ansiaes",
+  "cslug": "carrazeda-de-ansiaes",
+  "cname": null,
+  "conc_name": "Carrazeda de Ansiães",
+  "concelho": "/concelhos/carrazeda-de-ansiaes",
+  "freg": [
+   [
+    "/canalizador-castanheiro-do-norte",
+    "Castanheiro do Norte"
+   ],
+   [
+    "/canalizador-urgente-seixo-de-ansiaes",
+    "Seixo de Ansiães"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-canalizacao-nova-carrazeda-de-ansiaes",
+    "canalizacao-nova"
+   ]
+  ]
+ },
+ "canalizador-canalizacao-nova-mirandela": {
+  "name": "Mirandela",
+  "page": "/canalizador-canalizacao-nova-mirandela",
+  "svc": "canalizacao-nova",
+  "place": "mirandela",
+  "cslug": "mirandela",
+  "cname": null,
+  "conc_name": "Mirandela",
+  "concelho": "/concelhos/mirandela",
+  "freg": [
+   [
+    "/canalizador-urgente-lamas-de-orelhao",
+    "Lamas de Orelhão"
+   ],
+   [
+    "/canalizador-urgente-mirandela",
+    "Mirandela"
+   ],
+   [
+    "/canalizador-urgente-sao-salvador",
+    "São Salvador"
+   ],
+   [
+    "/canalizador-vale-de-gouvinhas",
+    "Vale de Gouvinhas"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-autoclismo-mirandela",
+    "autoclismo"
+   ],
+   [
+    "/canalizador-canalizacao-nova-mirandela",
+    "canalizacao-nova"
+   ],
+   [
+    "/canalizador-desentupimento-mirandela",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-esquentador-mirandela",
+    "esquentador"
+   ],
+   [
+    "/canalizador-fuga-agua-mirandela",
+    "fuga-agua"
+   ],
+   [
+    "/canalizador-pressao-agua-mirandela",
+    "pressao-agua"
+   ],
+   [
+    "/canalizador-urgente-mirandela",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-canalizacao-nova-montalegre": {
+  "name": "Montalegre",
+  "page": "/canalizador-canalizacao-nova-montalegre",
+  "svc": "canalizacao-nova",
+  "place": "montalegre",
+  "cslug": "montalegre",
+  "cname": null,
+  "conc_name": "Montalegre",
+  "concelho": "/concelhos/montalegre",
+  "freg": [
+   [
+    "/canalizador-sarraquinhos",
+    "Sarraquinhos"
+   ],
+   [
+    "/canalizador-solveira",
+    "Solveira"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-canalizacao-nova-montalegre",
+    "canalizacao-nova"
+   ],
+   [
+    "/canalizador-desentupimento-montalegre",
+    "desentupimento"
+   ]
+  ]
+ },
+ "canalizador-canalizacao-nova-sabrosa": {
+  "name": "Sabrosa",
+  "page": "/canalizador-canalizacao-nova-sabrosa",
+  "svc": "canalizacao-nova",
+  "place": "sabrosa",
+  "cslug": "sabrosa",
+  "cname": null,
+  "conc_name": "Sabrosa",
+  "concelho": "/concelhos/sabrosa",
+  "freg": [
+   [
+    "/canalizador-gouvinhas",
+    "Gouvinhas"
+   ],
+   [
+    "/canalizador-gouvaes-do-douro",
+    "Gouvães do Douro"
+   ],
+   [
+    "/canalizador-urgente-torre-do-pinhao",
+    "Torre do Pinhão"
+   ],
+   [
+    "/canalizador-urgente-vilarinho-de-sao-romao",
+    "Vilarinho de São Romão"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-canalizacao-nova-sabrosa",
+    "canalizacao-nova"
+   ],
+   [
+    "/canalizador-desentupimento-sabrosa",
+    "desentupimento"
+   ]
+  ]
+ },
+ "canalizador-canalizacao-nova-sao-joao-da-pesqueira": {
+  "name": "São João da Pesqueira",
+  "page": "/canalizador-canalizacao-nova-sao-joao-da-pesqueira",
+  "svc": "canalizacao-nova",
+  "place": "sao-joao-da-pesqueira",
+  "cslug": "sao-joao-da-pesqueira",
+  "cname": null,
+  "conc_name": "São João da Pesqueira",
+  "concelho": "/concelhos/sao-joao-da-pesqueira",
+  "freg": [
+   [
+    "/canalizador-valongo-dos-azeites",
+    "Valongo dos Azeites"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-canalizacao-nova-sao-joao-da-pesqueira",
+    "canalizacao-nova"
+   ],
+   [
+    "/canalizador-desentupimento-sao-joao-da-pesqueira",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-esquentador-sao-joao-da-pesqueira",
+    "esquentador"
+   ]
+  ]
+ },
+ "canalizador-canalizacao-nova-vila-real": {
+  "name": "Vila Real",
+  "page": "/canalizador-canalizacao-nova-vila-real",
+  "svc": "canalizacao-nova",
+  "place": "vila-real",
+  "cslug": "vila-real",
+  "cname": null,
+  "conc_name": "Vila Real",
+  "concelho": "/concelhos/vila-real",
+  "freg": [
+   [
+    "/canalizador-abacas",
+    "Abaças"
+   ],
+   [
+    "/canalizador-urgente-andraes",
+    "Andrães"
+   ],
+   [
+    "/canalizador-justes",
+    "Justes"
+   ],
+   [
+    "/canalizador-moucos",
+    "Mouçós"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-autoclismo-vila-real",
+    "autoclismo"
+   ],
+   [
+    "/canalizador-canalizacao-nova-vila-real",
+    "canalizacao-nova"
+   ],
+   [
+    "/canalizador-desentupimento-vila-real",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-fuga-agua-vila-real",
+    "fuga-agua"
+   ]
+  ]
+ },
+ "canalizador-desentupimento-alfandega-da-fe": {
+  "name": "Alfândega da Fé",
+  "page": "/canalizador-desentupimento-alfandega-da-fe",
+  "svc": "desentupimento",
+  "place": "alfandega-da-fe",
+  "cslug": "alfandega-da-fe",
+  "cname": null,
+  "conc_name": "Alfândega da Fé",
+  "concelho": "/concelhos/alfandega-da-fe",
+  "freg": [
+   [
+    "/canalizador-agrobom",
+    "Agrobom"
+   ],
+   [
+    "/canalizador-urgente-alfandega-da-fe",
+    "Alfândega da Fé"
+   ],
+   [
+    "/canalizador-gouveia",
+    "Gouveia"
+   ],
+   [
+    "/canalizador-vale-pereiro",
+    "Vale Pereiro"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-desentupimento-alfandega-da-fe",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-urgente-alfandega-da-fe",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-desentupimento-alijo": {
+  "name": "Alijó",
+  "page": "/canalizador-desentupimento-alijo",
+  "svc": "desentupimento",
+  "place": "alijo",
+  "cslug": "alijo",
+  "cname": null,
+  "conc_name": "Alijó",
+  "concelho": "/concelhos/alijo",
+  "freg": [
+   [
+    "/canalizador-cotas",
+    "Cotas"
+   ],
+   [
+    "/canalizador-favaios",
+    "Favaios"
+   ],
+   [
+    "/canalizador-pinhao",
+    "Pinhão"
+   ],
+   [
+    "/canalizador-sanfins-do-douro",
+    "Sanfins do Douro"
+   ],
+   [
+    "/canalizador-urgente-sao-mamede-de-ribatua",
+    "São Mamede de Ribatua"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-desentupimento-alijo",
+    "desentupimento"
+   ]
+  ]
+ },
+ "canalizador-desentupimento-boticas": {
+  "name": "Boticas",
+  "page": "/canalizador-desentupimento-boticas",
+  "svc": "desentupimento",
+  "place": "boticas",
+  "cslug": "boticas",
+  "cname": null,
+  "conc_name": "Boticas",
+  "concelho": "/concelhos/boticas",
+  "freg": [],
+  "sib": [
+   [
+    "/canalizador-desentupimento-boticas",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-torneira-boticas",
+    "torneira"
+   ]
+  ]
+ },
+ "canalizador-desentupimento-braganca": {
+  "name": "Bragança",
+  "page": "/canalizador-desentupimento-braganca",
+  "svc": "desentupimento",
+  "place": "braganca",
+  "cslug": "braganca",
+  "cname": null,
+  "conc_name": "Bragança",
+  "concelho": "/concelhos/braganca",
+  "freg": [
+   [
+    "/canalizador-carragosa",
+    "Carragosa"
+   ],
+   [
+    "/canalizador-donai",
+    "Donai"
+   ],
+   [
+    "/canalizador-urgente-franca",
+    "França"
+   ],
+   [
+    "/canalizador-urgente-grijo-de-parada",
+    "Grijó de Parada"
+   ],
+   [
+    "/canalizador-rabal",
+    "Rabal"
+   ],
+   [
+    "/canalizador-urgente-rebordaos",
+    "Rebordãos"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-canalizacao-nova-braganca",
+    "canalizacao-nova"
+   ],
+   [
+    "/canalizador-desentupimento-braganca",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-esquentador-braganca",
+    "esquentador"
+   ],
+   [
+    "/canalizador-fuga-agua-braganca",
+    "fuga-agua"
+   ]
+  ]
+ },
+ "canalizador-desentupimento-chaves": {
+  "name": "Chaves",
+  "page": "/canalizador-desentupimento-chaves",
+  "svc": "desentupimento",
+  "place": "chaves",
+  "cslug": "chaves",
+  "cname": null,
+  "conc_name": "Chaves",
+  "concelho": "/concelhos/chaves",
+  "freg": [
+   [
+    "/canalizador-urgente-santo-estevao",
+    "Santo Estêvão"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-desentupimento-chaves",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-fuga-agua-chaves",
+    "fuga-agua"
+   ],
+   [
+    "/canalizador-pressao-agua-chaves",
+    "pressao-agua"
+   ]
+  ]
+ },
+ "canalizador-desentupimento-macedo-de-cavaleiros": {
+  "name": "Macedo de Cavaleiros",
+  "page": "/canalizador-desentupimento-macedo-de-cavaleiros",
+  "svc": "desentupimento",
+  "place": "macedo-de-cavaleiros",
+  "cslug": "macedo-de-cavaleiros",
+  "cname": null,
+  "conc_name": "Macedo de Cavaleiros",
+  "concelho": "/concelhos/macedo-de-cavaleiros",
+  "freg": [],
+  "sib": [
+   [
+    "/canalizador-desentupimento-macedo-de-cavaleiros",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-fuga-agua-macedo-de-cavaleiros",
+    "fuga-agua"
+   ],
+   [
+    "/canalizador-pressao-agua-macedo-de-cavaleiros",
+    "pressao-agua"
+   ]
+  ]
+ },
+ "canalizador-desentupimento-mirandela": {
+  "name": "Mirandela",
+  "page": "/canalizador-desentupimento-mirandela",
+  "svc": "desentupimento",
+  "place": "mirandela",
+  "cslug": "mirandela",
+  "cname": null,
+  "conc_name": "Mirandela",
+  "concelho": "/concelhos/mirandela",
+  "freg": [
+   [
+    "/canalizador-urgente-lamas-de-orelhao",
+    "Lamas de Orelhão"
+   ],
+   [
+    "/canalizador-urgente-mirandela",
+    "Mirandela"
+   ],
+   [
+    "/canalizador-urgente-sao-salvador",
+    "São Salvador"
+   ],
+   [
+    "/canalizador-vale-de-gouvinhas",
+    "Vale de Gouvinhas"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-autoclismo-mirandela",
+    "autoclismo"
+   ],
+   [
+    "/canalizador-canalizacao-nova-mirandela",
+    "canalizacao-nova"
+   ],
+   [
+    "/canalizador-desentupimento-mirandela",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-esquentador-mirandela",
+    "esquentador"
+   ],
+   [
+    "/canalizador-fuga-agua-mirandela",
+    "fuga-agua"
+   ],
+   [
+    "/canalizador-pressao-agua-mirandela",
+    "pressao-agua"
+   ],
+   [
+    "/canalizador-urgente-mirandela",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-desentupimento-mogadouro": {
+  "name": "Mogadouro",
+  "page": "/canalizador-desentupimento-mogadouro",
+  "svc": "desentupimento",
+  "place": "mogadouro",
+  "cslug": "mogadouro",
+  "cname": null,
+  "conc_name": "Mogadouro",
+  "concelho": "/concelhos/mogadouro",
+  "freg": [
+   [
+    "/canalizador-urgente-bruco",
+    "Bruçó"
+   ],
+   [
+    "/canalizador-castelo-branco",
+    "Castelo Branco"
+   ],
+   [
+    "/canalizador-castro-vicente",
+    "Castro Vicente"
+   ],
+   [
+    "/canalizador-penas-roias",
+    "Penas Roias"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-desentupimento-mogadouro",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-pressao-agua-mogadouro",
+    "pressao-agua"
+   ],
+   [
+    "/canalizador-torneira-mogadouro",
+    "torneira"
+   ]
+  ]
+ },
+ "canalizador-desentupimento-montalegre": {
+  "name": "Montalegre",
+  "page": "/canalizador-desentupimento-montalegre",
+  "svc": "desentupimento",
+  "place": "montalegre",
+  "cslug": "montalegre",
+  "cname": null,
+  "conc_name": "Montalegre",
+  "concelho": "/concelhos/montalegre",
+  "freg": [
+   [
+    "/canalizador-sarraquinhos",
+    "Sarraquinhos"
+   ],
+   [
+    "/canalizador-solveira",
+    "Solveira"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-canalizacao-nova-montalegre",
+    "canalizacao-nova"
+   ],
+   [
+    "/canalizador-desentupimento-montalegre",
+    "desentupimento"
+   ]
+  ]
+ },
+ "canalizador-desentupimento-murca": {
+  "name": "Murça",
+  "page": "/canalizador-desentupimento-murca",
+  "svc": "desentupimento",
+  "place": "murca",
+  "cslug": "murca",
+  "cname": null,
+  "conc_name": "Murça",
+  "concelho": "/concelhos/murca",
+  "freg": [
+   [
+    "/canalizador-valongo-de-milhais",
+    "Valongo de Milhais"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-desentupimento-murca",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-fuga-agua-murca",
+    "fuga-agua"
+   ]
+  ]
+ },
+ "canalizador-desentupimento-peso-da-regua": {
+  "name": "Peso da Régua",
+  "page": "/canalizador-desentupimento-peso-da-regua",
+  "svc": "desentupimento",
+  "place": "peso-da-regua",
+  "cslug": "peso-da-regua",
+  "cname": null,
+  "conc_name": "Peso da Régua",
+  "concelho": "/concelhos/peso-da-regua",
+  "freg": [
+   [
+    "/canalizador-godim",
+    "Godim"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-desentupimento-peso-da-regua",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-fuga-agua-peso-da-regua",
+    "fuga-agua"
+   ],
+   [
+    "/canalizador-pressao-agua-peso-da-regua",
+    "pressao-agua"
+   ]
+  ]
+ },
+ "canalizador-desentupimento-sabrosa": {
+  "name": "Sabrosa",
+  "page": "/canalizador-desentupimento-sabrosa",
+  "svc": "desentupimento",
+  "place": "sabrosa",
+  "cslug": "sabrosa",
+  "cname": null,
+  "conc_name": "Sabrosa",
+  "concelho": "/concelhos/sabrosa",
+  "freg": [
+   [
+    "/canalizador-gouvinhas",
+    "Gouvinhas"
+   ],
+   [
+    "/canalizador-gouvaes-do-douro",
+    "Gouvães do Douro"
+   ],
+   [
+    "/canalizador-urgente-torre-do-pinhao",
+    "Torre do Pinhão"
+   ],
+   [
+    "/canalizador-urgente-vilarinho-de-sao-romao",
+    "Vilarinho de São Romão"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-canalizacao-nova-sabrosa",
+    "canalizacao-nova"
+   ],
+   [
+    "/canalizador-desentupimento-sabrosa",
+    "desentupimento"
+   ]
+  ]
+ },
+ "canalizador-desentupimento-sao-joao-da-pesqueira": {
+  "name": "São João da Pesqueira",
+  "page": "/canalizador-desentupimento-sao-joao-da-pesqueira",
+  "svc": "desentupimento",
+  "place": "sao-joao-da-pesqueira",
+  "cslug": "sao-joao-da-pesqueira",
+  "cname": null,
+  "conc_name": "São João da Pesqueira",
+  "concelho": "/concelhos/sao-joao-da-pesqueira",
+  "freg": [
+   [
+    "/canalizador-valongo-dos-azeites",
+    "Valongo dos Azeites"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-canalizacao-nova-sao-joao-da-pesqueira",
+    "canalizacao-nova"
+   ],
+   [
+    "/canalizador-desentupimento-sao-joao-da-pesqueira",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-esquentador-sao-joao-da-pesqueira",
+    "esquentador"
+   ]
+  ]
+ },
+ "canalizador-desentupimento-sao-joao-de-tarouca": {
+  "name": "São João de Tarouca",
+  "page": "/canalizador-desentupimento-sao-joao-de-tarouca",
+  "svc": "desentupimento",
+  "place": "sao-joao-de-tarouca",
+  "cslug": "tarouca",
+  "cname": "Tarouca",
+  "conc_name": "Tarouca",
+  "concelho": "/concelhos/tarouca",
+  "freg": [
+   [
+    "/canalizador-gouviaes",
+    "Gouviães"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-desentupimento-sao-joao-de-tarouca",
+    "desentupimento"
+   ]
+  ]
+ },
+ "canalizador-desentupimento-valpacos": {
+  "name": "Valpaços",
+  "page": "/canalizador-desentupimento-valpacos",
+  "svc": "desentupimento",
+  "place": "valpacos",
+  "cslug": "valpacos",
+  "cname": null,
+  "conc_name": "Valpaços",
+  "concelho": "/concelhos/valpacos",
+  "freg": [
+   [
+    "/canalizador-ervoes",
+    "Ervões"
+   ],
+   [
+    "/canalizador-rio-torto",
+    "Rio Torto"
+   ],
+   [
+    "/canalizador-santiago-da-ribeira-de-alhariz",
+    "Santiago da Ribeira de Alhariz"
+   ],
+   [
+    "/canalizador-urgente-sao-pedro-de-veiga-de-lila",
+    "São Pedro de Veiga de Lila"
+   ],
+   [
+    "/canalizador-urgente-vilarandelo",
+    "Vilarandelo"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-desentupimento-valpacos",
+    "desentupimento"
+   ]
+  ]
+ },
+ "canalizador-desentupimento-vila-pouca-de-aguiar": {
+  "name": "Vila Pouca de Aguiar",
+  "page": "/canalizador-desentupimento-vila-pouca-de-aguiar",
+  "svc": "desentupimento",
+  "place": "vila-pouca-de-aguiar",
+  "cslug": "vila-pouca-de-aguiar",
+  "cname": null,
+  "conc_name": "Vila Pouca de Aguiar",
+  "concelho": "/concelhos/vila-pouca-de-aguiar",
+  "freg": [
+   [
+    "/canalizador-bornes-de-aguiar",
+    "Bornes de Aguiar"
+   ],
+   [
+    "/canalizador-bragado",
+    "Bragado"
+   ],
+   [
+    "/canalizador-parada-de-monteiros",
+    "Parada de Monteiros"
+   ],
+   [
+    "/canalizador-soutelo-de-aguiar",
+    "Soutelo de Aguiar"
+   ],
+   [
+    "/canalizador-vreia-de-jales",
+    "Vreia de Jales"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-autoclismo-vila-pouca-de-aguiar",
+    "autoclismo"
+   ],
+   [
+    "/canalizador-desentupimento-vila-pouca-de-aguiar",
+    "desentupimento"
+   ]
+  ]
+ },
+ "canalizador-desentupimento-vila-real": {
+  "name": "Vila Real",
+  "page": "/canalizador-desentupimento-vila-real",
+  "svc": "desentupimento",
+  "place": "vila-real",
+  "cslug": "vila-real",
+  "cname": null,
+  "conc_name": "Vila Real",
+  "concelho": "/concelhos/vila-real",
+  "freg": [
+   [
+    "/canalizador-abacas",
+    "Abaças"
+   ],
+   [
+    "/canalizador-urgente-andraes",
+    "Andrães"
+   ],
+   [
+    "/canalizador-justes",
+    "Justes"
+   ],
+   [
+    "/canalizador-moucos",
+    "Mouçós"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-autoclismo-vila-real",
+    "autoclismo"
+   ],
+   [
+    "/canalizador-canalizacao-nova-vila-real",
+    "canalizacao-nova"
+   ],
+   [
+    "/canalizador-desentupimento-vila-real",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-fuga-agua-vila-real",
+    "fuga-agua"
+   ]
+  ]
+ },
+ "canalizador-esquentador-armamar": {
+  "name": "Armamar",
+  "page": "/canalizador-esquentador-armamar",
+  "svc": "esquentador",
+  "place": "armamar",
+  "cslug": "armamar",
+  "cname": null,
+  "conc_name": "Armamar",
+  "concelho": "/concelhos/armamar",
+  "freg": [
+   [
+    "/canalizador-sao-martinho-das-chas",
+    "São Martinho das Chãs"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-esquentador-armamar",
+    "esquentador"
+   ],
+   [
+    "/canalizador-torneira-armamar",
+    "torneira"
+   ]
+  ]
+ },
+ "canalizador-esquentador-braganca": {
+  "name": "Bragança",
+  "page": "/canalizador-esquentador-braganca",
+  "svc": "esquentador",
+  "place": "braganca",
+  "cslug": "braganca",
+  "cname": null,
+  "conc_name": "Bragança",
+  "concelho": "/concelhos/braganca",
+  "freg": [
+   [
+    "/canalizador-carragosa",
+    "Carragosa"
+   ],
+   [
+    "/canalizador-donai",
+    "Donai"
+   ],
+   [
+    "/canalizador-urgente-franca",
+    "França"
+   ],
+   [
+    "/canalizador-urgente-grijo-de-parada",
+    "Grijó de Parada"
+   ],
+   [
+    "/canalizador-rabal",
+    "Rabal"
+   ],
+   [
+    "/canalizador-urgente-rebordaos",
+    "Rebordãos"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-canalizacao-nova-braganca",
+    "canalizacao-nova"
+   ],
+   [
+    "/canalizador-desentupimento-braganca",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-esquentador-braganca",
+    "esquentador"
+   ],
+   [
+    "/canalizador-fuga-agua-braganca",
+    "fuga-agua"
+   ]
+  ]
+ },
+ "canalizador-esquentador-mirandela": {
+  "name": "Mirandela",
+  "page": "/canalizador-esquentador-mirandela",
+  "svc": "esquentador",
+  "place": "mirandela",
+  "cslug": "mirandela",
+  "cname": null,
+  "conc_name": "Mirandela",
+  "concelho": "/concelhos/mirandela",
+  "freg": [
+   [
+    "/canalizador-urgente-lamas-de-orelhao",
+    "Lamas de Orelhão"
+   ],
+   [
+    "/canalizador-urgente-mirandela",
+    "Mirandela"
+   ],
+   [
+    "/canalizador-urgente-sao-salvador",
+    "São Salvador"
+   ],
+   [
+    "/canalizador-vale-de-gouvinhas",
+    "Vale de Gouvinhas"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-autoclismo-mirandela",
+    "autoclismo"
+   ],
+   [
+    "/canalizador-canalizacao-nova-mirandela",
+    "canalizacao-nova"
+   ],
+   [
+    "/canalizador-desentupimento-mirandela",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-esquentador-mirandela",
+    "esquentador"
+   ],
+   [
+    "/canalizador-fuga-agua-mirandela",
+    "fuga-agua"
+   ],
+   [
+    "/canalizador-pressao-agua-mirandela",
+    "pressao-agua"
+   ],
+   [
+    "/canalizador-urgente-mirandela",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-esquentador-sao-joao-da-pesqueira": {
+  "name": "São João da Pesqueira",
+  "page": "/canalizador-esquentador-sao-joao-da-pesqueira",
+  "svc": "esquentador",
+  "place": "sao-joao-da-pesqueira",
+  "cslug": "sao-joao-da-pesqueira",
+  "cname": null,
+  "conc_name": "São João da Pesqueira",
+  "concelho": "/concelhos/sao-joao-da-pesqueira",
+  "freg": [
+   [
+    "/canalizador-valongo-dos-azeites",
+    "Valongo dos Azeites"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-canalizacao-nova-sao-joao-da-pesqueira",
+    "canalizacao-nova"
+   ],
+   [
+    "/canalizador-desentupimento-sao-joao-da-pesqueira",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-esquentador-sao-joao-da-pesqueira",
+    "esquentador"
+   ]
+  ]
+ },
+ "canalizador-esquentador-vila-flor": {
+  "name": "Vila Flor",
+  "page": "/canalizador-esquentador-vila-flor",
+  "svc": "esquentador",
+  "place": "vila-flor",
+  "cslug": "vila-flor",
+  "cname": null,
+  "conc_name": "Vila Flor",
+  "concelho": "/concelhos/vila-flor",
+  "freg": [],
+  "sib": [
+   [
+    "/canalizador-esquentador-vila-flor",
+    "esquentador"
+   ]
+  ]
+ },
+ "canalizador-fuga-agua-braganca": {
+  "name": "Bragança",
+  "page": "/canalizador-fuga-agua-braganca",
+  "svc": "fuga-agua",
+  "place": "braganca",
+  "cslug": "braganca",
+  "cname": null,
+  "conc_name": "Bragança",
+  "concelho": "/concelhos/braganca",
+  "freg": [
+   [
+    "/canalizador-carragosa",
+    "Carragosa"
+   ],
+   [
+    "/canalizador-donai",
+    "Donai"
+   ],
+   [
+    "/canalizador-urgente-franca",
+    "França"
+   ],
+   [
+    "/canalizador-urgente-grijo-de-parada",
+    "Grijó de Parada"
+   ],
+   [
+    "/canalizador-rabal",
+    "Rabal"
+   ],
+   [
+    "/canalizador-urgente-rebordaos",
+    "Rebordãos"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-canalizacao-nova-braganca",
+    "canalizacao-nova"
+   ],
+   [
+    "/canalizador-desentupimento-braganca",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-esquentador-braganca",
+    "esquentador"
+   ],
+   [
+    "/canalizador-fuga-agua-braganca",
+    "fuga-agua"
+   ]
+  ]
+ },
+ "canalizador-fuga-agua-chaves": {
+  "name": "Chaves",
+  "page": "/canalizador-fuga-agua-chaves",
+  "svc": "fuga-agua",
+  "place": "chaves",
+  "cslug": "chaves",
+  "cname": null,
+  "conc_name": "Chaves",
+  "concelho": "/concelhos/chaves",
+  "freg": [
+   [
+    "/canalizador-urgente-santo-estevao",
+    "Santo Estêvão"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-desentupimento-chaves",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-fuga-agua-chaves",
+    "fuga-agua"
+   ],
+   [
+    "/canalizador-pressao-agua-chaves",
+    "pressao-agua"
+   ]
+  ]
+ },
+ "canalizador-fuga-agua-favaios": {
+  "name": "Favaios",
+  "page": "/canalizador-fuga-agua-favaios",
+  "svc": "fuga-agua",
+  "place": "favaios",
+  "cslug": "alijo",
+  "cname": "Alijó",
+  "conc_name": "Alijó",
+  "concelho": "/concelhos/alijo",
+  "freg": [
+   [
+    "/canalizador-cotas",
+    "Cotas"
+   ],
+   [
+    "/canalizador-pinhao",
+    "Pinhão"
+   ],
+   [
+    "/canalizador-sanfins-do-douro",
+    "Sanfins do Douro"
+   ],
+   [
+    "/canalizador-urgente-sao-mamede-de-ribatua",
+    "São Mamede de Ribatua"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-fuga-agua-favaios",
+    "fuga-agua"
+   ]
+  ]
+ },
+ "canalizador-fuga-agua-lamego": {
+  "name": "Lamego",
+  "page": "/canalizador-fuga-agua-lamego",
+  "svc": "fuga-agua",
+  "place": "lamego",
+  "cslug": "lamego",
+  "cname": null,
+  "conc_name": "Lamego",
+  "concelho": "/concelhos/lamego",
+  "freg": [
+   [
+    "/canalizador-bigorne",
+    "Bigorne"
+   ],
+   [
+    "/canalizador-penude",
+    "Penude"
+   ],
+   [
+    "/canalizador-samodaes",
+    "Samodães"
+   ],
+   [
+    "/canalizador-sande",
+    "Sande"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-autoclismo-lamego",
+    "autoclismo"
+   ],
+   [
+    "/canalizador-fuga-agua-lamego",
+    "fuga-agua"
+   ]
+  ]
+ },
+ "canalizador-fuga-agua-macedo-de-cavaleiros": {
+  "name": "Macedo de Cavaleiros",
+  "page": "/canalizador-fuga-agua-macedo-de-cavaleiros",
+  "svc": "fuga-agua",
+  "place": "macedo-de-cavaleiros",
+  "cslug": "macedo-de-cavaleiros",
+  "cname": null,
+  "conc_name": "Macedo de Cavaleiros",
+  "concelho": "/concelhos/macedo-de-cavaleiros",
+  "freg": [],
+  "sib": [
+   [
+    "/canalizador-desentupimento-macedo-de-cavaleiros",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-fuga-agua-macedo-de-cavaleiros",
+    "fuga-agua"
+   ],
+   [
+    "/canalizador-pressao-agua-macedo-de-cavaleiros",
+    "pressao-agua"
+   ]
+  ]
+ },
+ "canalizador-fuga-agua-mirandela": {
+  "name": "Mirandela",
+  "page": "/canalizador-fuga-agua-mirandela",
+  "svc": "fuga-agua",
+  "place": "mirandela",
+  "cslug": "mirandela",
+  "cname": null,
+  "conc_name": "Mirandela",
+  "concelho": "/concelhos/mirandela",
+  "freg": [
+   [
+    "/canalizador-urgente-lamas-de-orelhao",
+    "Lamas de Orelhão"
+   ],
+   [
+    "/canalizador-urgente-mirandela",
+    "Mirandela"
+   ],
+   [
+    "/canalizador-urgente-sao-salvador",
+    "São Salvador"
+   ],
+   [
+    "/canalizador-vale-de-gouvinhas",
+    "Vale de Gouvinhas"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-autoclismo-mirandela",
+    "autoclismo"
+   ],
+   [
+    "/canalizador-canalizacao-nova-mirandela",
+    "canalizacao-nova"
+   ],
+   [
+    "/canalizador-desentupimento-mirandela",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-esquentador-mirandela",
+    "esquentador"
+   ],
+   [
+    "/canalizador-fuga-agua-mirandela",
+    "fuga-agua"
+   ],
+   [
+    "/canalizador-pressao-agua-mirandela",
+    "pressao-agua"
+   ],
+   [
+    "/canalizador-urgente-mirandela",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-fuga-agua-murca": {
+  "name": "Murça",
+  "page": "/canalizador-fuga-agua-murca",
+  "svc": "fuga-agua",
+  "place": "murca",
+  "cslug": "murca",
+  "cname": null,
+  "conc_name": "Murça",
+  "concelho": "/concelhos/murca",
+  "freg": [
+   [
+    "/canalizador-valongo-de-milhais",
+    "Valongo de Milhais"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-desentupimento-murca",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-fuga-agua-murca",
+    "fuga-agua"
+   ]
+  ]
+ },
+ "canalizador-fuga-agua-peso-da-regua": {
+  "name": "Peso da Régua",
+  "page": "/canalizador-fuga-agua-peso-da-regua",
+  "svc": "fuga-agua",
+  "place": "peso-da-regua",
+  "cslug": "peso-da-regua",
+  "cname": null,
+  "conc_name": "Peso da Régua",
+  "concelho": "/concelhos/peso-da-regua",
+  "freg": [
+   [
+    "/canalizador-godim",
+    "Godim"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-desentupimento-peso-da-regua",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-fuga-agua-peso-da-regua",
+    "fuga-agua"
+   ],
+   [
+    "/canalizador-pressao-agua-peso-da-regua",
+    "pressao-agua"
+   ]
+  ]
+ },
+ "canalizador-fuga-agua-tabuaco": {
+  "name": "Tabuaço",
+  "page": "/canalizador-fuga-agua-tabuaco",
+  "svc": "fuga-agua",
+  "place": "tabuaco",
+  "cslug": "tabuaco",
+  "cname": null,
+  "conc_name": "Tabuaço",
+  "concelho": "/concelhos/tabuaco",
+  "freg": [
+   [
+    "/canalizador-adorigo",
+    "Adorigo"
+   ],
+   [
+    "/canalizador-longa",
+    "Longa"
+   ],
+   [
+    "/canalizador-urgente-valenca-do-douro",
+    "Valença do Douro"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-fuga-agua-tabuaco",
+    "fuga-agua"
+   ]
+  ]
+ },
+ "canalizador-fuga-agua-vila-nova-de-foz-coa": {
+  "name": "Vila Nova de Foz Côa",
+  "page": "/canalizador-fuga-agua-vila-nova-de-foz-coa",
+  "svc": "fuga-agua",
+  "place": "vila-nova-de-foz-coa",
+  "cslug": "vila-nova-de-foz-coa",
+  "cname": null,
+  "conc_name": "Vila Nova de Foz Côa",
+  "concelho": "/concelhos/vila-nova-de-foz-coa",
+  "freg": [
+   [
+    "/canalizador-custoias",
+    "Custóias"
+   ],
+   [
+    "/canalizador-urgente-numao",
+    "Numão"
+   ],
+   [
+    "/canalizador-sebadelhe",
+    "Sebadelhe"
+   ],
+   [
+    "/canalizador-touca",
+    "Touça"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-fuga-agua-vila-nova-de-foz-coa",
+    "fuga-agua"
+   ]
+  ]
+ },
+ "canalizador-fuga-agua-vila-real": {
+  "name": "Vila Real",
+  "page": "/canalizador-fuga-agua-vila-real",
+  "svc": "fuga-agua",
+  "place": "vila-real",
+  "cslug": "vila-real",
+  "cname": null,
+  "conc_name": "Vila Real",
+  "concelho": "/concelhos/vila-real",
+  "freg": [
+   [
+    "/canalizador-abacas",
+    "Abaças"
+   ],
+   [
+    "/canalizador-urgente-andraes",
+    "Andrães"
+   ],
+   [
+    "/canalizador-justes",
+    "Justes"
+   ],
+   [
+    "/canalizador-moucos",
+    "Mouçós"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-autoclismo-vila-real",
+    "autoclismo"
+   ],
+   [
+    "/canalizador-canalizacao-nova-vila-real",
+    "canalizacao-nova"
+   ],
+   [
+    "/canalizador-desentupimento-vila-real",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-fuga-agua-vila-real",
+    "fuga-agua"
+   ]
+  ]
+ },
+ "canalizador-fuga-agua-vinhais": {
+  "name": "Vinhais",
+  "page": "/canalizador-fuga-agua-vinhais",
+  "svc": "fuga-agua",
+  "place": "vinhais",
+  "cslug": "vinhais",
+  "cname": null,
+  "conc_name": "Vinhais",
+  "concelho": "/concelhos/vinhais",
+  "freg": [
+   [
+    "/canalizador-edral",
+    "Edral"
+   ],
+   [
+    "/canalizador-edrosa",
+    "Edrosa"
+   ],
+   [
+    "/canalizador-montouto",
+    "Montouto"
+   ],
+   [
+    "/canalizador-penhas-juntas",
+    "Penhas Juntas"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-fuga-agua-vinhais",
+    "fuga-agua"
+   ]
+  ]
+ },
+ "canalizador-pressao-agua-chaves": {
+  "name": "Chaves",
+  "page": "/canalizador-pressao-agua-chaves",
+  "svc": "pressao-agua",
+  "place": "chaves",
+  "cslug": "chaves",
+  "cname": null,
+  "conc_name": "Chaves",
+  "concelho": "/concelhos/chaves",
+  "freg": [
+   [
+    "/canalizador-urgente-santo-estevao",
+    "Santo Estêvão"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-desentupimento-chaves",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-fuga-agua-chaves",
+    "fuga-agua"
+   ],
+   [
+    "/canalizador-pressao-agua-chaves",
+    "pressao-agua"
+   ]
+  ]
+ },
+ "canalizador-pressao-agua-macedo-de-cavaleiros": {
+  "name": "Macedo de Cavaleiros",
+  "page": "/canalizador-pressao-agua-macedo-de-cavaleiros",
+  "svc": "pressao-agua",
+  "place": "macedo-de-cavaleiros",
+  "cslug": "macedo-de-cavaleiros",
+  "cname": null,
+  "conc_name": "Macedo de Cavaleiros",
+  "concelho": "/concelhos/macedo-de-cavaleiros",
+  "freg": [],
+  "sib": [
+   [
+    "/canalizador-desentupimento-macedo-de-cavaleiros",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-fuga-agua-macedo-de-cavaleiros",
+    "fuga-agua"
+   ],
+   [
+    "/canalizador-pressao-agua-macedo-de-cavaleiros",
+    "pressao-agua"
+   ]
+  ]
+ },
+ "canalizador-pressao-agua-mirandela": {
+  "name": "Mirandela",
+  "page": "/canalizador-pressao-agua-mirandela",
+  "svc": "pressao-agua",
+  "place": "mirandela",
+  "cslug": "mirandela",
+  "cname": null,
+  "conc_name": "Mirandela",
+  "concelho": "/concelhos/mirandela",
+  "freg": [
+   [
+    "/canalizador-urgente-lamas-de-orelhao",
+    "Lamas de Orelhão"
+   ],
+   [
+    "/canalizador-urgente-mirandela",
+    "Mirandela"
+   ],
+   [
+    "/canalizador-urgente-sao-salvador",
+    "São Salvador"
+   ],
+   [
+    "/canalizador-vale-de-gouvinhas",
+    "Vale de Gouvinhas"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-autoclismo-mirandela",
+    "autoclismo"
+   ],
+   [
+    "/canalizador-canalizacao-nova-mirandela",
+    "canalizacao-nova"
+   ],
+   [
+    "/canalizador-desentupimento-mirandela",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-esquentador-mirandela",
+    "esquentador"
+   ],
+   [
+    "/canalizador-fuga-agua-mirandela",
+    "fuga-agua"
+   ],
+   [
+    "/canalizador-pressao-agua-mirandela",
+    "pressao-agua"
+   ],
+   [
+    "/canalizador-urgente-mirandela",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-pressao-agua-mogadouro": {
+  "name": "Mogadouro",
+  "page": "/canalizador-pressao-agua-mogadouro",
+  "svc": "pressao-agua",
+  "place": "mogadouro",
+  "cslug": "mogadouro",
+  "cname": null,
+  "conc_name": "Mogadouro",
+  "concelho": "/concelhos/mogadouro",
+  "freg": [
+   [
+    "/canalizador-urgente-bruco",
+    "Bruçó"
+   ],
+   [
+    "/canalizador-castelo-branco",
+    "Castelo Branco"
+   ],
+   [
+    "/canalizador-castro-vicente",
+    "Castro Vicente"
+   ],
+   [
+    "/canalizador-penas-roias",
+    "Penas Roias"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-desentupimento-mogadouro",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-pressao-agua-mogadouro",
+    "pressao-agua"
+   ],
+   [
+    "/canalizador-torneira-mogadouro",
+    "torneira"
+   ]
+  ]
+ },
+ "canalizador-pressao-agua-peso-da-regua": {
+  "name": "Peso da Régua",
+  "page": "/canalizador-pressao-agua-peso-da-regua",
+  "svc": "pressao-agua",
+  "place": "peso-da-regua",
+  "cslug": "peso-da-regua",
+  "cname": null,
+  "conc_name": "Peso da Régua",
+  "concelho": "/concelhos/peso-da-regua",
+  "freg": [
+   [
+    "/canalizador-godim",
+    "Godim"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-desentupimento-peso-da-regua",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-fuga-agua-peso-da-regua",
+    "fuga-agua"
+   ],
+   [
+    "/canalizador-pressao-agua-peso-da-regua",
+    "pressao-agua"
+   ]
+  ]
+ },
+ "canalizador-pressao-agua-vimioso": {
+  "name": "Vimioso",
+  "page": "/canalizador-pressao-agua-vimioso",
+  "svc": "pressao-agua",
+  "place": "vimioso",
+  "cslug": "vimioso",
+  "cname": null,
+  "conc_name": "Vimioso",
+  "concelho": "/concelhos/vimioso",
+  "freg": [
+   [
+    "/canalizador-urgente-santulhao",
+    "Santulhão"
+   ],
+   [
+    "/canalizador-vilar-seco",
+    "Vilar Seco"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-pressao-agua-vimioso",
+    "pressao-agua"
+   ]
+  ]
+ },
+ "canalizador-torneira-armamar": {
+  "name": "Armamar",
+  "page": "/canalizador-torneira-armamar",
+  "svc": "torneira",
+  "place": "armamar",
+  "cslug": "armamar",
+  "cname": null,
+  "conc_name": "Armamar",
+  "concelho": "/concelhos/armamar",
+  "freg": [
+   [
+    "/canalizador-sao-martinho-das-chas",
+    "São Martinho das Chãs"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-esquentador-armamar",
+    "esquentador"
+   ],
+   [
+    "/canalizador-torneira-armamar",
+    "torneira"
+   ]
+  ]
+ },
+ "canalizador-torneira-boticas": {
+  "name": "Boticas",
+  "page": "/canalizador-torneira-boticas",
+  "svc": "torneira",
+  "place": "boticas",
+  "cslug": "boticas",
+  "cname": null,
+  "conc_name": "Boticas",
+  "concelho": "/concelhos/boticas",
+  "freg": [],
+  "sib": [
+   [
+    "/canalizador-desentupimento-boticas",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-torneira-boticas",
+    "torneira"
+   ]
+  ]
+ },
+ "canalizador-torneira-mogadouro": {
+  "name": "Mogadouro",
+  "page": "/canalizador-torneira-mogadouro",
+  "svc": "torneira",
+  "place": "mogadouro",
+  "cslug": "mogadouro",
+  "cname": null,
+  "conc_name": "Mogadouro",
+  "concelho": "/concelhos/mogadouro",
+  "freg": [
+   [
+    "/canalizador-urgente-bruco",
+    "Bruçó"
+   ],
+   [
+    "/canalizador-castelo-branco",
+    "Castelo Branco"
+   ],
+   [
+    "/canalizador-castro-vicente",
+    "Castro Vicente"
+   ],
+   [
+    "/canalizador-penas-roias",
+    "Penas Roias"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-desentupimento-mogadouro",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-pressao-agua-mogadouro",
+    "pressao-agua"
+   ],
+   [
+    "/canalizador-torneira-mogadouro",
+    "torneira"
+   ]
+  ]
+ },
+ "canalizador-urgente-alfandega-da-fe": {
+  "name": "Alfândega da Fé",
+  "page": "/canalizador-urgente-alfandega-da-fe",
+  "svc": "urgente",
+  "place": "alfandega-da-fe",
+  "cslug": "alfandega-da-fe",
+  "cname": null,
+  "conc_name": "Alfândega da Fé",
+  "concelho": "/concelhos/alfandega-da-fe",
+  "freg": [
+   [
+    "/canalizador-agrobom",
+    "Agrobom"
+   ],
+   [
+    "/canalizador-urgente-alfandega-da-fe",
+    "Alfândega da Fé"
+   ],
+   [
+    "/canalizador-gouveia",
+    "Gouveia"
+   ],
+   [
+    "/canalizador-vale-pereiro",
+    "Vale Pereiro"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-desentupimento-alfandega-da-fe",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-urgente-alfandega-da-fe",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-urgente-amarante": {
+  "name": "Amarante",
+  "page": "/canalizador-urgente-amarante",
+  "svc": "urgente",
+  "place": "amarante",
+  "cslug": "amarante",
+  "cname": null,
+  "conc_name": "Amarante",
+  "concelho": "/concelhos/amarante",
+  "freg": [
+   [
+    "/canalizador-urgente-amarante",
+    "Amarante"
+   ],
+   [
+    "/canalizador-jazente",
+    "Jazente"
+   ],
+   [
+    "/canalizador-lufrei",
+    "Lufrei"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-urgente-amarante",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-urgente-andraes": {
+  "name": "Andrães",
+  "page": "/canalizador-urgente-andraes",
+  "svc": "urgente",
+  "place": "andraes",
+  "cslug": "vila-real",
+  "cname": "Vila Real",
+  "conc_name": "Vila Real",
+  "concelho": "/concelhos/vila-real",
+  "freg": [
+   [
+    "/canalizador-abacas",
+    "Abaças"
+   ],
+   [
+    "/canalizador-urgente-andraes",
+    "Andrães"
+   ],
+   [
+    "/canalizador-justes",
+    "Justes"
+   ],
+   [
+    "/canalizador-moucos",
+    "Mouçós"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-urgente-andraes",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-urgente-bruco": {
+  "name": "Bruçó",
+  "page": "/canalizador-urgente-bruco",
+  "svc": "urgente",
+  "place": "bruco",
+  "cslug": "mogadouro",
+  "cname": "Mogadouro",
+  "conc_name": "Mogadouro",
+  "concelho": "/concelhos/mogadouro",
+  "freg": [
+   [
+    "/canalizador-urgente-bruco",
+    "Bruçó"
+   ],
+   [
+    "/canalizador-castelo-branco",
+    "Castelo Branco"
+   ],
+   [
+    "/canalizador-castro-vicente",
+    "Castro Vicente"
+   ],
+   [
+    "/canalizador-penas-roias",
+    "Penas Roias"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-urgente-bruco",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-urgente-fiaes": {
+  "name": "Fiães",
+  "page": "/canalizador-urgente-fiaes",
+  "svc": "urgente",
+  "place": "fiaes",
+  "cslug": "trancoso",
+  "cname": "Trancoso",
+  "conc_name": "Trancoso",
+  "concelho": "/concelhos/trancoso",
+  "freg": [
+   [
+    "/canalizador-urgente-fiaes",
+    "Fiães"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-urgente-fiaes",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-urgente-franca": {
+  "name": "França",
+  "page": "/canalizador-urgente-franca",
+  "svc": "urgente",
+  "place": "franca",
+  "cslug": "braganca",
+  "cname": "Bragança",
+  "conc_name": "Bragança",
+  "concelho": "/concelhos/braganca",
+  "freg": [
+   [
+    "/canalizador-carragosa",
+    "Carragosa"
+   ],
+   [
+    "/canalizador-donai",
+    "Donai"
+   ],
+   [
+    "/canalizador-urgente-franca",
+    "França"
+   ],
+   [
+    "/canalizador-urgente-grijo-de-parada",
+    "Grijó de Parada"
+   ],
+   [
+    "/canalizador-rabal",
+    "Rabal"
+   ],
+   [
+    "/canalizador-urgente-rebordaos",
+    "Rebordãos"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-urgente-franca",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-urgente-grijo-de-parada": {
+  "name": "Grijó de Parada",
+  "page": "/canalizador-urgente-grijo-de-parada",
+  "svc": "urgente",
+  "place": "grijo-de-parada",
+  "cslug": "braganca",
+  "cname": "Bragança",
+  "conc_name": "Bragança",
+  "concelho": "/concelhos/braganca",
+  "freg": [
+   [
+    "/canalizador-carragosa",
+    "Carragosa"
+   ],
+   [
+    "/canalizador-donai",
+    "Donai"
+   ],
+   [
+    "/canalizador-urgente-franca",
+    "França"
+   ],
+   [
+    "/canalizador-urgente-grijo-de-parada",
+    "Grijó de Parada"
+   ],
+   [
+    "/canalizador-rabal",
+    "Rabal"
+   ],
+   [
+    "/canalizador-urgente-rebordaos",
+    "Rebordãos"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-urgente-grijo-de-parada",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-urgente-lamas-de-orelhao": {
+  "name": "Lamas de Orelhão",
+  "page": "/canalizador-urgente-lamas-de-orelhao",
+  "svc": "urgente",
+  "place": "lamas-de-orelhao",
+  "cslug": "mirandela",
+  "cname": "Mirandela",
+  "conc_name": "Mirandela",
+  "concelho": "/concelhos/mirandela",
+  "freg": [
+   [
+    "/canalizador-urgente-lamas-de-orelhao",
+    "Lamas de Orelhão"
+   ],
+   [
+    "/canalizador-urgente-mirandela",
+    "Mirandela"
+   ],
+   [
+    "/canalizador-urgente-sao-salvador",
+    "São Salvador"
+   ],
+   [
+    "/canalizador-vale-de-gouvinhas",
+    "Vale de Gouvinhas"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-urgente-lamas-de-orelhao",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-urgente-mirandela": {
+  "name": "Mirandela",
+  "page": "/canalizador-urgente-mirandela",
+  "svc": "urgente",
+  "place": "mirandela",
+  "cslug": "mirandela",
+  "cname": null,
+  "conc_name": "Mirandela",
+  "concelho": "/concelhos/mirandela",
+  "freg": [
+   [
+    "/canalizador-urgente-lamas-de-orelhao",
+    "Lamas de Orelhão"
+   ],
+   [
+    "/canalizador-urgente-mirandela",
+    "Mirandela"
+   ],
+   [
+    "/canalizador-urgente-sao-salvador",
+    "São Salvador"
+   ],
+   [
+    "/canalizador-vale-de-gouvinhas",
+    "Vale de Gouvinhas"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-autoclismo-mirandela",
+    "autoclismo"
+   ],
+   [
+    "/canalizador-canalizacao-nova-mirandela",
+    "canalizacao-nova"
+   ],
+   [
+    "/canalizador-desentupimento-mirandela",
+    "desentupimento"
+   ],
+   [
+    "/canalizador-esquentador-mirandela",
+    "esquentador"
+   ],
+   [
+    "/canalizador-fuga-agua-mirandela",
+    "fuga-agua"
+   ],
+   [
+    "/canalizador-pressao-agua-mirandela",
+    "pressao-agua"
+   ],
+   [
+    "/canalizador-urgente-mirandela",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-urgente-numao": {
+  "name": "Numão",
+  "page": "/canalizador-urgente-numao",
+  "svc": "urgente",
+  "place": "numao",
+  "cslug": "vila-nova-de-foz-coa",
+  "cname": "Vila Nova de Foz Côa",
+  "conc_name": "Vila Nova de Foz Côa",
+  "concelho": "/concelhos/vila-nova-de-foz-coa",
+  "freg": [
+   [
+    "/canalizador-custoias",
+    "Custóias"
+   ],
+   [
+    "/canalizador-urgente-numao",
+    "Numão"
+   ],
+   [
+    "/canalizador-sebadelhe",
+    "Sebadelhe"
+   ],
+   [
+    "/canalizador-touca",
+    "Touça"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-urgente-numao",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-urgente-poco-do-canto": {
+  "name": "Poço do Canto",
+  "page": "/canalizador-urgente-poco-do-canto",
+  "svc": "urgente",
+  "place": "poco-do-canto",
+  "cslug": "meda",
+  "cname": "Mêda",
+  "conc_name": "Mêda",
+  "concelho": "/concelhos/meda",
+  "freg": [
+   [
+    "/canalizador-coriscada",
+    "Coriscada"
+   ],
+   [
+    "/canalizador-pai-penela",
+    "Pai Penela"
+   ],
+   [
+    "/canalizador-urgente-poco-do-canto",
+    "Poço do Canto"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-urgente-poco-do-canto",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-urgente-rebordaos": {
+  "name": "Rebordãos",
+  "page": "/canalizador-urgente-rebordaos",
+  "svc": "urgente",
+  "place": "rebordaos",
+  "cslug": "braganca",
+  "cname": "Bragança",
+  "conc_name": "Bragança",
+  "concelho": "/concelhos/braganca",
+  "freg": [
+   [
+    "/canalizador-carragosa",
+    "Carragosa"
+   ],
+   [
+    "/canalizador-donai",
+    "Donai"
+   ],
+   [
+    "/canalizador-urgente-franca",
+    "França"
+   ],
+   [
+    "/canalizador-urgente-grijo-de-parada",
+    "Grijó de Parada"
+   ],
+   [
+    "/canalizador-rabal",
+    "Rabal"
+   ],
+   [
+    "/canalizador-urgente-rebordaos",
+    "Rebordãos"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-urgente-rebordaos",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-urgente-santo-estevao": {
+  "name": "Santo Estêvão",
+  "page": "/canalizador-urgente-santo-estevao",
+  "svc": "urgente",
+  "place": "santo-estevao",
+  "cslug": "chaves",
+  "cname": "Chaves",
+  "conc_name": "Chaves",
+  "concelho": "/concelhos/chaves",
+  "freg": [
+   [
+    "/canalizador-urgente-santo-estevao",
+    "Santo Estêvão"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-urgente-santo-estevao",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-urgente-santulhao": {
+  "name": "Santulhão",
+  "page": "/canalizador-urgente-santulhao",
+  "svc": "urgente",
+  "place": "santulhao",
+  "cslug": "vimioso",
+  "cname": "Vimioso",
+  "conc_name": "Vimioso",
+  "concelho": "/concelhos/vimioso",
+  "freg": [
+   [
+    "/canalizador-urgente-santulhao",
+    "Santulhão"
+   ],
+   [
+    "/canalizador-vilar-seco",
+    "Vilar Seco"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-urgente-santulhao",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-urgente-sao-mamede-de-ribatua": {
+  "name": "São Mamede de Ribatua",
+  "page": "/canalizador-urgente-sao-mamede-de-ribatua",
+  "svc": "urgente",
+  "place": "sao-mamede-de-ribatua",
+  "cslug": "alijo",
+  "cname": "Alijó",
+  "conc_name": "Alijó",
+  "concelho": "/concelhos/alijo",
+  "freg": [
+   [
+    "/canalizador-cotas",
+    "Cotas"
+   ],
+   [
+    "/canalizador-favaios",
+    "Favaios"
+   ],
+   [
+    "/canalizador-pinhao",
+    "Pinhão"
+   ],
+   [
+    "/canalizador-sanfins-do-douro",
+    "Sanfins do Douro"
+   ],
+   [
+    "/canalizador-urgente-sao-mamede-de-ribatua",
+    "São Mamede de Ribatua"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-urgente-sao-mamede-de-ribatua",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-urgente-sao-pedro-de-veiga-de-lila": {
+  "name": "São Pedro de Veiga de Lila",
+  "page": "/canalizador-urgente-sao-pedro-de-veiga-de-lila",
+  "svc": "urgente",
+  "place": "sao-pedro-de-veiga-de-lila",
+  "cslug": "valpacos",
+  "cname": "Valpaços",
+  "conc_name": "Valpaços",
+  "concelho": "/concelhos/valpacos",
+  "freg": [
+   [
+    "/canalizador-ervoes",
+    "Ervões"
+   ],
+   [
+    "/canalizador-rio-torto",
+    "Rio Torto"
+   ],
+   [
+    "/canalizador-santiago-da-ribeira-de-alhariz",
+    "Santiago da Ribeira de Alhariz"
+   ],
+   [
+    "/canalizador-urgente-sao-pedro-de-veiga-de-lila",
+    "São Pedro de Veiga de Lila"
+   ],
+   [
+    "/canalizador-urgente-vilarandelo",
+    "Vilarandelo"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-urgente-sao-pedro-de-veiga-de-lila",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-urgente-sao-salvador": {
+  "name": "São Salvador",
+  "page": "/canalizador-urgente-sao-salvador",
+  "svc": "urgente",
+  "place": "sao-salvador",
+  "cslug": "mirandela",
+  "cname": "Mirandela",
+  "conc_name": "Mirandela",
+  "concelho": "/concelhos/mirandela",
+  "freg": [
+   [
+    "/canalizador-urgente-lamas-de-orelhao",
+    "Lamas de Orelhão"
+   ],
+   [
+    "/canalizador-urgente-mirandela",
+    "Mirandela"
+   ],
+   [
+    "/canalizador-urgente-sao-salvador",
+    "São Salvador"
+   ],
+   [
+    "/canalizador-vale-de-gouvinhas",
+    "Vale de Gouvinhas"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-urgente-sao-salvador",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-urgente-seixo-de-ansiaes": {
+  "name": "Seixo de Ansiães",
+  "page": "/canalizador-urgente-seixo-de-ansiaes",
+  "svc": "urgente",
+  "place": "seixo-de-ansiaes",
+  "cslug": "carrazeda-de-ansiaes",
+  "cname": "Carrazeda de Ansiães",
+  "conc_name": "Carrazeda de Ansiães",
+  "concelho": "/concelhos/carrazeda-de-ansiaes",
+  "freg": [
+   [
+    "/canalizador-castanheiro-do-norte",
+    "Castanheiro do Norte"
+   ],
+   [
+    "/canalizador-urgente-seixo-de-ansiaes",
+    "Seixo de Ansiães"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-urgente-seixo-de-ansiaes",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-urgente-torre-do-pinhao": {
+  "name": "Torre do Pinhão",
+  "page": "/canalizador-urgente-torre-do-pinhao",
+  "svc": "urgente",
+  "place": "torre-do-pinhao",
+  "cslug": "sabrosa",
+  "cname": "Sabrosa",
+  "conc_name": "Sabrosa",
+  "concelho": "/concelhos/sabrosa",
+  "freg": [
+   [
+    "/canalizador-gouvinhas",
+    "Gouvinhas"
+   ],
+   [
+    "/canalizador-gouvaes-do-douro",
+    "Gouvães do Douro"
+   ],
+   [
+    "/canalizador-urgente-torre-do-pinhao",
+    "Torre do Pinhão"
+   ],
+   [
+    "/canalizador-urgente-vilarinho-de-sao-romao",
+    "Vilarinho de São Romão"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-urgente-torre-do-pinhao",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-urgente-valenca-do-douro": {
+  "name": "Valença do Douro",
+  "page": "/canalizador-urgente-valenca-do-douro",
+  "svc": "urgente",
+  "place": "valenca-do-douro",
+  "cslug": "tabuaco",
+  "cname": "Tabuaço",
+  "conc_name": "Tabuaço",
+  "concelho": "/concelhos/tabuaco",
+  "freg": [
+   [
+    "/canalizador-adorigo",
+    "Adorigo"
+   ],
+   [
+    "/canalizador-longa",
+    "Longa"
+   ],
+   [
+    "/canalizador-urgente-valenca-do-douro",
+    "Valença do Douro"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-urgente-valenca-do-douro",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-urgente-vilarandelo": {
+  "name": "Vilarandelo",
+  "page": "/canalizador-urgente-vilarandelo",
+  "svc": "urgente",
+  "place": "vilarandelo",
+  "cslug": "valpacos",
+  "cname": "Valpaços",
+  "conc_name": "Valpaços",
+  "concelho": "/concelhos/valpacos",
+  "freg": [
+   [
+    "/canalizador-ervoes",
+    "Ervões"
+   ],
+   [
+    "/canalizador-rio-torto",
+    "Rio Torto"
+   ],
+   [
+    "/canalizador-santiago-da-ribeira-de-alhariz",
+    "Santiago da Ribeira de Alhariz"
+   ],
+   [
+    "/canalizador-urgente-sao-pedro-de-veiga-de-lila",
+    "São Pedro de Veiga de Lila"
+   ],
+   [
+    "/canalizador-urgente-vilarandelo",
+    "Vilarandelo"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-urgente-vilarandelo",
+    "urgente"
+   ]
+  ]
+ },
+ "canalizador-urgente-vilarinho-de-sao-romao": {
+  "name": "Vilarinho de São Romão",
+  "page": "/canalizador-urgente-vilarinho-de-sao-romao",
+  "svc": "urgente",
+  "place": "vilarinho-de-sao-romao",
+  "cslug": "sabrosa",
+  "cname": "Sabrosa",
+  "conc_name": "Sabrosa",
+  "concelho": "/concelhos/sabrosa",
+  "freg": [
+   [
+    "/canalizador-gouvinhas",
+    "Gouvinhas"
+   ],
+   [
+    "/canalizador-gouvaes-do-douro",
+    "Gouvães do Douro"
+   ],
+   [
+    "/canalizador-urgente-torre-do-pinhao",
+    "Torre do Pinhão"
+   ],
+   [
+    "/canalizador-urgente-vilarinho-de-sao-romao",
+    "Vilarinho de São Romão"
+   ]
+  ],
+  "sib": [
+   [
+    "/canalizador-urgente-vilarinho-de-sao-romao",
+    "urgente"
+   ]
+  ]
+ }
+}
