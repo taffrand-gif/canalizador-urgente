@@ -254,7 +254,10 @@ def fix(h, c):
             e = h.find("</main>")
             tail = h[e + len("</main>"):]
         else:
-            e = h.find(RGPD_UI)
+            # No <main>: stop before the footer / sticky-mobile.js / RGPD banner, whichever comes first,
+            # so the footer and the scripts after the body are kept.
+            cands = [i for i in (h.find("<footer"), h.find('<script src="/sticky-mobile.js"'), h.find(RGPD_UI)) if i > 0]
+            e = min(cands) if cands else -1
             tail = "\n" + h[e:]
         if not b or e < b.end() or h.count("</main>") > 1:
             raise SystemExit("anchor <body>..</main>|RGPD not found: " + c["page"])
