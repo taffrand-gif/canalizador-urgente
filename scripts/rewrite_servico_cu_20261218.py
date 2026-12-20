@@ -170,7 +170,7 @@ def body(c):
 </div>
 <nav aria-label="Breadcrumb" style="max-width:920px;margin:12px auto 0;padding:0 20px;font-size:.85rem;color:#666"><a href="/" style="color:#666">Início</a> › {s["h"].format(n=n)}</nav>
 <header style="max-width:920px;margin:0 auto;padding:10px 20px 0">
-<div class="cu-bandeau{" cu-bandeau--" + c["svc"] if c["svc"] in ("desentupimento", "canalizacao-nova") else ""}" aria-hidden="true"></div>
+<div class="cu-bandeau{" cu-bandeau--" + c["svc"] if c["svc"] in ("desentupimento", "canalizacao-nova", "fuga-agua", "esquentador", "pressao-agua", "autoclismo") else ""}" aria-hidden="true"></div>
 <h1 style="margin:10px 0 6px">{s["h"].format(n=n)}</h1>
 <p style="margin:0;font-size:1.05rem">{(s["lead"] or "Sanita ou cano entupido, fuga de água ou esquentador avariado em {w}.").format(w=where(c))} Atendimento telefónico 24h/24, 7 dias por semana.</p>
 </header>

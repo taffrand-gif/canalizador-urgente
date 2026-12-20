@@ -21,6 +21,10 @@ html body .cu-bandeau{display:block;width:100%;height:180px;margin:0 0 1.2rem;bo
 @media (max-width:640px){html body .cu-bandeau{height:110px;border-radius:12px}}
 html body .cu-bandeau.cu-bandeau--desentupimento{background-image:url(/images/services/desentupimento.jpg);background-image:image-set(url(/images/services/desentupimento.webp) type("image/webp"),url(/images/services/desentupimento.jpg) type("image/jpeg"))}
 html body .cu-bandeau.cu-bandeau--canalizacao-nova{background-image:url(/images/services/canalizacao-nova.jpg);background-image:image-set(url(/images/services/canalizacao-nova.webp) type("image/webp"),url(/images/services/canalizacao-nova.jpg) type("image/jpeg"))}
+html body .cu-bandeau.cu-bandeau--fuga-agua{background-image:url(/images/services/fuga-agua.jpg);background-image:image-set(url(/images/services/fuga-agua.webp) type("image/webp"),url(/images/services/fuga-agua.jpg) type("image/jpeg"))}
+html body .cu-bandeau.cu-bandeau--esquentador{background-image:url(/images/services/esquentador.jpg);background-image:image-set(url(/images/services/esquentador.webp) type("image/webp"),url(/images/services/esquentador.jpg) type("image/jpeg"))}
+html body .cu-bandeau.cu-bandeau--pressao-agua{background-image:url(/images/services/pressao-agua.jpg);background-image:image-set(url(/images/services/pressao-agua.webp) type("image/webp"),url(/images/services/pressao-agua.jpg) type("image/jpeg"))}
+html body .cu-bandeau.cu-bandeau--autoclismo{background-image:url(/images/services/autoclismo.jpg);background-image:image-set(url(/images/services/autoclismo.webp) type("image/webp"),url(/images/services/autoclismo.jpg) type("image/jpeg"))}
 
 /* Tableaux larges (tarifs, méthodes) : défilement horizontal dans le tableau au lieu de déborder la page sur mobile. */
 @media (max-width:640px){html body table{display:block;max-width:100%;overflow-x:auto}}
