@@ -27,15 +27,15 @@ def with_look(head):
 
 STYLE = """ <style>
  body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; line-height: 1.7; color: #333; }
- h1 { color: #2193b0; border-bottom: 3px solid #2193b0; padding-bottom: .5rem; }
- h2 { color: #2193b0; margin-top: 2.5rem; }
+ h1 { color: #1E5F8C; border-bottom: 3px solid #1E5F8C; padding-bottom: .5rem; }
+ h2 { color: #1E5F8C; margin-top: 2.5rem; }
  a { color: #1a6f85; }
  table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
  th, td { border: 1px solid #cfe3ea; padding: .5rem .7rem; text-align: left; }
  th { background: #f0f9ff; }
- .lead { background: #f0f9ff; padding: 1.2rem 1.5rem; border-radius: 8px; border-left: 4px solid #2193b0; }
+ .lead { background: #f0f9ff; padding: 1.2rem 1.5rem; border-radius: 8px; border-left: 4px solid #1E5F8C; }
  .cta-row { margin: 1.2rem 0; }
- .cta-row a { display: inline-block; background: #2193b0; color: #fff; font-weight: 700; padding: .7rem 1.2rem; border-radius: 6px; text-decoration: none; margin: .2rem .4rem .2rem 0; }
+ .cta-row a { display: inline-block; background: #1E5F8C; color: #fff; font-weight: 700; padding: .7rem 1.2rem; border-radius: 6px; text-decoration: none; margin: .2rem .4rem .2rem 0; }
  .cta-row a.wa { background: #075e54; }
  </style>"""
 
@@ -158,8 +158,8 @@ def build(slug):
     tail = old[old.index(TAIL_MARK):]
     body = md_to_html(md)
     nav = (' <nav role="navigation" style="font-size:.85rem;color:#666;margin-bottom:1rem">'
-           '<a href="/" style="color:#2193b0;text-decoration:none">Início</a> » '
-           '<a href="/concelhos" style="color:#2193b0;text-decoration:none">Concelhos</a> » '
+           '<a href="/" style="color:#1E5F8C;text-decoration:none">Início</a> » '
+           '<a href="/concelhos" style="color:#1E5F8C;text-decoration:none">Concelhos</a> » '
            + html.escape(ville_of(md)) + "</nav>")
     body = body.replace("<h1>", BANDEAU + "<h1>", 1)
     head = with_look(head)
@@ -300,7 +300,7 @@ Ligue na mesma e diga-nos a localidade. Confirmamos por telefone se conseguimos 
     head = head.rstrip() + "\n" + LD_MARK + json.dumps(ld, ensure_ascii=False) + "</script>\n"
     tail = ref[ref.index(TAIL_MARK):]
     nav = (' <nav role="navigation" style="font-size:.85rem;color:#666;margin-bottom:1rem">'
-           '<a href="/" style="color:#2193b0;text-decoration:none">Início</a> » Concelhos</nav>')
+           '<a href="/" style="color:#1E5F8C;text-decoration:none">Início</a> » Concelhos</nav>')
     head = re.sub(r"\s*<style>.*?</style>", "", head, flags=re.S).rstrip() + "\n" + STYLE + "\n"
     head = with_look(head)
     page = f"{head}</head>\n<body>\n{nav}\n<main>\n{md_to_html(md)}\n</main>\n{tail}"

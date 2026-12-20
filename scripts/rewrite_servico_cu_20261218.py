@@ -132,7 +132,7 @@ def body(c):
     n = c["name"]
     wa = "https://wa.me/351928484451?text=" + quote(f"Olá, preciso de um canalizador em {n}: {SVN[c['svc']].lower()}.", safe="")
     btns = (f'<a href="tel:{TEL}" style="{BTN};background:{OR}">📞 Ligar 928 484 451</a>\n'
-            f'<a href="{wa}" style="{BTN};background:#25D366">💬 WhatsApp com fotos</a>')
+            f'<a href="{wa}" style="{BTN};background:#15803d">💬 WhatsApp com fotos</a>')
     s = SV[c["svc"]]
     order = PROB if s["first"] is None else [PROB[s["first"]]] + [x for i, x in enumerate(PROB) if i != s["first"]]
     cards = "\n".join(

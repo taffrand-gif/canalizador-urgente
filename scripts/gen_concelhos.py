@@ -116,27 +116,27 @@ window.trackWhatsAppClick = function(source) {{ gtag('event', 'click_whatsapp', 
  <meta property="og:image:width" content="1200">
  <meta property="og:image:height" content="630">
  <meta name="geo.placename" content="{name}, {district}">
- <meta name="theme-color" content="#2193b0">
+ <meta name="theme-color" content="#1E5F8C">
  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
  <script type="application/ld+json">
 {schema_json}
  </script>
  <style>
  body {{ font-family: -apple-system, BlinkMacSystemFont, sans-serif; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; line-height: 1.7; color: #333; }}
- h1 {{ color: #2193b0; border-bottom: 3px solid #2193b0; padding-bottom: .5rem; }}
- h2 {{ color: #2193b0; margin-top: 2.5rem; }}
- .info-box {{ background: #f0f9ff; padding: 1.5rem; border-radius: 8px; border-left: 4px solid #2193b0; margin: 1.5rem 0; }}
+ h1 {{ color: #1E5F8C; border-bottom: 3px solid #1E5F8C; padding-bottom: .5rem; }}
+ h2 {{ color: #1E5F8C; margin-top: 2.5rem; }}
+ .info-box {{ background: #f0f9ff; padding: 1.5rem; border-radius: 8px; border-left: 4px solid #1E5F8C; margin: 1.5rem 0; }}
  .aldeias-grid {{ columns: 3; column-gap: 1rem; padding-left: 1.2rem; }}
  .aldeias-grid li {{ break-inside: avoid; }}
- .cta {{ background: #2193b0; color: white; padding: 2rem; border-radius: 8px; margin: 2rem 0; text-align: center; }}
+ .cta {{ background: #1E5F8C; color: white; padding: 2rem; border-radius: 8px; margin: 2rem 0; text-align: center; }}
  .cta a {{ color: white; font-weight: bold; }}
  </style>
 <script src="/call-tracking.js" defer></script>
 </head>
 <body role="document">
  <nav role="navigation" style="font-size:.85rem;color:#666;margin-bottom:1rem">
- <a href="/" style="color:#2193b0;text-decoration:none">Início</a> »
- <a href="/distritos/{district_slug(district)}.html" style="color:#2193b0;text-decoration:none">{district}</a> »
+ <a href="/" style="color:#1E5F8C;text-decoration:none">Início</a> »
+ <a href="/distritos/{district_slug(district)}.html" style="color:#1E5F8C;text-decoration:none">{district}</a> »
  Concelho de {name}
  </nav>
 

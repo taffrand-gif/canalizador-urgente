@@ -28,3 +28,18 @@ html body .cu-bandeau{display:block;width:100%;height:180px;margin:0 0 1.2rem;bo
    Fond clair et couleur de texte héritée, comme le rendu prévu par le générateur. */
 html body header[style^="max-width:920px"]{background:transparent;color:inherit;display:block;padding-left:20px;padding-right:20px}
 html body:has(header[style^="max-width:920px"]){background:#f4f6f8;color:#222}
+
+/* Lisibilité (2026-12-20) : titres des encadrés .cta sur leur fond (H2 rouge sur rouge, bleu sur bleu). */
+html body .cta h2{color:inherit}
+/* Encadrés clairs posés dans un hero à texte blanc : texte sombre. */
+html body .doctrine-transparence,html body .geo-diff-cu{color:#222}
+/* Téléphone de l'en-tête bleu nuit : lien blanc au lieu du bleu par défaut. */
+html body header a.phone{color:#fff}
+/* Liens dans l'encadré réponse bleu nuit (.answer) : blancs. Notes de source (.src) : gris lisible. */
+html body .answer a,html body .card[style*="background:#0a4d68"] p a{color:#fff}
+html body .src{color:#56606b}
+/* Boutons d'appel orange du blog (var(--orange)) et badge « Atualizado » vert : fonds plus sombres sous le texte blanc. */
+html body a.call{background:#b45309}
+html body .updated{background:#15803d}
+/* Encadrés clairs dans un hero à texte blanc (/precos, zona) : bloc « Pedir orçamento » (dégradé bleu clair) et « Mínimo faturado » (jaune clair). */
+html body section[data-service-block="cu-2026-12"],html body div[style*="background:#fff8e1"]{color:#222}

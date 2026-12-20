@@ -43,7 +43,7 @@ window.trackWhatsAppClick = function(source) { gtag('event', 'click_whatsapp', {
 </script>'''
 
 CSS = '''<style>
-:root{--ink:#1d2b36;--muted:#5b6b78;--blue:#0a4d68;--accent:#2193b0;--soft:#f3f8fb;--line:#dce7ee;--red:#b03a2e}
+:root{--ink:#1d2b36;--muted:#5b6b78;--blue:#0a4d68;--accent:#1E5F8C;--soft:#f3f8fb;--line:#dce7ee;--red:#b03a2e}
 *{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff;line-height:1.65}
 a{color:var(--accent)}.wrap{max-width:980px;margin:0 auto;padding:0 18px}
 .site-header{background:var(--blue);color:#fff;padding:14px 0}.site-header .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap}

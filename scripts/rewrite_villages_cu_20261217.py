@@ -88,7 +88,7 @@ def body(c):
     n = c["name"]
     wa = "https://wa.me/351928484451?text=" + quote(f"Olá, preciso de um canalizador urgente em {n}.", safe="")
     btns = (f'<a href="tel:{TEL}" style="{BTN};background:{OR}">📞 Ligar 928 484 451</a>\n'
-            f'<a href="{wa}" style="{BTN};background:#25D366">💬 WhatsApp com fotos</a>')
+            f'<a href="{wa}" style="{BTN};background:#15803d">💬 WhatsApp com fotos</a>')
     cards = "\n".join(
         f'<div style="{CARD}"><h3 style="margin:0 0 8px"><a href="{h}" style="{LINK}">{t}</a></h3>'
         f'<p style="margin:0;line-height:1.55">{d}</p></div>' for h, t, d in PROB)

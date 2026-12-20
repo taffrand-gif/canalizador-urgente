@@ -111,11 +111,11 @@ td{padding:.8rem;border-bottom:1px solid #eee}
 tr:last-child td{border-bottom:none}
 tr.zone-chaves{background:#fff8e1;font-weight:600}
 .updated{background:#27ae60;color:#fff;padding:.5rem 1rem;border-radius:6px;display:inline-block;font-size:.85rem;font-weight:700;margin-bottom:1rem}
-.example{background:#f0f8ff;border-left:5px solid #2193b0;padding:1rem 1.25rem;margin:1rem 0;border-radius:6px}
+.example{background:#f0f8ff;border-left:5px solid #1E5F8C;padding:1rem 1.25rem;margin:1rem 0;border-radius:6px}
 .cta-row{display:flex;gap:.75rem;flex-wrap:wrap;margin:1.5rem 0}
 .cta{display:inline-block;padding:.85rem 1.5rem;border-radius:8px;font-weight:700;text-decoration:none;font-size:1rem}
 .cta-tel{background:#0a4d68;color:#fff}
-.cta-wa{background:#25D366;color:#fff}
+.cta-wa{background:#15803d;color:#fff}
 footer{background:#222;color:#ccc;padding:2rem 1.5rem;text-align:center;font-size:.85rem}
 ul.zones{columns:2;column-gap:2rem;list-style:none;padding:0;margin:1rem 0}
 ul.zones li{padding:.25rem 0;break-inside:avoid}
@@ -280,7 +280,7 @@ Mão-de-obra 2 × 100 € + Deslocação 50 € = <strong>250 €</strong>
   var saved=localStorage.getItem(KEY);
   if(saved==="granted"||saved==="denied"){applyChoice(saved);return;}
   var b=document.createElement("div");b.id="rgpd-banner-cu";b.setAttribute("role","dialog");b.setAttribute("aria-label","Consentimento de cookies");
-  b.innerHTML="<div style=\"flex:1;min-width:220px\"><strong>Cookies e análise de utilização.</strong> Utilizamos cookies para analisar a utilização do site (Google Analytics) e melhorar o serviço. Pode aceitar ou recusar — a sua escolha é livre. <a href=\"/politica-cookies\" style=\"color:#7dd3fc;text-decoration:underline;margin-left:4px\">Política de cookies</a></div><div style=\"display:flex;gap:10px;flex-shrink:0\"><button id=\"rgpd-banner-cu-accept\" type=\"button\" style=\"background:#2193b0;color:#fff;border:0;padding:10px 18px;border-radius:6px;font-weight:700;cursor:pointer;font-size:14px\">Aceitar</button><button id=\"rgpd-banner-cu-reject\" type=\"button\" style=\"background:#2193b0;color:#fff;border:0;padding:10px 18px;border-radius:6px;font-weight:700;cursor:pointer;font-size:14px\">Recusar</button></div>";
+  b.innerHTML="<div style=\"flex:1;min-width:220px\"><strong>Cookies e análise de utilização.</strong> Utilizamos cookies para analisar a utilização do site (Google Analytics) e melhorar o serviço. Pode aceitar ou recusar — a sua escolha é livre. <a href=\"/politica-cookies\" style=\"color:#7dd3fc;text-decoration:underline;margin-left:4px\">Política de cookies</a></div><div style=\"display:flex;gap:10px;flex-shrink:0\"><button id=\"rgpd-banner-cu-accept\" type=\"button\" style=\"background:#1E5F8C;color:#fff;border:0;padding:10px 18px;border-radius:6px;font-weight:700;cursor:pointer;font-size:14px\">Aceitar</button><button id=\"rgpd-banner-cu-reject\" type=\"button\" style=\"background:#1E5F8C;color:#fff;border:0;padding:10px 18px;border-radius:6px;font-weight:700;cursor:pointer;font-size:14px\">Recusar</button></div>";
   b.style="position:fixed;bottom:0;left:0;right:0;z-index:10000;background:rgba(17,24,39,.97);color:#f3f4f6;padding:14px 18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center;font-size:14px;line-height:1.45";
   document.body.appendChild(b);
   function bind(){var a=document.getElementById("rgpd-banner-cu-accept");var r=document.getElementById("rgpd-banner-cu-reject");if(a)a.addEventListener("click",function(){applyChoice("granted");b.remove();});if(r)r.addEventListener("click",function(){applyChoice("denied");b.remove();});}
