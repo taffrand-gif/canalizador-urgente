@@ -1,0 +1,30 @@
+/* Apparence alignée sur ENR (référence visuelle), pages internes CU, 2026-12-20 (modèle EU #648/#649).
+   Couche commune à des gabarits hétérogènes : police, graisse des titres, arrondis.
+   Aucune couleur imposée (couleurs inchangées). */
+@font-face{font-family:Poppins;font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/poppins-400.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/poppins-600.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/poppins-700.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/poppins-900.woff2) format("woff2")}
+html body{font-family:Poppins,system-ui,-apple-system,"Segoe UI",Arial,sans-serif!important} /* !important : 3 gabarits CU posent la police en style="" sur <body> */
+html body h1,html body h2{font-weight:900;letter-spacing:-.015em}
+html body h3{font-weight:700}
+html body .card,html body .price-box,html body .trust-box,html body .evidence-box{border-radius:20px}
+html body .card{box-shadow:0 4px 20px rgba(0,0,0,.06)}
+html body a.cta,html body .cta a,html body a.wa,html body a.call,html body a.whatsapp{border-radius:14px;font-weight:700}
+
+/* Blog : marque et accroche collées sur mobile (.topbar .inner en display:block) : accroche sur sa propre ligne. */
+html body .topbar .inner>span{display:block}
+@media (min-width:641px){html body .topbar .inner>span{display:inline}}
+
+/* Bandeau photo au-dessus du H1 des pages ville/service (2026-12-20) : photo de l'accueil, décorative. */
+html body .cu-bandeau{display:block;width:100%;height:180px;margin:0 0 1.2rem;border-radius:16px;background-color:#1f2933;background-image:url(/images/home/hero-canalizador.jpg);background-image:image-set(url(/images/home/hero-canalizador.webp) type("image/webp"),url(/images/home/hero-canalizador.jpg) type("image/jpeg"));background-size:cover;background-position:center}
+@media (max-width:640px){html body .cu-bandeau{height:110px;border-radius:12px}}
+
+/* Tableaux larges (tarifs, méthodes) : défilement horizontal dans le tableau au lieu de déborder la page sur mobile. */
+@media (max-width:640px){html body table{display:block;max-width:100%;overflow-x:auto}}
+
+/* Gabarit ville/service réécrit (en-tête <header style="max-width:920px…">) : un ancien style header{background:#0a4d68}
+   le peignait en bleu nuit sous un H1 bleu nuit (illisible), et 5 pages gardaient un fond noir #0a0a0a sous un texte #222.
+   Fond clair et couleur de texte héritée, comme le rendu prévu par le générateur. */
+html body header[style^="max-width:920px"]{background:transparent;color:inherit;display:block;padding-left:20px;padding-right:20px}
+html body:has(header[style^="max-width:920px"]){background:#f4f6f8;color:#222}

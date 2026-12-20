@@ -116,6 +116,7 @@ def body(c):
 </div>
 <nav aria-label="Breadcrumb" style="max-width:920px;margin:12px auto 0;padding:0 20px;font-size:.85rem;color:#666"><a href="/" style="color:#666">Início</a> › Canalizador em {n}</nav>
 <header style="max-width:920px;margin:0 auto;padding:10px 20px 0">
+<div class="cu-bandeau" aria-hidden="true"></div>
 <h1 style="margin:10px 0 6px">Canalizador urgente em {n}</h1>
 <p style="margin:0;font-size:1.05rem">Sanita ou cano entupido, fuga de água ou esquentador avariado em {where(c)}. Atendimento telefónico 24h/24, 7 dias por semana.</p>
 </header>

@@ -17,6 +17,13 @@ OUT = os.path.join(REPO, "concelhos")
 BASE = "https://canalizador-urgente.pt"
 TAIL_MARK = '<script data-rgpd-marker="RGPD-t_'
 REF_TAIL = "macedo-de-cavaleiros"  # page conforme (bandeau RGPD + cta-stack)
+LOOK = '<link rel="stylesheet" href="/cu-look.css">'  # apparence ENR : toujours le dernier élément du <head>
+BANDEAU = '<div class="cu-bandeau" aria-hidden="true"></div>\n'
+
+
+def with_look(head):
+    head = head.replace(LOOK + "\n", "").replace(LOOK, "")
+    return (head if head.endswith("\n") else head + "\n") + LOOK + "\n"
 
 STYLE = """ <style>
  body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; max-width: 800px; margin: 0 auto; padding: 2rem 1rem; line-height: 1.7; color: #333; }
@@ -154,6 +161,8 @@ def build(slug):
            '<a href="/" style="color:#2193b0;text-decoration:none">Início</a> » '
            '<a href="/concelhos" style="color:#2193b0;text-decoration:none">Concelhos</a> » '
            + html.escape(ville_of(md)) + "</nav>")
+    body = body.replace("<h1>", BANDEAU + "<h1>", 1)
+    head = with_look(head)
     page = f"{head}</head>\n<body>\n{nav}\n<main>\n{body}\n</main>\n{tail}"
     open(os.path.join(OUT, slug + ".html"), "w", encoding="utf-8").write(page)
     return slug
@@ -293,6 +302,7 @@ Ligue na mesma e diga-nos a localidade. Confirmamos por telefone se conseguimos 
     nav = (' <nav role="navigation" style="font-size:.85rem;color:#666;margin-bottom:1rem">'
            '<a href="/" style="color:#2193b0;text-decoration:none">Início</a> » Concelhos</nav>')
     head = re.sub(r"\s*<style>.*?</style>", "", head, flags=re.S).rstrip() + "\n" + STYLE + "\n"
+    head = with_look(head)
     page = f"{head}</head>\n<body>\n{nav}\n<main>\n{md_to_html(md)}\n</main>\n{tail}"
     open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(page)
 
