@@ -1506,10 +1506,6 @@
    "title": "Outras páginas",
    "links": [
     {
-     "href": "/canalizador-marco-de-canaveses",
-     "text": "Canalizador Marco de Canaveses — Preços Fixos"
-    },
-    {
      "href": "/canalizador-azevo",
      "text": "Canalizador Profissional em Azevo - 24h/7d"
     },
@@ -1586,10 +1582,6 @@
      "text": "Canalização entupida? Desentupimento urgente"
     },
     {
-     "href": "/canalizador-desentupimento-lixa",
-     "text": "Desentupimento em Lixa — Canalizador Profissional"
-    },
-    {
      "href": "/perguntas-frequentes",
      "text": "Perguntas Frequentes — Canalizador Urgente"
     },
@@ -1624,6 +1616,6 @@
    ]
   }
  ],
- "count": 331,
+ "count": 329,
  "sans_ancre": []
 }
