@@ -21,7 +21,7 @@
   var PHONE = '+351928484451';
   var PHONE_DISPLAY = '928 484 451';
   var WHATSAPP = 'https://wa.me/351928484451?text=Olá%2C%20preciso%20de%20canalizador%20urgente';
-  var COLOR_PRIMARY = '#2193b0';
+  var COLOR_PRIMARY = '#1E5F8C';
   
   // Create sticky bar
   var bar = document.createElement('div');
@@ -75,7 +75,7 @@
     'align-items: center',
     'justify-content: center',
     'gap: 6px',
-    'background: #25D366',
+    'background: #15803d',
     'color: white',
     'text-decoration: none',
     'border-radius: 8px',
