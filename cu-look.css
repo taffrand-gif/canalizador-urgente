@@ -43,3 +43,4 @@ html body a.call{background:#b45309}
 html body .updated{background:#15803d}
 /* Encadrés clairs dans un hero à texte blanc (/precos, zona) : bloc « Pedir orçamento » (dégradé bleu clair) et « Mínimo faturado » (jaune clair). */
 html body section[data-service-block="cu-2026-12"],html body div[style*="background:#fff8e1"]{color:#222}
+html body .cta .muted{color:#d7e0e5}

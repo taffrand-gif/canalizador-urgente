@@ -64,7 +64,7 @@ def block(cfg):
 <p style="font-size:.92rem;color:#57534e;margin-bottom:14px;">{cfg['note']}</p>
 <p style="margin:0;">
 <a href="tel:+351928484451" onclick="if(window.trackTelClick)window.trackTelClick('+351928484451')" style="background:#dc2626;color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:8px;display:inline-block;margin:0 8px 8px 0;">📞 Ligar 928 484 451</a>
-<a href="https://wa.me/351928484451" onclick="if(window.trackWhatsAppClick)window.trackWhatsAppClick('service-block')" style="background:#16a34a;color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:8px;display:inline-block;margin:0 0 8px 0;">💬 WhatsApp</a>
+<a href="https://wa.me/351928484451" onclick="if(window.trackWhatsAppClick)window.trackWhatsAppClick('service-block')" style="background:#15803d;color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:8px;display:inline-block;margin:0 0 8px 0;">💬 WhatsApp</a>
 </p>
 <p style="font-size:.88rem;color:#57534e;margin:10px 0 0 0;">{FOOT}</p>
 </section>"""
