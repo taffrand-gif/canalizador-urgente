@@ -1542,10 +1542,6 @@
      "text": "Canalizador Profissional em Pinheiro Novo - 24h/7d"
     },
     {
-     "href": "/canalizador-santo-isidoro",
-     "text": "Canalizador Profissional em Santo Isidoro - 24h/7d"
-    },
-    {
      "href": "/canalizador-vale-de-couce",
      "text": "Canalizador Profissional em Vale De Couce - 24h/7d"
     },
@@ -1616,6 +1612,6 @@
    ]
   }
  ],
- "count": 329,
+ "count": 328,
  "sans_ancre": []
 }
