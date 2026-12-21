@@ -1743,7 +1743,21 @@
     }
   ],
   "redirects": [
-    {
+        {"source": "/canalizador-fonfra", "statusCode": 410, "destination": "/"},
+    {"source": "/canalizador-fonfra.html", "statusCode": 410, "destination": "/"},
+    {"source": "/canalizador-gallegos-del-ro.html", "statusCode": 410, "destination": "/"},
+    {"source": "/canalizador-pas", "statusCode": 410, "destination": "/"},
+    {"source": "/canalizador-pas.html", "statusCode": 410, "destination": "/"},
+    {"source": "/canalizador-randn", "statusCode": 410, "destination": "/"},
+    {"source": "/canalizador-randn.html", "statusCode": 410, "destination": "/"},
+    {"source": "/canalizador-riofro-de-aliste", "statusCode": 410, "destination": "/"},
+    {"source": "/canalizador-riofro-de-aliste.html", "statusCode": 410, "destination": "/"},
+    {"source": "/canalizador-urgente-ferreruela-de-tábara", "statusCode": 410, "destination": "/"},
+    {"source": "/canalizador-urgente-ferreruela-de-tábara.html", "statusCode": 410, "destination": "/"},
+    {"source": "/canalizador-urgente-ferreruela-de-t%C3%A1bara.html", "statusCode": 410, "destination": "/"},
+    {"source": "/canalizador-vias", "statusCode": 410, "destination": "/"},
+    {"source": "/canalizador-vias.html", "statusCode": 410, "destination": "/"},
+{
       "source": "/canalizador-casa-do-povo-e-sede-da-junta-de-freguesia",
       "destination": "/",
       "statusCode": 410
