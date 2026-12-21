@@ -819,10 +819,6 @@
        "text": "Canalizador em Santa Marinha do Zêzere (Mesao Frio)"
       },
       {
-       "href": "/canalizador-barqueiros",
-       "text": "Canalizador urgente em Barqueiros"
-      },
-      {
        "href": "/canalizador-urgente-santa-marinha-do-zezere",
        "text": "🚨 Canalizador Urgente Santa Marinha do Zêzere 24h"
       }
@@ -1612,6 +1608,6 @@
    ]
   }
  ],
- "count": 328,
+ "count": 327,
  "sans_ancre": []
 }
