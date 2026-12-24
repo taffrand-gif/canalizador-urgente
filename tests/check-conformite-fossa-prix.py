@@ -30,6 +30,8 @@ CLAIMS = [
 TAG_RE = re.compile(r'<(title|meta[^>]*(?:name|property)="(?:description|og:[a-z:]+|twitter:[a-z:]+)"[^>]*content)="?([^"]*)"?[^>]*>', re.I)
 LD_RE = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
 ZONE_PRICE_TITLE = re.compile(r'<title>[^<]*\b(?:15|25|35|45|55|65)\s?€', re.I)
+FOSSA_RE = re.compile(r'fossa|s[ée]ptic', re.I)
+FOSSA_HREF = re.compile(r'href="[^"]*(?:fossa|septica)[^"]*"', re.I)
 
 
 def norm(s):
@@ -68,6 +70,17 @@ def main():
         # 3. anciens tarifs de zone dans le title
         if ZONE_PRICE_TITLE.search(h):
             errors.append(f'{rel}: ancien tarif de zone dans <title>')
+        # 4. blogs publiés : zéro mention fossa (lot blogs 2026-12-24, GSC CU 0 requête fossa)
+        if rel.parts[0] == 'blog':
+            n = len(FOSSA_RE.findall(t))
+            if n:
+                errors.append(f'{rel}: blog avec {n} mention(s) fossa/séptic')
+        # 5. liens internes vers une URL fossa (indice A-Z 2026-12-24 : 53 liens morts)
+        for m in FOSSA_HREF.finditer(h):
+            errors.append(f'{rel}: lien vers URL fossa {m.group(0)[:80]}')
+    # 6. aucun brouillon blog/fossa-septica-* (service non proposé, publiable par erreur)
+    for p in (ROOT / 'blog').glob('fossa-septica*'):
+        errors.append(f'blog/{p.name}: brouillon fossa interdit')
     seen, uniq = set(), []
     for e in errors:
         if e not in seen:
