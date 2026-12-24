@@ -16,6 +16,8 @@ from string import Template
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'data/freguesias.json')
+# Bandeau RGPD + CTA stack, identique à gen_concelhos.py
+TAIL = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'partials', 'cu-rgpd-cta-tail.html'), encoding='utf-8').read()
 CONCELHOS = os.path.join(ROOT, 'data/concelhos.json')
 BASE = 'https://canalizador-urgente.pt'
 # Editorial core (same list as curate_core_noindex.py): pages outside it are noindex.
@@ -189,7 +191,7 @@ $css
 
 <footer class="footer"><div class="wrap"><div>© 2026 Norte Reparos — Canalizador urgente em Trás-os-Montes</div><div><a href="/">Início</a> · <a href="/concelhos/$concelho_slug">$concelho</a> · <a href="/zonas-deslocacao.html">Zonas</a> · <a href="/calculadora-de-preco.html">Calculadora</a></div></div></footer>
 <script src="/call-tracking.js" defer></script>
-</body>
+{TAIL}</body>
 </html>
 ''')
 
