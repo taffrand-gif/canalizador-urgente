@@ -16,6 +16,10 @@ Doctrine (Filipe 2026-07-15):
   - R12 voix "equipa" (jamais "mesma pessoa")
   - R145 zero délai chiffré ("mediante confirmação")
 """
+import sys as _sys
+_sys.exit('OBSOLÈTE (2026-12-24, lot A conformité) : ce script injectait des claims fosse (serviceType/FAQ). '
+         'Ne pas ré-exécuter. Toute régénération doit passer par la doctrine _governance/20-BUSINESS-FACTS.json.')
+
 
 from __future__ import annotations
 import json
