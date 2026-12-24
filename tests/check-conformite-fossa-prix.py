@@ -25,6 +25,7 @@ CLAIMS = [
     r'fossa ou saneamento', r'pedido de fossa', r'custa (limpar|resolver)[^.<]{0,30}fossa',
     r'esvaziamento (da|de) fossa', r'sinais de que a fossa', r'fossa séptica \(limpeza',
     r'poluem a fossa', r'a fossa séptica entope',
+    r'sanitas, fossas', r'a fossa está cheia', r'atenção à fossa',
 ]
 TAG_RE = re.compile(r'<(title|meta[^>]*(?:name|property)="(?:description|og:[a-z:]+|twitter:[a-z:]+)"[^>]*content)="?([^"]*)"?[^>]*>', re.I)
 LD_RE = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
