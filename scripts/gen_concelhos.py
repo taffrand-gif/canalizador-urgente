@@ -104,7 +104,7 @@ window.trackWhatsAppClick = function(source) {{ gtag('event', 'click_whatsapp', 
 </script>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>🚨 Canalizador Urgente {name} 24h/7d | Norte Reparos</title>
+ <title>Canalizador Urgente {name} 24h/7d | Norte Reparos</title>
  <meta name="description" content="{desc}">
  <link rel="canonical" href="{url}">
  <meta name="robots" content="{robots}">
