@@ -1743,6 +1743,12 @@
     }
   ],
   "redirects": [
+    {"source": "/blog/canalizacao-entupida-resolver", "destination": "/blog/canalizacao-entupida-causas-solucoes", "statusCode": 301},
+    {"source": "/blog/canalizacao-entupida-resolver/", "destination": "/blog/canalizacao-entupida-causas-solucoes", "statusCode": 301},
+    {"source": "/blog/canalizacao-entupida-resolver.html", "destination": "/blog/canalizacao-entupida-causas-solucoes", "statusCode": 301},
+    {"source": "/como-detetar-fuga-agua", "destination": "/blog/fuga-agua-escondida-detetar", "statusCode": 301},
+    {"source": "/como-detetar-fuga-agua/", "destination": "/blog/fuga-agua-escondida-detetar", "statusCode": 301},
+    {"source": "/como-detetar-fuga-agua.html", "destination": "/blog/fuga-agua-escondida-detetar", "statusCode": 301},
         {"source": "/canalizador-fonfra", "statusCode": 410, "destination": "/"},
     {"source": "/canalizador-fonfra.html", "statusCode": 410, "destination": "/"},
     {"source": "/canalizador-gallegos-del-ro.html", "statusCode": 410, "destination": "/"},
