@@ -38,7 +38,7 @@ JOBS = [(pb, v) for v in ['macedo-de-cavaleiros', 'braganca', 'mirandela', 'chav
 PB = {
     "sanita-entupida": dict(
         svc="desentupimento", svc_t="Desentupimento", nat="/desentupir-sanita", h2c="Porque é que a sanita entope em {n}?",
-        h1="Sanita entupida em {n}", title="Sanita Entupida em {n} · Desentupimento 24h/7 | Norte Reparos",
+        h1="Sanita entupida em {n}", title="Sanita Entupida em {n} · Desentupimento 24h/7 | Norte Reparos", title_short="Sanita Entupida em {n} | Norte Reparos",
         desc="Sanita entupida em {n}: a água sobe e não escoa. Desobstrução com orçamento por escrito antes da intervenção. 928 484 451, 24h/7 dias.",
         wa="preciso de desentupir uma sanita entupida",
         lead="A sanita não escoa, a água sobe e volta ao ralo em {w}? Desobstruímos a sanita e verificamos a ligação ao esgoto. "
@@ -80,7 +80,7 @@ PB = {
         ]),
     "cano-rebentado": dict(
         svc="fuga-agua", svc_t="Fuga de Água", nat="/como-detetar-fuga-agua", h2c="Porque é que os canos rebentam?",
-        h1="Cano rebentado em {n}", title="Cano Rebentado em {n} · Canalizador 24h/7 | Norte Reparos",
+        h1="Cano rebentado em {n}", title="Cano Rebentado em {n} · Canalizador 24h/7 | Norte Reparos", title_short="Cano Rebentado em {n} | Norte Reparos",
         desc="Cano rebentado em {n}: corte a água e ligue. Reparação com orçamento por escrito antes da intervenção. 928 484 451, 24h/7 dias.",
         wa="tenho um cano rebentado",
         lead="Cano rebentado, água a sair de uma parede ou do chão em {w}? Cortamos a água, localizamos o ponto e reparamos. "
@@ -256,6 +256,8 @@ def build(slug, ville, data, w, nw, preco):
     ph = (ROOT / f"canalizador-{p['svc']}-{ville}.html").read_text()
     m = re.search(r'<script type="application/ld\+json">(\{"@context":"https://schema.org","@graph".*?)</script>', ph, re.S)
     t, d = f1(p["title"]), f1(p["desc"])
+    if len(t) > 65:
+        t = f1(p["title_short"])
     if m:  # gabarit récent : WebPage + Service copiés puis adaptés
         g = json.loads(m.group(1))
     else:  # ancien gabarit pSEO : WebPage + Service minimaux, mêmes champs que le générateur parent
