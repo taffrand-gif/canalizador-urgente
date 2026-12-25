@@ -32,8 +32,8 @@ CARD = "border:1px solid #eee;border-radius:10px;padding:16px;background:#fff"
 BS, BE = "<!-- cidade:start -->", "<!-- cidade:end -->"
 SERVICE_TYPE = {"sanita-entupida": "Desentupimento de sanita", "cano-rebentado": "Reparação de cano rebentado"}
 
-# Prototype = 1 page. Batch (après GO prototype) = ajouter ici PB x villes cœur.
-JOBS = [("sanita-entupida", "macedo-de-cavaleiros")]
+# GO Filipe 2026-12-25 16:32 (prototype PR #677 validé) : batch 2 problèmes x 6 villes cœur.
+JOBS = [(pb, v) for v in ['macedo-de-cavaleiros', 'braganca', 'mirandela', 'chaves', 'vila-real', 'mogadouro'] for pb in ("sanita-entupida", "cano-rebentado")]
 
 PB = {
     "sanita-entupida": dict(
@@ -152,7 +152,10 @@ def faq_html(faqs):
 
 def build(slug, ville, data, w, nw, preco):
     p = PB[slug]
-    c = data[f"canalizador-{p['svc']}-{ville}"]
+    key = f"canalizador-{p['svc']}-{ville}"
+    if key not in data or not (ROOT / f"{key}.html").exists():
+        return None
+    c = data[key]
     n = c["name"]
     wd = f"{n} e localidades vizinhas"
     wa = "https://wa.me/351928484451?text=" + quote(f"Olá, {p['wa']} em {n}.", safe="")
@@ -252,10 +255,15 @@ def build(slug, ville, data, w, nw, preco):
     # head depuis le parent
     ph = (ROOT / f"canalizador-{p['svc']}-{ville}.html").read_text()
     m = re.search(r'<script type="application/ld\+json">(\{"@context":"https://schema.org","@graph".*?)</script>', ph, re.S)
-    if not m:
-        fail("graphe WebPage parent introuvable")
-    g = json.loads(m.group(1))
     t, d = f1(p["title"]), f1(p["desc"])
+    if m:  # gabarit récent : WebPage + Service copiés puis adaptés
+        g = json.loads(m.group(1))
+    else:  # ancien gabarit pSEO : WebPage + Service minimaux, mêmes champs que le générateur parent
+        print(f"  {ville}: parent sans graph LD -> WebPage/Service minimaux")
+        g = {"@context": "https://schema.org", "@graph": [
+            {"@type": "WebPage", "inLanguage": "pt-PT"},
+            {"@type": "Service", "provider": {"@type": "Plumber", "name": "Norte Reparos — Canalizador Urgente", "url": SITE},
+             "areaServed": {"@type": "Place", "name": c["name"]}}]}
     keep = []
     for node in g["@graph"]:
         if node.get("@type") == "WebPage":
@@ -320,6 +328,9 @@ def main():
         if only and only != f"{slug}:{ville}":
             continue
         page = build(slug, ville, data, w, nw, preco)
+        if page is None:
+            print(f"ABSENT (parent ou data) : {slug} x {ville}")
+            continue
         hits, types = check(page)
         fn = ROOT / f"canalizador-{slug}-{ville}.html"
         old = fn.read_text() if fn.exists() else ""
@@ -334,10 +345,23 @@ def main():
             if only and only != f"{slug}:{ville}":
                 continue
             p = PB[slug]
+            if f"canalizador-{p['svc']}-{ville}" not in data or not (ROOT / f"canalizador-{p['svc']}-{ville}.html").exists():
+                continue
+            par_h = PB[slug]["h1"].format(n=data[f"canalizador-{p['svc']}-{ville}"]["name"])
             par = ROOT / f"canalizador-{p['svc']}-{ville}.html"
             t = par.read_text()
             new = f"/canalizador-{slug}-{ville}"
             t2 = t.replace(f'href="{p["nat"]}"', f'href="{new}"', 1)  # 1re occurrence = carte « Também tratamos »
+            if f'href="{new}"' not in t2 and p["nat"] not in t:
+                # gabarit sans carte problème : bloc lien dédié (idempotent, marqueur)
+                M0 = f"<!-- problema-lien:{slug}-start -->"
+                t2 = re.sub(r"\n" + re.escape(M0) + r".*?<!-- problema-lien:end -->", "", t, flags=re.S)
+                name = data[f"canalizador-{p['svc']}-{ville}"]["name"]
+                blk = (f'\n<section style="{SEC}">\n<h2 style="color:{OR}">Também tratamos: {esc(par_h)}</h2>\n'
+                       f'<p style="line-height:1.6"><a href="{new}" style="color:{OR};font-weight:bold">{esc(par_h)}: '
+                       f'o que fazer e como intervimos</a></p>\n</section>\n' + M0 + "<!-- problema-lien:end -->")
+                h2i = t2.find("<h2")
+                t2 = t2[:h2i] + blk.lstrip("\n") + "\n" + t2[h2i:]
             if t2 != t:
                 par.write_text(t2)
                 print(f"{par.name}: lien carte -> {new}")
