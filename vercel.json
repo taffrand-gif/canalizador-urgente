@@ -1743,6 +1743,7 @@
     }
   ],
   "redirects": [
+    {"source": "/", "has": [{"type": "host", "value": "www.canalizador-urgente.pt"}], "destination": "https://canalizador-urgente.pt/", "statusCode": 301},
     {"source": "/blog/canalizacao-entupida-resolver", "destination": "/blog/canalizacao-entupida-causas-solucoes", "statusCode": 301},
     {"source": "/blog/canalizacao-entupida-resolver/", "destination": "/blog/canalizacao-entupida-causas-solucoes", "statusCode": 301},
     {"source": "/blog/canalizacao-entupida-resolver.html", "destination": "/blog/canalizacao-entupida-causas-solucoes", "statusCode": 301},
