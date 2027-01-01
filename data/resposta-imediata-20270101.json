@@ -1,0 +1,145 @@
+{
+ "site": "canalizador-urgente",
+ "version": "20270101",
+ "root": ".",
+ "phone": "+351928484451",
+ "phone_fmt": "+351 928 484 451",
+ "wa": "351928484451",
+ "pages": {
+  "/": {
+   "direct": "Fuga de água, cano rebentado ou entupimento? A Norte Reparos faz canalizador urgente em Trás-os-Montes, com atendimento telefónico 24h/24. O orçamento é escrito antes da intervenção: 70 €/hora TTC em dias úteis (09:00–18:00) e 100 €/hora fora do horário.",
+   "faqs": [
+    {
+     "q": "Como descrever uma avaria de canalização urgente ao telefone?",
+     "a": "Diga a localidade e a morada, se a água vem de um cano, de uma sanita ou do chão, se há água a jorrar ou esgoto a subir, e desde quando. Se a água chega perto de tomadas, corte a energia desses circuitos. Com estes dados, a equipa confirma a chegada e apresenta o orçamento por escrito antes de intervir."
+    }
+   ]
+  },
+  "blog/canalizacao-entupida-causas-solucoes": {
+   "direct": "A canalização entope sobretudo por gordura na cozinha, cabelo e sabão na casa de banho, papel em excesso ou calcário. Não deite produtos químicos fortes nem água a ferver. Comece pela caixa de gordura e pelo sifão e, se preciso, chame.",
+   "faqs": [
+    {
+     "q": "Quais são as causas mais frequentes de canalização entupida?",
+     "a": "Na cozinha, é a gordura que solidifica nas paredes dos canos. Na casa de banho, são o cabelo e o sabão acumulados, e o papel higiénico em excesso. Em muitos locais, o calcário da água dura também estreita os tubos ao longo dos anos. Objetos estranhos, como brinquedos ou panos, são outra causa frequente. Identificar a causa ajuda a evitar que o entupimento volte."
+    }
+   ]
+  },
+  "blog/canalizador-urgente-guia-completo": {
+   "direct": "Um canalizador urgente trata de fugas, canos rebentados, entupimentos e falta de água, a qualquer hora. Na Norte Reparos, o atendimento telefónico é 24h/24 e fala sempre com a equipa. O orçamento é escrito antes da intervenção, com valores TTC e IVA incluído.",
+   "faqs": [
+    {
+     "q": "Como sei se a fatura de um canalizador urgente é justa?",
+     "a": "A fatura deve corresponder ao orçamento escrito que recebeu antes da intervenção: mão de obra por hora, deslocação e materiais, com valores TTC, IVA incluído. Confirme se cada hora iniciada está discriminada e se não aparecem custos que não foram combinados. Na Norte Reparos, o orçamento por escrito antes do trabalho garante que paga só o que foi acordado."
+    }
+   ]
+  },
+  "blog/contador-agua-disparado": {
+   "direct": "Para saber se o contador da água está avariado, feche todas as torneiras e os aparelhos e veja se o contador continua a rodar. Se rodar, há uma fuga em casa; se estiver parado, o contador pode falhar. Nesse caso, chame a concessionária.",
+   "faqs": [
+    {
+     "q": "A fuga de água antes do contador, quem paga?",
+     "a": "Se a fuga está no troço de tubo entre o ramal da rede e o contador, fora da sua instalação, a responsabilidade é da entidade que explora o serviço de água, e deve comunicar-lhe a fuga. Se está depois do contador, no interior da propriedade, a reparação é da sua responsabilidade. Em caso de dúvida, peça a verificação do local antes de pagar qualquer reparação."
+    }
+   ]
+  },
+  "blog/desentupir-sanita": {
+   "direct": "Com a sanita entupida, feche a torneira de corte se a água estiver a transbordar e evite produtos agressivos. Use um desentupidor de bomba e, se não resolver, uma mola. Se o esgoto sobe por outros pontos, o bloqueio está no ramal.",
+   "faqs": [
+    {
+     "q": "Produtos químicos desentupidores resolvem o entupimento da sanita?",
+     "a": "Na maioria dos casos, não. Os produtos químicos podem dissolver sujidade leve, mas não removem papel acumulado, objetos nem um bloqueio no ramal. Além disso, podem danificar tubos e acessórios e são perigosos se ficarem na sanita. Para a sanita, o desentupidor de bomba e a mola de desentupimento são os métodos mais eficazes e seguros."
+    }
+   ]
+  },
+  "blog/pressao-agua-zero-urgencia": {
+   "direct": "Se a casa ficou sem pressão de água, veja se os vizinhos também estão sem água: se sim, é avaria na rede e deve ligar à concessionária. Se só a sua casa está sem, veja a válvula de corte geral e o filtro.",
+   "faqs": [
+    {
+     "q": "Porque é que a pressão da água desaparece de repente?",
+     "a": "As causas mais comuns são uma avaria ou obra na rede pública, a válvula de corte geral meio fechada ou danificada, um filtro do contador entupido e, nas casas com grupo de pressão, um disjuntor ou a bomba com defeito. Se a água não volta em minutos e os vizinhos têm água, um canalizador tem de verificar a entrada de água em casa."
+    }
+   ]
+  },
+  "canalizador-desentupimento-vila-real": {
+   "direct": "Em Vila Real, a Norte Reparos faz desentupimento de sanitas, lava-loiças, ralos e esgotos, com atendimento telefónico 24h/24, 7 dias por semana. A deslocação custa 30 € em dias úteis (09:00–18:00) e 50 € fora do horário, e o orçamento é escrito antes.",
+   "faqs": [
+    {
+     "q": "Atendem desentupimentos à noite e ao fim de semana em Vila Real?",
+     "a": "Sim. O atendimento telefónico é 24h/24 e 7 dias por semana, e os pedidos de urgência em Vila Real e nas localidades do concelho são atendidos também à noite, ao fim de semana e nos feriados. Fora do horário útil (18:00–09:00), a deslocação custa 50 € e a mão de obra 100 €/hora TTC. O orçamento é escrito antes da intervenção."
+    }
+   ]
+  },
+  "concelhos/braganca": {
+   "direct": "Em Bragança, a Norte Reparos faz canalizador urgente com atendimento telefónico 24h/24. A deslocação custa 30 € em dias úteis (09:00–18:00) e 50 € à noite, fins de semana e feriados. A mão de obra custa 70 €/hora TTC em dias úteis.",
+   "faqs": [
+    {
+     "q": "A fuga de água é na rua ou em casa. Como saber?",
+     "a": "Comece por fechar a válvula de corte geral em casa e ver se o contador continua a rodar. Se parar, a fuga está depois da válvula, na sua instalação. Se continuar a rodar, ou se vir água a brotar na rua ou no passeio, a fuga pode estar antes do contador e deve ser comunicada à concessionária. Com a água fechada, um canalizador localiza o ponto."
+    }
+   ]
+  },
+  "concelhos/chaves": {
+   "direct": "Em Chaves, a Norte Reparos faz canalizador urgente com atendimento telefónico 24h/24. A deslocação é de 30 € de segunda a sexta, das 09:00 às 18:00, e de 50 € fora do horário. Valores TTC, com orçamento escrito antes.",
+   "faqs": [
+    {
+     "q": "Com a geada, os canos podem rebentar em Chaves?",
+     "a": "Sim. Com temperaturas abaixo de zero, como acontece no inverno em Chaves, a água que fica parada nos tubos, sobretudo no exterior, na garagem ou nas segundas casas vazias, pode congelar e rebentar o cano. Para prevenir, feche a água e esvazie os canos de casas desocupadas e isole os tubos expostos. Uma fuga por rotura deve ser tratada com urgência."
+    }
+   ]
+  },
+  "concelhos/lamego": {
+   "direct": "Em Lamego, a Norte Reparos faz canalizador urgente com atendimento telefónico 24h/24. A deslocação custa 30 € em dias úteis (09:00–18:00) e 50 € à noite, fim de semana e feriados. A mão de obra custa 70 €/hora TTC em dias úteis.",
+   "faqs": [
+    {
+     "q": "Antes ou depois do contador: quem trata da fuga em Lamego?",
+     "a": "Depois do contador, a canalização é da responsabilidade do proprietário, e o canalizador trata da fuga. Antes do contador, no ramal da rede pública, a responsabilidade é da entidade que explora o serviço de água. Quando não está claro, a primeira verificação é fechar a válvula geral e ver se o contador para. Se não parar, deve ligar à concessionária."
+    }
+   ]
+  },
+  "concelhos/macedo-de-cavaleiros": {
+   "direct": "Em Macedo de Cavaleiros, a Norte Reparos faz canalizador urgente com atendimento telefónico 24h/24. A deslocação custa 30 € em dias úteis (09:00–18:00) e 50 € à noite, fins de semana e feriados. A mão de obra custa 70 €/hora TTC.",
+   "faqs": [
+    {
+     "q": "Quem trata de uma fuga de água em Macedo de Cavaleiros: a câmara ou o canalizador?",
+     "a": "Depende do troço. A câmara municipal trata da rede pública, como a canalização nas ruas e nos ramais até ao contador. Depois do contador, a tubagem é do proprietário e a reparação cabe ao canalizador. Se a água está a brotar na rua ou se o contador roda mesmo com a válvula geral fechada, deve comunicar à câmara ou à concessionária."
+    }
+   ]
+  },
+  "concelhos/mirandela": {
+   "direct": "Em Mirandela, a Norte Reparos faz canalizador urgente com atendimento telefónico 24h/24. A deslocação é de 30 € em dias úteis (09:00–18:00) ou de 50 € fora do horário, e a mão de obra de 70 € ou 100 € por hora TTC.",
+   "faqs": [
+    {
+     "q": "O esgoto está a subir em Mirandela. O que devo fazer primeiro?",
+     "a": "Pare de usar as sanitas e os lava-loiças e feche a válvula de corte geral se a água estiver a entrar em casa. Não use produtos químicos. Se o esgoto sobe por várias saídas ao mesmo tempo, o bloqueio está provavelmente no ramal ou na ligação à rede, e é preciso uma intervenção urgente com equipamento de desentupimento."
+    }
+   ]
+  },
+  "concelhos/valpacos": {
+   "direct": "Em Valpaços, a Norte Reparos faz canalizador urgente com atendimento telefónico 24h/24. A deslocação custa 30 € de segunda a sexta, das 09:00 às 18:00, e 50 € fora do horário. A mão de obra custa 70 €/hora TTC em dias úteis.",
+   "faqs": [
+    {
+     "q": "Tratam de canalização em adegas e casas de quinta em Valpaços?",
+     "a": "Sim. Nas adegas, anexos e casas de quinta do concelho, a Norte Reparos trata de fugas, entupimentos, troca de torneiras e válvulas, e instalação de sistemas de rega ou abastecimento de água. Para esses espaços, convém indicar ao telefone o que existe (contador, depósito, poço) para a equipa levar o material certo."
+    }
+   ]
+  },
+  "concelhos/vila-real": {
+   "direct": "Em Vila Real, a Norte Reparos faz canalizador urgente com atendimento telefónico 24h/24. A deslocação é de 30 € em dias úteis (09:00–18:00) ou de 50 € fora do horário, e a mão de obra de 70 €/hora TTC em dias úteis.",
+   "faqs": [
+    {
+     "q": "Qual é a urgência de canalização mais comum em Vila Real?",
+     "a": "As mais comuns são as fugas de água em misturadoras e ligações de aparelhos, os autoclismos a perder água sem parar e os entupimentos de sanitas e lava-loiças. Em apartamentos, as fugas que passam para o vizinho de baixo exigem rapidez. Em todos os casos, fechar a válvula de corte geral evita mais danos enquanto a equipa não chega."
+    }
+   ]
+  },
+  "hidrojato-macedo-de-cavaleiros": {
+   "direct": "O hidrojato é uma limpeza com água a alta pressão que remove gordura, calcário e raízes das paredes dos canos, sem os danificar. É indicado para entupimentos persistentes e ramais. Em Macedo de Cavaleiros, a deslocação custa 30 € em dias úteis (09:00–18:00).",
+   "faqs": [
+    {
+     "q": "O desentupimento com hidrojato é melhor do que a soda cáustica?",
+     "a": "Para entupimentos de gordura, calcário e raízes, sim. O hidrojato limpa as paredes interiores do cano e remove a causa, enquanto a soda cáustica dissolve apenas parte da sujidade e pode danificar tubagens antigas. O hidrojato exige equipamento e um canalizador, mas o resultado dura mais e evita que o entupimento volte passado pouco tempo."
+    }
+   ]
+  }
+ }
+}
