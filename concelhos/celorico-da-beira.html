@@ -175,5 +175,7 @@ window.trackWhatsAppClick = function(source) { gtag('event', 'click_whatsapp', {
   function start(){mo=new MutationObserver(go);if(window.ResizeObserver)ro=new ResizeObserver(go);lay();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(go);addEventListener("resize",go);addEventListener("scroll",go,{passive:true});addEventListener("load",go);}
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start);else start();
 })();
-</script></body>
+</script>
+<script data-ga4-fix="20270101" src="/call-tracking.js" defer></script>
+</body>
 </html>
