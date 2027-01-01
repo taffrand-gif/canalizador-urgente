@@ -1,0 +1,25 @@
+name: CI
+# Static site without build: every tracked file outside .vercelignore is served.
+# Guard: every JSON parses; served HTML has balanced <script> tags, no text left in
+# <head>, no empty <h1>. Known issues are listed in scripts/ci/static-baseline.json
+# (fix them, then regenerate with --write-baseline: the list can only shrink).
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  static:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Witnesses (a broken page must fail, a clean page must pass)
+        run: python3 -I scripts/ci/check_static.py --selftest
+      - name: Served files
+        run: python3 -I scripts/ci/check_static.py --baseline scripts/ci/static-baseline.json
