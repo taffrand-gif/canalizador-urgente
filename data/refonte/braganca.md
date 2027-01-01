@@ -1,6 +1,6 @@
 <!-- BROUILLON — pilote CU, remplace /concelhos/braganca. Non publié. Données : ../data/braganca.json (freguesias + climat vérifiés dans le wikitext pt.wikipedia 2026-12-07 ; « mais neva » retiré : Carece de fontes). Fatura NIF + material : décision Filipe chat 2026-12-07. -->
-<!-- title : Canalizador Urgente em Bragança, 24h/24 | Norte Reparos -->
-<!-- meta description : Canos rebentados, fugas e esgotos entupidos em Bragança e nas 39 freguesias. Deslocação 30 € ou 50 €, orçamento escrito. Ligue 928 484 451. -->
+<!-- title : Canalizador urgente em Bragança | Norte Reparos -->
+<!-- meta description : Canalizador urgente em Bragança e freguesias: fugas, canos rebentados e entupimentos. Deslocação 30 € ou 50 €. Orçamento escrito. Ligue 928 484 451. -->
 
 # Canalizador urgente em Bragança
 
