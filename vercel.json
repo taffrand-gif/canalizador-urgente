@@ -1744,6 +1744,11 @@
   ],
   "redirects": [
     {
+      "source": "/indice-a-z",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
       "source": "/404",
       "destination": "/",
       "statusCode": 301
