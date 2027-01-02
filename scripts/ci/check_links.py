@@ -10,6 +10,9 @@ vercel.json exactly like production:
      dir/index.html) and trailingSlash false;
   3. rewrites after the filesystem (the /(.*) -> /$1.html catch-all included);
   4. otherwise the custom 404.
+Two more families are resolved the same way: the destinations of the
+301/302/307/308 redirects of vercel.json (410 redirects have no destination),
+and every <link rel="canonical"> of a served page.
 A link is broken when the final status is not 200 (404 or 410). mailto:, tel:,
 assets, /api/ and /r/ are out of scope.
 
@@ -80,7 +83,8 @@ class Vercel:
         v = json.loads(open(os.path.join(root, "vercel.json"), encoding="utf-8").read())
         self.clean = bool(v.get("cleanUrls"))
         self.redirects = [(ptr(r["source"]), r["destination"],
-                           r.get("statusCode") or (308 if r.get("permanent", True) else 307))
+                           r.get("statusCode") or (308 if r.get("permanent", True) else 307),
+                           r["source"])
                           for r in v.get("redirects", []) if not r.get("has") and not r.get("missing")]
         self.rewrites = [(ptr(r["source"]), r["destination"])
                          for r in v.get("rewrites", []) if not r.get("has") and not r.get("missing")]
@@ -97,7 +101,7 @@ class Vercel:
         path = path.rstrip("/") or "/"
         if self.clean and path.endswith(".html") and path != "/":
             return 308, path[:-5]
-        for rx, dest, code in self.redirects:
+        for rx, dest, code, _src in self.redirects:
             m = rx.match(path)
             if m:
                 d = subst(dest, m)
@@ -162,6 +166,38 @@ def norm(href, cur):
     return p or "/"
 
 
+CANON_RX = re.compile(r'<link\s+rel="canonical"\s+href="([^"]+)"', re.I)
+REDIRECT_OK = (301, 302, 307, 308)
+
+
+def meta_issues(root, files, v):
+    """Redirect destinations (301/302/307/308, internal) and page canonicals must
+    end on a 200 page -> [(page, href, target, code)]"""
+    out = []
+    for _rx, dest, code, src in v.redirects:
+        if code not in REDIRECT_OK:
+            continue  # 410: Vercel ignores the destination
+        u = urlsplit(dest)
+        if u.netloc and not u.netloc.endswith(DEFAULT_HOSTS):
+            continue
+        p = unquote(u.path).rstrip("/") or "/"
+        _, st = v.resolve(p)
+        if st != 200:
+            out.append(("vercel.json", f"redirect {src} {code}", p, st))
+    for rel in [f for f in files if f.lower().endswith(".html")]:
+        txt = open(os.path.join(root, rel), encoding="utf-8", errors="replace").read()
+        for href in CANON_RX.findall(txt):
+            u = urlsplit(href)
+            if u.netloc and not u.netloc.endswith(DEFAULT_HOSTS):
+                out.append((rel, "canonical", href, 0))  # canonical on a foreign host
+                continue
+            p = unquote(u.path).rstrip("/") or "/"
+            _, st = v.resolve(p)
+            if st != 200:
+                out.append((rel, "canonical", p, st))
+    return out
+
+
 def served_files(root):
     pats = load_ignore(os.path.join(root, ".vercelignore"))
     # present on disk: the tree Vercel deploys (a file removed in the index is not served)
@@ -175,6 +211,7 @@ def broken_links(root, files=None):
     pages = [f for f in files if f.lower().endswith(".html")]
     v = Vercel(root, set(files))
     cache, issues, n = {}, [], 0
+    issues.extend(meta_issues(root, files, v))
     for rel in pages:
         h = Links()
         h.feed(open(os.path.join(root, rel), encoding="utf-8", errors="replace").read())
@@ -252,6 +289,8 @@ def selftest():
       '<a href="/ok.html">d</a><a href="/gone">e</a><a href="tel:1">f</a>'
       '<a href="/sub/">g</a><a href="/dup">h</a>')
     w("ok.html", '<a href="/">i</a>')
+    w("can.html", '<link rel="canonical" href="https://canalizador-urgente.pt/ok"><a href="/ok">l</a>')
+    w("can2.html", '<link rel="canonical" href="/nope"><a href="/ok">m</a>')
     w("404.html", "404")
     w("sub/index.html", '<a href="/sub">j</a>')
     w("old/dup.html", '<a href="/dead">k</a>')  # not served: under /old/ (vercelignore)
@@ -259,7 +298,9 @@ def selftest():
     w("vercel.json", json.dumps({
         "cleanUrls": True, "trailingSlash": False,
         "redirects": [{"source": "/old", "destination": "/ok", "statusCode": 301},
-                      {"source": "/gone", "destination": "/", "statusCode": 410}],
+                      {"source": "/gone", "destination": "/", "statusCode": 410},
+                      {"source": "/r410", "destination": "/gone", "statusCode": 301},
+                      {"source": "/g410", "destination": "/nope", "statusCode": 410}],
         "rewrites": [{"source": "/(.*)", "destination": "/$1.html"}]}))
     subprocess.run(["git", "init", "-q", d], check=True)
     subprocess.run(["git", "-C", d, "add", "-A"], check=True)
@@ -276,12 +317,15 @@ def selftest():
     expect("/old -> 301 -> 200", v.resolve("/old")[1] == 200)
     expect("/dead -> 404", v.resolve("/dead")[1] == 404)
     expect("/gone -> 410 (redirection comptée cassée)", v.resolve("/gone")[1] == 410)
+    expect("/r410 -> 301 -> 410 (chaîne cassée)", v.resolve("/r410")[1] == 410)
     expect("/sub/ -> 200 (index.html de dossier)", v.resolve("/sub/")[1] == 200)
     expect("/old/dup.html hors population (.vercelignore)", "old/dup.html" not in served_files(d))
     issues, _ = broken_links(d)
     got = sorted(key(p, t) for p, _, t, _ in issues)
-    expect("liens cassés détectés = dead + gone",
-           got == ["index.html|/dead", "index.html|/dup", "index.html|/gone"])
+    expect("cassés = dead + dup + gone + canonical /nope + 301 /r410 -> 410 "
+           "(canonical /ok et 410 /g410 tolérés)",
+           got == ["can2.html|/nope", "index.html|/dead", "index.html|/dup",
+                   "index.html|/gone", "vercel.json|/gone"])
     bl = os.path.join(d, "bl.json")
     sys_argv = sys.argv
     try:

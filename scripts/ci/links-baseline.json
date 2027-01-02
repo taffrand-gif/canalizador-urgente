@@ -1,4 +1,10 @@
 {
  "_note": "Liens internes cassés connus (ratchet : ne peut que diminuer ; régénérer avec --write-baseline après correction).",
- "entries": []
+ "entries": [
+  "vercel.json|/canalizador-la-pena",
+  "vercel.json|/canalizador-la-vidola",
+  "vercel.json|/canalizador-perena-de-la-ribera",
+  "vercel.json|/canalizador-urgente-ferreruela-de-tabara",
+  "vercel.json|/canalizador-vilarino-de-conso"
+ ]
 }
