@@ -3233,13 +3233,13 @@
     },
     {
       "source": "/canalizador-la-pea",
-      "destination": "/canalizador-la-pena",
-      "statusCode": 301
+      "destination": "/",
+      "statusCode": 410
     },
     {
       "source": "/canalizador-la-vdola",
-      "destination": "/canalizador-la-vidola",
-      "statusCode": 301
+      "destination": "/",
+      "statusCode": 410
     },
     {
       "source": "/canalizador-pedralba-de-la-pradera",
@@ -3248,8 +3248,8 @@
     },
     {
       "source": "/canalizador-perea-de-la-ribera",
-      "destination": "/canalizador-perena-de-la-ribera",
-      "statusCode": 301
+      "destination": "/",
+      "statusCode": 410
     },
     {
       "source": "/canalizador-samir-de-los-caos",
@@ -3268,8 +3268,8 @@
     },
     {
       "source": "/canalizador-vilario-de-conso",
-      "destination": "/canalizador-vilarino-de-conso",
-      "statusCode": 301
+      "destination": "/",
+      "statusCode": 410
     },
     {
       "source": "/canalizador-urgente-m%C3%B3s-de-celas",
@@ -3818,8 +3818,8 @@
     },
     {
       "source": "/canalizador-urgente-ferreruela-de-t%C3%A1bara",
-      "destination": "/canalizador-urgente-ferreruela-de-tabara",
-      "statusCode": 301
+      "destination": "/",
+      "statusCode": 410
     },
     {
       "source": "/canalizador-urgente-ca%C3%A7arelhos",
