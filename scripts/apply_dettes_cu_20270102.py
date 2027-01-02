@@ -18,7 +18,7 @@ REPL = {
     'maillage': [],
     'redirects': [],
     'canonical404': [
-        ('404.html', '\n <link rel="canonical" href="/">', '\n', 1),
+        ('404.html', '\n<link rel="canonical" href="/">\n', '\n', 1),
     ],
 }
 
