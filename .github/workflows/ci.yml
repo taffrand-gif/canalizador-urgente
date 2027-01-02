@@ -3,7 +3,8 @@ name: CI
 # Guard: every JSON parses; served HTML has balanced <script> tags, no text left in
 # <head>, no empty <h1>. Known issues are listed in scripts/ci/static-baseline.json
 # (fix them, then regenerate with --write-baseline: the list can only shrink).
-# Internal links: every <a href> of a served page must reach a 200 page through the
+# Internal links: every <a href> of a served page, every <link rel="canonical"> and
+# every 301/302/307/308 redirect destination must reach a 200 page through the
 # vercel.json routing (redirects, cleanUrls, rewrites, 404). Known broken links go
 # to scripts/ci/links-baseline.json (same ratchet: the list can only shrink).
 on:
