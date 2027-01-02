@@ -15,10 +15,6 @@
       "destination": "/contactos.html"
     },
     {
-      "source": "/contacto",
-      "destination": "/contactos.html"
-    },
-    {
       "source": "/(.*)",
       "destination": "/$1.html"
     }
@@ -1743,6 +1739,21 @@
     }
   ],
   "redirects": [
+    {
+      "source": "/contacto",
+      "destination": "/contactos",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-ale-de-nta",
+      "destination": "/canalizador-vale-de-anta",
+      "statusCode": 301
+    },
+    {
+      "source": "/canalizador-ama-de-rcos",
+      "destination": "/canalizador-lama-de-arcos",
+      "statusCode": 301
+    },
     {
       "source": "/indice-a-z",
       "destination": "/",
